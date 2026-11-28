@@ -1,15 +1,15 @@
 {
- "at": "2026-11-28T07:40:58.761Z",
+ "at": "2026-11-28T19:57:26.337Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 2 opportunities with citations",
- "investigated": 81,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
+ "investigated": 79,
  "opportunities": [
   {
-   "key": "gta-popularity",
+   "key": "gta",
    "kind": "faceless",
-   "topic": "GTA 6 Popularity",
-   "why": "GTA 6 is currently trending as one of the most-read topics on Wikipedia.",
+   "topic": "GTA 6",
+   "why": "GTA 6 is currently trending as one of the most-read topics on Wikipedia, indicating high public interest.",
    "sources": [
     {
      "source": "wikipedia",
@@ -20,7 +20,7 @@
      "metric": "109088 views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -28,7 +28,7 @@
     ],
     "items": 1
    },
-   "audience": "GTA fans, gamers, and general audiences interested in popular culture.",
+   "audience": "GTA fans, gamers, and general audience interested in gaming news.",
    "format": "facts",
    "hook": "Discover why GTA 6 is capturing the attention of millions!",
    "difficulty": 2,
@@ -39,43 +39,10 @@
    "score": 63.8
   },
   {
-   "key": "gta-jugular-ocelot",
-   "kind": "faceless",
-   "topic": "GTA 6 Ocelot Jugular",
-   "why": "There is a notable interest in specific vehicles from GTA 6, as indicated by Google Trends.",
-   "sources": [
-    {
-     "source": "googleTrends",
-     "title": "ocelot jugular gta 6",
-     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ocelot-bloodless-jugular-location/",
-     "publisher": "PC Gamer",
-     "date": "Fri, 27 Nov 2026 23:10:00 -0800",
-     "metric": "200+"
-    }
-   ],
-   "researched": "2026-11-28T07:40:58.761Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "googleTrends"
-    ],
-    "items": 1
-   },
-   "audience": "GTA enthusiasts and vehicle collectors in gaming.",
-   "format": "explainer",
-   "hook": "What makes the Ocelot Jugular a standout in GTA 6?",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.36,
-   "niche": true,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 57.6
-  },
-  {
    "key": "creator-kick-misshenley",
    "kind": "clip",
    "topic": "misshenley (kick, Slots & Casino)",
-   "why": "2 clip(s) with 8,183 views in the last day",
+   "why": "2 clip(s) with 13,690 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -83,7 +50,7 @@
      "url": "https://kick.com/misshenley/clips/clip_01M8FEFESJTB01DEDKNMHQWQBK",
      "publisher": "Kick · misshenley",
      "date": "2026-11-27T21:29:15.01409Z",
-     "metric": "4255 clip views"
+     "metric": "7361 clip views"
     },
     {
      "source": "kick",
@@ -91,10 +58,10 @@
      "url": "https://kick.com/misshenley/clips/clip_01M8FEQJ63Y7FYWZFQDGYARF1G",
      "publisher": "Kick · misshenley",
      "date": "2026-11-27T21:33:41.390753Z",
-     "metric": "3928 clip views"
+     "metric": "6329 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -117,100 +84,10 @@
    "score": 45
   },
   {
-   "key": "creator-kick-hazchiz",
-   "kind": "clip",
-   "topic": "Hazchiz (kick, Slots & Casino)",
-   "why": "2 clip(s) with 3,513 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "WIN GATES 2500 $800 ",
-     "url": "https://kick.com/hazchiz/clips/clip_01M8FYM5D340X5QVJWN057HFPQ",
-     "publisher": "Kick · Hazchiz",
-     "date": "2026-11-28T02:09:59.918227Z",
-     "metric": "1757 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "WIN RULETA Y BACCARAT",
-     "url": "https://kick.com/hazchiz/clips/clip_01M8FZ0MQ795Z386YF6AGVYY0D",
-     "publisher": "Kick · Hazchiz",
-     "date": "2026-11-28T02:17:22.258247Z",
-     "metric": "1756 clip views"
-    }
-   ],
-   "researched": "2026-11-28T07:40:58.761Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 2
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Hazchiz",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-lilkenji10",
-   "kind": "clip",
-   "topic": "lilkenji10 (kick, Just Chatting)",
-   "why": "2 clip(s) with 2,890 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "forcing people from Tiktok to follow us on KICK 😭",
-     "url": "https://kick.com/lilkenji10/clips/clip_01M8FF525ZECWZ0385E82X723C",
-     "publisher": "Kick · lilkenji10",
-     "date": "2026-11-27T21:39:40.806686Z",
-     "metric": "1878 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "they robbed us on Live 😭😭😭",
-     "url": "https://kick.com/lilkenji10/clips/clip_01M8FFDQB17MTDWPBPPVY4N33T",
-     "publisher": "Kick · lilkenji10",
-     "date": "2026-11-27T21:45:10.863395Z",
-     "metric": "1012 clip views"
-    }
-   ],
-   "researched": "2026-11-28T07:40:58.761Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 2
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "lilkenji10",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
    "key": "creator-kick-sergioeleven",
    "kind": "clip",
    "topic": "SergioEleven (kick, Pools, Hot Tubs & Bikinis)",
-   "why": "1 clip(s) with 2,494 views in the last day",
+   "why": "1 clip(s) with 3,929 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -218,10 +95,10 @@
      "url": "https://kick.com/sergioeleven/clips/clip_01M8D5M33YWHD2B9QV0ZKR6ETM",
      "publisher": "Kick · SergioEleven",
      "date": "2026-11-27T00:14:33.544802Z",
-     "metric": "2494 clip views"
+     "metric": "3929 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -244,10 +121,92 @@
    "score": 45
   },
   {
+   "key": "creator-kick-hazchiz",
+   "kind": "clip",
+   "topic": "Hazchiz (kick, Slots & Casino)",
+   "why": "2 clip(s) with 3,605 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "WIN GATES 2500 $800 ",
+     "url": "https://kick.com/hazchiz/clips/clip_01M8FYM5D340X5QVJWN057HFPQ",
+     "publisher": "Kick · Hazchiz",
+     "date": "2026-11-28T02:09:59.918227Z",
+     "metric": "1820 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "WIN RULETA Y BACCARAT",
+     "url": "https://kick.com/hazchiz/clips/clip_01M8FZ0MQ795Z386YF6AGVYY0D",
+     "publisher": "Kick · Hazchiz",
+     "date": "2026-11-28T02:17:22.258247Z",
+     "metric": "1785 clip views"
+    }
+   ],
+   "researched": "2026-11-28T19:57:26.337Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "Slots & Casino viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Hazchiz",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-gabepeixe",
+   "kind": "clip",
+   "topic": "gabepeixe (kick, Grand Theft Auto VI (GTA))",
+   "why": "1 clip(s) with 3,024 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "kkkkkkkkkkkkkkkkkkkkk",
+     "url": "https://kick.com/gabepeixe/clips/clip_01M8D6P0C3FMGX1KXYN3C06AY5",
+     "publisher": "Kick · gabepeixe",
+     "date": "2026-11-27T00:32:39.330488Z",
+     "metric": "3024 clip views"
+    }
+   ],
+   "researched": "2026-11-28T19:57:26.337Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Grand Theft Auto VI (GTA) viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "gabepeixe",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
    "key": "creator-kick-amadeuszferrari",
    "kind": "clip",
    "topic": "AmadeuszFerrari (kick, IRL)",
-   "why": "2 clip(s) with 1,963 views in the last day",
+   "why": "2 clip(s) with 2,881 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -255,7 +214,7 @@
      "url": "https://kick.com/amadeuszferrari/clips/clip_01M8D9AVV918VT1N6QJERTWW1S",
      "publisher": "Kick · AmadeuszFerrari",
      "date": "2026-11-27T01:19:10.297935Z",
-     "metric": "1183 clip views"
+     "metric": "1521 clip views"
     },
     {
      "source": "kick",
@@ -263,10 +222,10 @@
      "url": "https://kick.com/amadeuszferrari/clips/clip_01M8DJD6FGYC3Y82NRRST2S200",
      "publisher": "Kick · AmadeuszFerrari",
      "date": "2026-11-27T03:57:40.905136Z",
-     "metric": "780 clip views"
+     "metric": "1360 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -292,7 +251,7 @@
    "key": "creator-kick-aylin_go7",
    "kind": "clip",
    "topic": "Aylin_GO7 (kick, Just Chatting)",
-   "why": "2 clip(s) with 1,918 views in the last day",
+   "why": "2 clip(s) with 2,641 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -300,7 +259,7 @@
      "url": "https://kick.com/aylin-go7/clips/clip_01M8D9YPCJ4FCRGX4BWQ8B7EJQ",
      "publisher": "Kick · Aylin_GO7",
      "date": "2026-11-27T01:29:47.418912Z",
-     "metric": "1102 clip views"
+     "metric": "1542 clip views"
     },
     {
      "source": "kick",
@@ -308,10 +267,10 @@
      "url": "https://kick.com/aylin-go7/clips/clip_01M8DAWN4YFRJE0B67NFGJ843G",
      "publisher": "Kick · Aylin_GO7",
      "date": "2026-11-27T01:46:21.834153Z",
-     "metric": "816 clip views"
+     "metric": "1099 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -334,21 +293,58 @@
    "score": 45
   },
   {
-   "key": "creator-kick-gabepeixe",
+   "key": "creator-kick-lilkenji10",
    "kind": "clip",
-   "topic": "gabepeixe (kick, Grand Theft Auto VI (GTA))",
-   "why": "1 clip(s) with 1,823 views in the last day",
+   "topic": "lilkenji10 (kick, Just Chatting)",
+   "why": "1 clip(s) with 2,071 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "kkkkkkkkkkkkkkkkkkkkk",
-     "url": "https://kick.com/gabepeixe/clips/clip_01M8D6P0C3FMGX1KXYN3C06AY5",
-     "publisher": "Kick · gabepeixe",
-     "date": "2026-11-27T00:32:39.330488Z",
-     "metric": "1823 clip views"
+     "title": "forcing people from Tiktok to follow us on KICK 😭",
+     "url": "https://kick.com/lilkenji10/clips/clip_01M8FF525ZECWZ0385E82X723C",
+     "publisher": "Kick · lilkenji10",
+     "date": "2026-11-27T21:39:40.806686Z",
+     "metric": "2071 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "lilkenji10",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-raoufbelkacemi",
+   "kind": "clip",
+   "topic": "RaoufBelkacemi (kick, Grand Theft Auto VI (GTA))",
+   "why": "1 clip(s) with 1,555 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "hh",
+     "url": "https://kick.com/raoufbelkacemi/clips/clip_01M8D8K878HCDJ0MRFQQA5TXAM",
+     "publisher": "Kick · RaoufBelkacemi",
+     "date": "2026-11-27T01:06:13.007779Z",
+     "metric": "1555 clip views"
+    }
+   ],
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -365,44 +361,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "gabepeixe",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-evgn38",
-   "kind": "clip",
-   "topic": "EVGN38 (kick, Games + Demos)",
-   "why": "1 clip(s) with 1,028 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "wibedance evgn38_",
-     "url": "https://kick.com/evgn38/clips/clip_01M8FHM0R7FRSQB4V8JG3YPVWD",
-     "publisher": "Kick · EVGN38",
-     "date": "2026-11-27T22:22:42.289099Z",
-     "metric": "1028 clip views"
-    }
-   ],
-   "researched": "2026-11-28T07:40:58.761Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Games + Demos viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "EVGN38",
+   "creator": "RaoufBelkacemi",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -411,7 +370,7 @@
    "key": "creator-kick-bocade09",
    "kind": "clip",
    "topic": "bocade09 (kick, Just Chatting)",
-   "why": "1 clip(s) with 968 views in the last day",
+   "why": "1 clip(s) with 1,346 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -419,10 +378,10 @@
      "url": "https://kick.com/bocade09/clips/clip_01M8ENSZVGH9N0DX8FWERMM8A7",
      "publisher": "Kick · bocade09",
      "date": "2026-11-27T14:16:13.700345Z",
-     "metric": "968 clip views"
+     "metric": "1346 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -445,21 +404,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-moncefgr",
+   "key": "creator-kick-keneski",
    "kind": "clip",
-   "topic": "MONCEFGR (kick, Garena Free Fire Max)",
-   "why": "1 clip(s) with 924 views in the last day",
+   "topic": "Keneski (kick, EA Sports FC 27)",
+   "why": "1 clip(s) with 1,316 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "مسلم كغول جديد مسلم",
-     "url": "https://kick.com/moncefgr/clips/clip_01M8F0F84R1DYQRE4QVRGPE3SJ",
-     "publisher": "Kick · MONCEFGR",
-     "date": "2026-11-27T17:23:15.562854Z",
-     "metric": "924 clip views"
+     "title": "Frenkie+ Llorente",
+     "url": "https://kick.com/keneski/clips/clip_01M8FB38QZ4KFJ2CRQZ7GZKGSD",
+     "publisher": "Kick · Keneski",
+     "date": "2026-11-27T20:29:12.238903Z",
+     "metric": "1316 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -467,7 +426,7 @@
     ],
     "items": 1
    },
-   "audience": "Garena Free Fire Max viewers",
+   "audience": "EA Sports FC 27 viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -476,7 +435,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "MONCEFGR",
+   "creator": "Keneski",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -485,7 +444,7 @@
    "key": "creator-kick-manni_1980",
    "kind": "clip",
    "topic": "manni_1980 (kick, IRL)",
-   "why": "1 clip(s) with 889 views in the last day",
+   "why": "1 clip(s) with 1,230 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -493,10 +452,10 @@
      "url": "https://kick.com/manni_1980/clips/clip_01M8E43QRYBVWZVJGM4EH0MK8Y",
      "publisher": "Kick · manni_1980",
      "date": "2026-11-27T09:07:58.579828Z",
-     "metric": "889 clip views"
+     "metric": "1230 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -519,21 +478,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-pepy2701",
+   "key": "creator-kick-miranouri20",
    "kind": "clip",
-   "topic": "pepy2701 (kick, Grand Theft Auto VI (GTA))",
-   "why": "1 clip(s) with 869 views in the last day",
+   "topic": "miranouri20 (kick, Just Chatting)",
+   "why": "1 clip(s) with 1,126 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "F THAT CHIMP",
-     "url": "https://kick.com/pepy2701/clips/clip_01M8EVQAF3ZV97ZAFFTKJXV7FE",
-     "publisher": "Kick · pepy2701",
-     "date": "2026-11-27T16:00:57.061118Z",
-     "metric": "869 clip views"
+     "title": "nn",
+     "url": "https://kick.com/miranouri20/clips/clip_01M8FPW5N2BG69KZ5MC7GVQAK4",
+     "publisher": "Kick · miranouri20",
+     "date": "2026-11-27T23:54:03.180213Z",
+     "metric": "1126 clip views"
     }
    ],
-   "researched": "2026-11-28T07:40:58.761Z",
+   "researched": "2026-11-28T19:57:26.337Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -541,7 +500,7 @@
     ],
     "items": 1
    },
-   "audience": "Grand Theft Auto VI (GTA) viewers",
+   "audience": "Just Chatting viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -550,7 +509,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "pepy2701",
+   "creator": "miranouri20",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45

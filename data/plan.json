@@ -1,5 +1,5 @@
 {
- "at": "2026-11-28T07:40:58.761Z",
+ "at": "2026-11-28T19:57:26.337Z",
  "days": [
   {
    "date": "2026-11-28",
@@ -24,7 +24,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 8,183 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-lilkenji10",
@@ -35,7 +35,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 2,890 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -51,28 +51,17 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 1,823 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
-     "key": "creator-kick-evgn38",
-     "topic": "EVGN38 (kick, Games + Demos)",
+     "key": "creator-kick-keneski",
+     "topic": "Keneski (kick, EA Sports FC 27)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 1,028 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-moncefgr",
-     "topic": "MONCEFGR (kick, Garena Free Fire Max)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 924 views in the last day",
+     "why": "1 clip(s) with 1,316 views in the last day",
      "status": "new"
     }
    ]
@@ -109,7 +98,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 3,513 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-aylin_go7",
@@ -120,7 +109,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 1,918 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -128,14 +117,14 @@
    "date": "2026-12-03",
    "slots": [
     {
-     "key": "creator-kick-pepy2701",
-     "topic": "pepy2701 (kick, Grand Theft Auto VI (GTA))",
+     "key": "creator-kick-raoufbelkacemi",
+     "topic": "RaoufBelkacemi (kick, Grand Theft Auto VI (GTA))",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 869 views in the last day",
+     "why": "1 clip(s) with 1,555 views in the last day",
      "status": "new"
     }
    ]
@@ -147,29 +136,17 @@
  ],
  "replaced": [
   {
-   "topic": "traedakidd (kick, Just Chatting)",
+   "topic": "EVGN38 (kick, Games + Demos)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "3li_Boltx (kick, IRL)",
+   "topic": "MONCEFGR (kick, Garena Free Fire Max)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "unqnanda1 (kick, Battlegrounds Mobile India)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "TheNicoleT (kick, ASMR)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "tjnv (kick, Grand Theft Auto V (GTA))",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "achtenWlodar (kick, Just Chatting)",
+   "topic": "pepy2701 (kick, Grand Theft Auto VI (GTA))",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 2
+ "kept": 7
 }
