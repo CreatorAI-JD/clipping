@@ -1,5 +1,5 @@
 {
- "at": "2026-11-29T07:19:07.608Z",
+ "at": "2026-11-29T20:27:15.980Z",
  "days": [
   {
    "date": "2026-11-29",
@@ -13,7 +13,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 5,690 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-bocade09",
@@ -24,7 +24,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "3 clip(s) with 3,569 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-oricardoaragao",
@@ -35,24 +35,13 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 1,382 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
   {
    "date": "2026-11-30",
    "slots": [
-    {
-     "key": "creator-kick-ivanech",
-     "topic": "Ivanech (kick, League of Legends)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 1,036 views in the last day",
-     "status": "new"
-    },
     {
      "key": "creator-kick-anaplayzz",
      "topic": "AnaPlayzz (kick, Grand Theft Auto V (GTA))",
@@ -62,17 +51,17 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 1,029 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
-     "key": "creator-kick-armando33a1",
-     "topic": "armando33a1 (kick, Free Fire)",
+     "key": "creator-kick-elzeein",
+     "topic": "ElZeein (kick, Special Events)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 977 views in the last day",
+     "why": "1 clip(s) with 48,375 views in the last day",
      "status": "new"
     }
    ]
@@ -109,7 +98,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,277 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -117,14 +106,14 @@
    "date": "2026-12-04",
    "slots": [
     {
-     "key": "creator-kick-pepy2701",
-     "topic": "pepy2701 (kick, Grand Theft Auto VI (GTA))",
+     "key": "creator-kick-bokoen",
+     "topic": "Bokoen (kick, Grand Theft Auto VI (GTA))",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 943 views in the last day",
+     "why": "1 clip(s) with 2,262 views in the last day",
      "status": "new"
     }
    ]
@@ -136,37 +125,17 @@
  ],
  "replaced": [
   {
-   "topic": "SergioEleven (kick, Pools, Hot Tubs & Bikinis)",
+   "topic": "Ivanech (kick, League of Legends)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "misshenley (kick, Slots & Casino)",
+   "topic": "armando33a1 (kick, Free Fire)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "lilkenji10 (kick, Just Chatting)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "gabepeixe (kick, Grand Theft Auto VI (GTA))",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Keneski (kick, EA Sports FC 27)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "AmadeuszFerrari (kick, IRL)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Aylin_GO7 (kick, Just Chatting)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "RaoufBelkacemi (kick, Grand Theft Auto VI (GTA))",
+   "topic": "pepy2701 (kick, Grand Theft Auto VI (GTA))",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 1
+ "kept": 6
 }
