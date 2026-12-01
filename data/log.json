@@ -1,5 +1,14 @@
 [
  {
+  "at": "2026-12-01T01:54:47.161Z",
+  "ok": true,
+  "investigated": 39,
+  "opportunities": 23,
+  "planned": 11,
+  "usd": 0.00091605,
+  "errors": 0
+ },
+ {
   "at": "2026-11-30T08:09:06.559Z",
   "ok": true,
   "investigated": 76,
