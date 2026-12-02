@@ -1,26 +1,98 @@
 {
- "at": "2026-12-01T01:54:47.161Z",
+ "at": "2026-12-02T02:12:42.912Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 11 opportunities with citations",
- "investigated": 39,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
+ "investigated": 42,
  "opportunities": [
+  {
+   "key": "copyright-gta-issues",
+   "kind": "faceless",
+   "topic": "GTA 6 and Copyright Issues",
+   "why": "The topic of copyright in relation to GTA 6 is gaining attention, especially with discussions around its weaponization.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "GTA 6 and the weaponization of copyright",
+     "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+     "publisher": "Hacker News",
+     "date": "2026-12-01T21:01:18Z",
+     "metric": "212 points"
+    }
+   ],
+   "researched": "2026-12-02T02:12:42.912Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "GTA fans, gamers, content creators",
+   "format": "explainer",
+   "hook": "Explore the implications of copyright in the gaming industry, particularly with GTA 6.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.39,
+   "niche": true,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 49.4
+  },
+  {
+   "key": "creator-kick-butisito",
+   "kind": "clip",
+   "topic": "BUTIsito (kick, Just Chatting)",
+   "why": "1 clip(s) with 166,284 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "fafsfasfasfafasfsasfs",
+     "url": "https://kick.com/butisito/clips/clip_01M8QS05FFY0D37C1QGEEQP9S2",
+     "publisher": "Kick · BUTIsito",
+     "date": "2026-12-01T03:05:26.373671Z",
+     "metric": "166284 clip views"
+    }
+   ],
+   "researched": "2026-12-02T02:12:42.912Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "BUTIsito",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
   {
    "key": "creator-kick-oumb",
    "kind": "clip",
    "topic": "oumb (kick, Just Chatting)",
-   "why": "1 clip(s) with 76,599 views in the last day",
+   "why": "1 clip(s) with 44,077 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Blade confirms below knee amputation",
-     "url": "https://kick.com/oumb/clips/clip_01M8N92TQCYGF7E93PYK3FRCCR",
+     "title": "Blade leg update",
+     "url": "https://kick.com/oumb/clips/clip_01M8SSBADKEF6Z27TGJW7X7CKF",
      "publisher": "Kick · oumb",
-     "date": "2026-11-30T03:51:16.896067Z",
-     "metric": "76599 clip views"
+     "date": "2026-12-01T21:50:50.861674Z",
+     "metric": "44077 clip views"
     }
    ],
-   "researched": "2026-12-01T01:54:47.161Z",
+   "researched": "2026-12-02T02:12:42.912Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -43,58 +115,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-hadeslonerr",
+   "key": "creator-kick-nanez_zz",
    "kind": "clip",
-   "topic": "HadesLonerR (kick, Slots & Casino)",
-   "why": "1 clip(s) with 6,607 views in the last day",
+   "topic": "Nanez_Zz (kick, Rainbow Six Siege)",
+   "why": "1 clip(s) with 8,217 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Дедуля камбэкнул",
-     "url": "https://kick.com/hadeslonerr/clips/clip_01M8NANQ7623B860DYADJA9MP7",
-     "publisher": "Kick · HadesLonerR",
-     "date": "2026-11-30T04:17:16.141733Z",
-     "metric": "6607 clip views"
+     "title": "Forzando caída de la silla ",
+     "url": "https://kick.com/nanez-zz/clips/clip_01M8SC4C7S9F44DHM0AK2N5YCR",
+     "publisher": "Kick · Nanez_Zz",
+     "date": "2026-12-01T17:59:19.657156Z",
+     "metric": "8217 clip views"
     }
    ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "HadesLonerR",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-levelheadeds",
-   "kind": "clip",
-   "topic": "Levelheadeds (kick, Rainbow Six Siege)",
-   "why": "1 clip(s) with 6,103 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "wtaf noooooooooooooo",
-     "url": "https://kick.com/levelheadeds/clips/clip_01M8MYQQ1SHY32QD1T5NVT3WT9",
-     "publisher": "Kick · Levelheadeds",
-     "date": "2026-11-30T00:47:43.016471Z",
-     "metric": "6103 clip views"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
+   "researched": "2026-12-02T02:12:42.912Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -111,27 +146,27 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Levelheadeds",
+   "creator": "Nanez_Zz",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-thatguygp",
+   "key": "creator-kick-destiny",
    "kind": "clip",
-   "topic": "thatguygp (kick, Fortnite)",
-   "why": "1 clip(s) with 5,210 views in the last day",
+   "topic": "Destiny (kick, Minecraft)",
+   "why": "1 clip(s) with 7,680 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "When your the only one awake in NP 4.0 WL | Jamal",
-     "url": "https://kick.com/thatguygp/clips/clip_01M8NVS88YAH8QRF48Z73BDNGD",
-     "publisher": "Kick · thatguygp",
-     "date": "2026-11-30T09:17:18.303055Z",
-     "metric": "5210 clip views"
+     "title": "fshbsfbsfb",
+     "url": "https://kick.com/destiny/clips/clip_01M8QGP2264R83X1SXYWTYDZB1",
+     "publisher": "Kick · Destiny",
+     "date": "2026-12-01T00:39:53.297032Z",
+     "metric": "7680 clip views"
     }
    ],
-   "researched": "2026-12-01T01:54:47.161Z",
+   "researched": "2026-12-02T02:12:42.912Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -139,7 +174,7 @@
     ],
     "items": 1
    },
-   "audience": "Fortnite viewers",
+   "audience": "Minecraft viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -148,27 +183,27 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "thatguygp",
+   "creator": "Destiny",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-radiantsol",
+   "key": "creator-kick-xqc",
    "kind": "clip",
-   "topic": "RadiantSol (kick, Marathon)",
-   "why": "1 clip(s) with 4,648 views in the last day",
+   "topic": "xQc (kick, Factorio)",
+   "why": "1 clip(s) with 7,249 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Incrimination?",
-     "url": "https://kick.com/radiantsol/clips/clip_01M8NG920FFWVRFST7AZ39ZHTZ",
-     "publisher": "Kick · RadiantSol",
-     "date": "2026-11-30T05:55:09.986132Z",
-     "metric": "4648 clip views"
+     "title": "dgtnsfzbhfshb",
+     "url": "https://kick.com/xqc/clips/clip_01M8QFX408QCF3SDZVN5F97RYH",
+     "publisher": "Kick · xQc",
+     "date": "2026-12-01T00:27:22.870267Z",
+     "metric": "7249 clip views"
     }
    ],
-   "researched": "2026-12-01T01:54:47.161Z",
+   "researched": "2026-12-02T02:12:42.912Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -176,7 +211,7 @@
     ],
     "items": 1
    },
-   "audience": "Marathon viewers",
+   "audience": "Factorio viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -185,27 +220,27 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "RadiantSol",
+   "creator": "xQc",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-cg5natch",
+   "key": "creator-kick-blueface",
    "kind": "clip",
-   "topic": "CG5NATCH (kick, Indie Games)",
-   "why": "1 clip(s) with 2,890 views in the last day",
+   "topic": "Blueface (kick, IRL)",
+   "why": "1 clip(s) with 5,336 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "killing and slots",
-     "url": "https://kick.com/cg5natch/clips/clip_01M8P2AJH88GH15J2QMVW8K409",
-     "publisher": "Kick · CG5NATCH",
-     "date": "2026-11-30T11:09:32.150059Z",
-     "metric": "2890 clip views"
+     "title": "grown",
+     "url": "https://kick.com/blueface/clips/clip_01M8SDD7CC64FY40CTK4Q68QYY",
+     "publisher": "Kick · Blueface",
+     "date": "2026-12-01T18:21:21.734523Z",
+     "metric": "5336 clip views"
     }
    ],
-   "researched": "2026-12-01T01:54:47.161Z",
+   "researched": "2026-12-02T02:12:42.912Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -213,7 +248,7 @@
     ],
     "items": 1
    },
-   "audience": "Indie Games viewers",
+   "audience": "IRL viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -222,41 +257,242 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "CG5NATCH",
+   "creator": "Blueface",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-ceotenacity",
+   "key": "creator-kick-rraenee",
    "kind": "clip",
-   "topic": "ceotenacity (kick, Slots & Casino)",
-   "why": "2 clip(s) with 2,757 views in the last day",
+   "topic": "RRaenee (kick, Grand Theft Auto V (GTA))",
+   "why": "2 clip(s) with 4,741 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "2800$",
-     "url": "https://kick.com/ceotenacity/clips/clip_01M8PM6Q0K4AESSNSD5V0CT7HX",
-     "publisher": "Kick · ceotenacity",
-     "date": "2026-11-30T16:22:39.225483Z",
-     "metric": "1928 clip views"
+     "title": "McGregor sait",
+     "url": "https://kick.com/rraenee/clips/clip_01M8SKN1MMSTE0ZSFFMEX4EE9E",
+     "publisher": "Kick · RRaenee",
+     "date": "2026-12-01T20:10:28.607921Z",
+     "metric": "2427 clip views"
     },
     {
      "source": "kick",
-     "title": "octo attack ww",
-     "url": "https://kick.com/ceotenacity/clips/clip_01M8PPBWBQ34CRGHQXF2M0Q875",
-     "publisher": "Kick · ceotenacity",
-     "date": "2026-11-30T17:00:08.457083Z",
-     "metric": "829 clip views"
+     "title": "sully ezildi",
+     "url": "https://kick.com/rraenee/clips/clip_01M8SKRSAW8CBWWZYFYVH27ZJA",
+     "publisher": "Kick · RRaenee",
+     "date": "2026-12-01T20:12:16.236333Z",
+     "metric": "2314 clip views"
     }
    ],
-   "researched": "2026-12-01T01:54:47.161Z",
+   "researched": "2026-12-02T02:12:42.912Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "kick"
     ],
     "items": 2
+   },
+   "audience": "Grand Theft Auto V (GTA) viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "RRaenee",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-buddha",
+   "kind": "clip",
+   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+   "why": "1 clip(s) with 3,648 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "The Last Brick Boy Standing",
+     "url": "https://kick.com/buddha/clips/clip_01M8R17F75KW83F88TKT13GHR2",
+     "publisher": "Kick · Buddha",
+     "date": "2026-12-01T05:32:01.03984Z",
+     "metric": "3648 clip views"
+    }
+   ],
+   "researched": "2026-12-02T02:12:42.912Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Grand Theft Auto V (GTA) viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Buddha",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-maddyson",
+   "kind": "clip",
+   "topic": "Maddyson (kick, Blasphemous)",
+   "why": "2 clip(s) with 2,418 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "прадена оставили",
+     "url": "https://kick.com/maddyson/clips/clip_01M8RHQFZ7HS2XJGJTPAF7KJR9",
+     "publisher": "Kick · Maddyson",
+     "date": "2026-12-01T10:17:30.852667Z",
+     "metric": "1532 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "Мэд жёстко про Давга",
+     "url": "https://kick.com/maddyson/clips/clip_01M8SK88B8YV0SSX6CKQ01KNZV",
+     "publisher": "Kick · Maddyson",
+     "date": "2026-12-01T20:03:50.451049Z",
+     "metric": "886 clip views"
+    }
+   ],
+   "researched": "2026-12-02T02:12:42.912Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "Blasphemous viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Maddyson",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-predatorpoachers",
+   "kind": "clip",
+   "topic": "PredatorPoachers (kick, IRL)",
+   "why": "1 clip(s) with 2,189 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "16",
+     "url": "https://kick.com/predatorpoachers/clips/clip_01M8SWRD6SA4YG6VABS3A687N5",
+     "publisher": "Kick · PredatorPoachers",
+     "date": "2026-12-01T22:49:18.459442Z",
+     "metric": "2189 clip views"
+    }
+   ],
+   "researched": "2026-12-02T02:12:42.912Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "IRL viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "PredatorPoachers",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-werlyb",
+   "kind": "clip",
+   "topic": "Werlyb (kick, League of Legends)",
+   "why": "2 clip(s) with 2,082 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "WERLYB HABLA DE NATE",
+     "url": "https://kick.com/werlyb/clips/clip_01M8SQ5F2ZBR1KVDAE6EA31769",
+     "publisher": "Kick · Werlyb",
+     "date": "2026-12-01T21:11:59.229712Z",
+     "metric": "1233 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "EN PLAN",
+     "url": "https://kick.com/werlyb/clips/clip_01M8SGNYSNPJP50TZKRGXDS5H1",
+     "publisher": "Kick · Werlyb",
+     "date": "2026-12-01T19:18:55.607217Z",
+     "metric": "849 clip views"
+    }
+   ],
+   "researched": "2026-12-02T02:12:42.912Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "League of Legends viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Werlyb",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-ashleyadamss",
+   "kind": "clip",
+   "topic": "ashleyadamss (kick, Slots & Casino)",
+   "why": "1 clip(s) with 1,559 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "fat 3k usd win",
+     "url": "https://kick.com/ashleyadamss/clips/clip_01M8RW0GQK56TVE4GR5EC9C106",
+     "publisher": "Kick · ashleyadamss",
+     "date": "2026-12-01T13:17:09.482732Z",
+     "metric": "1559 clip views"
+    }
+   ],
+   "researched": "2026-12-02T02:12:42.912Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
    },
    "audience": "Slots & Casino viewers",
    "format": "clip",
@@ -267,597 +503,10 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "ceotenacity",
+   "creator": "ashleyadamss",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
-  },
-  {
-   "key": "creator-kick-naimdarrechi",
-   "kind": "clip",
-   "topic": "NaimDarrechi (kick, IRL)",
-   "why": "1 clip(s) with 2,185 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "escapate",
-     "url": "https://kick.com/naimdarrechi/clips/clip_01M8Q550VZBX9GKY85EQAXVVG7",
-     "publisher": "Kick · NaimDarrechi",
-     "date": "2026-11-30T21:18:15.997748Z",
-     "metric": "2185 clip views"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "NaimDarrechi",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-capped",
-   "kind": "clip",
-   "topic": "Capped (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 2,037 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Snow informs Breakwood about Adam's warehouse",
-     "url": "https://kick.com/capped/clips/clip_01M8PS64YHAFE3ZG9H5D282SS5",
-     "publisher": "Kick · Capped",
-     "date": "2026-11-30T17:57:01.345931Z",
-     "metric": "2037 clip views"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Grand Theft Auto V (GTA) viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Capped",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-captaingee",
-   "kind": "clip",
-   "topic": "CaptainGee (kick, IRL)",
-   "why": "1 clip(s) with 1,643 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "GTA AFRICA ",
-     "url": "https://kick.com/captaingee/clips/clip_01M8PHC5AFCHZYKH66249ZGRG3",
-     "publisher": "Kick · CaptainGee",
-     "date": "2026-11-30T15:33:37.096918Z",
-     "metric": "1643 clip views"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "CaptainGee",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-kangjoel",
-   "kind": "clip",
-   "topic": "kangjoel (kick, IRL)",
-   "why": "1 clip(s) with 1,331 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "ded",
-     "url": "https://kick.com/kangjoel/clips/clip_01M8NK7WDYGECKWEANWDA70741",
-     "publisher": "Kick · kangjoel",
-     "date": "2026-11-30T06:46:14.789612Z",
-     "metric": "1331 clip views"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "kangjoel",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-saab",
-   "kind": "clip",
-   "topic": "Saab (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 1,233 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Tom Shoots Commissioner Dawson",
-     "url": "https://kick.com/saab/clips/clip_01M8Q8PMA71AD9253NNR5YZ7RZ",
-     "publisher": "Kick · Saab",
-     "date": "2026-11-30T22:20:55.898331Z",
-     "metric": "1233 clip views"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Grand Theft Auto V (GTA) viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Saab",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "drivers-open-source",
-   "kind": "faceless",
-   "topic": "Open-source Drivers",
-   "why": "The development of clean-room, open-source drivers is a trending topic in tech communities, especially for Nvidia GPUs.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-     "url": "https://github.com/QuixiAI/nvdriver",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T12:24:47Z",
-     "metric": "799 points"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-     "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T13:15:32Z",
-     "metric": "315 points"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-     "url": "https://devicedaw.github.io/",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T19:18:14Z",
-     "metric": "95 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 4
-   },
-   "audience": "tech enthusiasts, gamers",
-   "format": "technology",
-   "hook": "Discover the latest in open-source drivers for Nvidia GPUs!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "developer-game",
-   "kind": "faceless",
-   "topic": "Game Developer News",
-   "why": "The passing of a notable game developer can impact the gaming community and spark discussions about their contributions.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T19:15:22Z",
-     "metric": "404 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, industry professionals",
-   "format": "story",
-   "hook": "Remembering the legacy of a fallen game developer.",
-   "difficulty": 2,
-   "risks": [
-    "tragedy",
-    "sensitive topic: check before covering"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.4
-  },
-  {
-   "key": "technology-transistor",
-   "kind": "faceless",
-   "topic": "Transistor Technology",
-   "why": "The advancements in transistor technology can influence gaming hardware and performance.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "A 5090 has more transistors than existed on the planet in 1972",
-     "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T18:28:15Z",
-     "metric": "321 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "tech enthusiasts, gamers",
-   "format": "technology",
-   "hook": "How do modern GPUs compare to past technology?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.4
-  },
-  {
-   "key": "devices-ios-legacy",
-   "kind": "faceless",
-   "topic": "iOS on Legacy Devices",
-   "why": "The adaptation of iOS on older devices can resonate with gamers interested in retro gaming.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "iOS on iPod Nano",
-     "url": "https://github.com/nfzerox/iOSOniPodNano",
-     "publisher": "Hacker News",
-     "date": "2026-11-28T14:54:24Z",
-     "metric": "156 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, tech enthusiasts",
-   "format": "explainer",
-   "hook": "Can older devices still run modern operating systems?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.4
-  },
-  {
-   "key": "cryptanalysis-developments",
-   "kind": "faceless",
-   "topic": "Cryptanalysis Developments",
-   "why": "Recent cryptanalytic results have sparked interest in security and AI, relevant to gaming and online security.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Cryptanalytic result from Anthropic: paper title leaked",
-     "url": "https://twitter.com/justalexoki/status/2127397764250456277",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T15:41:36Z",
-     "metric": "514 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "security professionals, gamers",
-   "format": "facts",
-   "hook": "What does the latest cryptanalysis reveal about AI security?",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20
-  },
-  {
-   "key": "athletes-trending",
-   "kind": "faceless",
-   "topic": "Trending Athletes",
-   "why": "Athletes trending in the news can connect to gaming culture, especially in sports games.",
-   "sources": [
-    {
-     "source": "googleTrends",
-     "title": "jaelan phillips",
-     "url": "https://www.panthers.com/news/small-changes-in-jaelan-phillips-routine-are-making-a-big-difference-for-panthers-blueprint",
-     "publisher": "Panthers.com",
-     "date": "Mon, 30 Nov 2026 17:40:00 -0800",
-     "metric": "1000+"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "googleTrends"
-    ],
-    "items": 1
-   },
-   "audience": "sports gamers, fans",
-   "format": "list",
-   "hook": "Who are the athletes making headlines this week?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.36,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.6
-  },
-  {
-   "key": "llms",
-   "kind": "faceless",
-   "topic": "AI and LLMs",
-   "why": "The creation of LLMs with initial weights from advanced AI models is a hot topic in AI development.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-     "url": "https://weights-as-code.pages.dev/",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T13:00:19Z",
-     "metric": "481 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "AI developers, gamers",
-   "format": "technology",
-   "hook": "How are AI models evolving with new techniques?",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.4
-  },
-  {
-   "key": "frontiers-pacing-technology",
-   "kind": "faceless",
-   "topic": "Pacing Technology Frontiers",
-   "why": "The discussion on pacing technological advancements is relevant to the gaming industry and its future.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "We Must Pace the Frontier, Part 2",
-     "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T13:35:52Z",
-     "metric": "365 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "tech enthusiasts, gamers",
-   "format": "explainer",
-   "hook": "What does it mean to pace the frontier of technology?",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.4
-  },
-  {
-   "key": "cryptography-lattice",
-   "kind": "faceless",
-   "topic": "Lattice Cryptography",
-   "why": "New findings in lattice cryptography could have implications for gaming security and online transactions.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-     "url": "https://cirg.org/statements/1/?dedupe",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T22:55:32Z",
-     "metric": "301 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "security professionals, gamers",
-   "format": "facts",
-   "hook": "What are the latest breakthroughs in cryptography?",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.4
-  },
-  {
-   "key": "agent-harnesses",
-   "kind": "faceless",
-   "topic": "Agent Harnesses in AI",
-   "why": "Understanding agent harnesses can provide insights into AI applications in gaming.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "A Visual Guide to Agent Harnesses",
-     "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T16:45:17Z",
-     "metric": "175 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "AI developers, gamers",
-   "format": "technology",
-   "hook": "What are agent harnesses and how do they work?",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.4
-  },
-  {
-   "key": "cybersecurity-public-sector",
-   "kind": "faceless",
-   "topic": "Cybersecurity in the Public Sector",
-   "why": "Cybersecurity developments are crucial for online gaming safety and privacy.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
-     "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-     "publisher": "Hacker News",
-     "date": "2026-11-30T15:52:05Z",
-     "metric": "140 points"
-    }
-   ],
-   "researched": "2026-12-01T01:54:47.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "security professionals, gamers",
-   "format": "facts",
-   "hook": "How are public sector cyberdefenders enhancing security?",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.4
   }
  ]
 }
