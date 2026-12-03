@@ -1,78 +1,40 @@
 {
- "at": "2026-12-02T02:12:42.912Z",
+ "at": "2026-12-03T07:05:56.139Z",
  "days": [
-  {
-   "date": "2026-12-02",
-   "slots": [
-    {
-     "key": "creator-kick-butisito",
-     "topic": "BUTIsito (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 166,284 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-nanez_zz",
-     "topic": "Nanez_Zz (kick, Rainbow Six Siege)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 8,217 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-destiny",
-     "topic": "Destiny (kick, Minecraft)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 7,680 views in the last day",
-     "status": "new"
-    }
-   ]
-  },
   {
    "date": "2026-12-03",
    "slots": [
     {
-     "key": "creator-kick-xqc",
-     "topic": "xQc (kick, Factorio)",
+     "key": "creator-kick-brunenger",
+     "topic": "Brunenger (kick, Just Chatting)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 7,249 views in the last day",
+     "why": "1 clip(s) with 11,149 views in the last day",
      "status": "new"
     },
     {
-     "key": "creator-kick-blueface",
-     "topic": "Blueface (kick, IRL)",
+     "key": "creator-kick-yung777mck",
+     "topic": "yung777mck (kick, Slots & Casino)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 5,336 views in the last day",
+     "why": "3 clip(s) with 8,661 views in the last day",
      "status": "new"
     },
     {
-     "key": "creator-kick-rraenee",
-     "topic": "RRaenee (kick, Grand Theft Auto V (GTA))",
+     "key": "creator-kick-elmiillor",
+     "topic": "ElmiilloR (kick, League of Legends)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "2 clip(s) with 4,741 views in the last day",
+     "why": "2 clip(s) with 3,317 views in the last day",
      "status": "new"
     }
    ]
@@ -81,36 +43,36 @@
    "date": "2026-12-04",
    "slots": [
     {
-     "key": "creator-kick-maddyson",
-     "topic": "Maddyson (kick, Blasphemous)",
+     "key": "creator-kick-fedhss",
+     "topic": "fedhss (kick, IRL)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "2 clip(s) with 2,418 views in the last day",
+     "why": "1 clip(s) with 2,283 views in the last day",
      "status": "new"
     },
     {
-     "key": "creator-kick-werlyb",
-     "topic": "Werlyb (kick, League of Legends)",
+     "key": "creator-kick-gaules",
+     "topic": "Gaules (kick, Counter-Strike 2)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "2 clip(s) with 2,082 views in the last day",
+     "why": "1 clip(s) with 1,761 views in the last day",
      "status": "new"
     },
     {
-     "key": "creator-kick-ashleyadamss",
-     "topic": "ashleyadamss (kick, Slots & Casino)",
+     "key": "creator-kick-asmongold",
+     "topic": "asmongold (kick, Grand Theft Auto VI (GTA))",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 1,559 views in the last day",
+     "why": "1 clip(s) with 1,635 views in the last day",
      "status": "new"
     }
    ]
@@ -121,91 +83,110 @@
   },
   {
    "date": "2026-12-06",
-   "slots": [
-    {
-     "key": "creator-kick-oumb",
-     "topic": "oumb (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 44,077 views in the last day",
-     "status": "kept"
-    }
-   ]
+   "slots": []
   },
   {
    "date": "2026-12-07",
    "slots": [
     {
-     "key": "creator-kick-buddha",
-     "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+     "key": "creator-kick-destiny",
+     "topic": "Destiny (kick, Just Chatting)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 3,648 views in the last day",
+     "why": "1 clip(s) with 2,444 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-coscu",
+     "topic": "Coscu (kick, League of Legends)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "2 clip(s) with 2,067 views in the last day",
      "status": "new"
     },
     {
-     "key": "creator-kick-predatorpoachers",
-     "topic": "PredatorPoachers (kick, IRL)",
+     "key": "creator-kick-cardellidiego",
+     "topic": "cardellidiego (kick, Slots & Casino)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 2,189 views in the last day",
+     "why": "1 clip(s) with 1,370 views in the last day",
      "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-08",
+   "slots": [
+    {
+     "key": "creator-kick-kingofmarbs",
+     "topic": "Kingofmarbs (kick, IRL)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 1,736 views in the last day",
+     "status": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
    "slots": []
   }
  ],
  "replaced": [
   {
-   "topic": "RadiantSol (kick, Marathon)",
+   "topic": "BUTIsito (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "Levelheadeds (kick, Rainbow Six Siege)",
+   "topic": "Nanez_Zz (kick, Rainbow Six Siege)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "thatguygp (kick, Fortnite)",
+   "topic": "xQc (kick, Factorio)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "CG5NATCH (kick, Indie Games)",
+   "topic": "Blueface (kick, IRL)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "ceotenacity (kick, Slots & Casino)",
+   "topic": "RRaenee (kick, Grand Theft Auto V (GTA))",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "NaimDarrechi (kick, IRL)",
+   "topic": "Maddyson (kick, Blasphemous)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "Capped (kick, Grand Theft Auto V (GTA))",
+   "topic": "Werlyb (kick, League of Legends)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "HadesLonerR (kick, Slots & Casino)",
+   "topic": "ashleyadamss (kick, Slots & Casino)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "CaptainGee (kick, IRL)",
+   "topic": "oumb (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "Saab (kick, Grand Theft Auto V (GTA))",
+   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "PredatorPoachers (kick, IRL)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
