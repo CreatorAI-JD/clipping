@@ -1,26 +1,26 @@
 {
- "at": "2026-12-03T07:05:56.139Z",
+ "at": "2026-12-04T07:51:58.291Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 2 opportunities with citations",
- "investigated": 71,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
+ "investigated": 72,
  "opportunities": [
   {
-   "key": "gta-popularity",
+   "key": "gta",
    "kind": "faceless",
-   "topic": "GTA 6 Popularity",
-   "why": "GTA 6 is currently trending with significant views on Wikipedia, indicating high public interest.",
+   "topic": "GTA 6",
+   "why": "GTA 6 is currently trending with significant interest as evidenced by its high view count on Wikipedia.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Grand Theft Auto VI",
      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-02",
-     "metric": "67849 views"
+     "date": "2026-12-03",
+     "metric": "61793 views"
     }
    ],
-   "researched": "2026-12-03T07:05:56.139Z",
+   "researched": "2026-12-04T07:51:58.291Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -28,9 +28,9 @@
     ],
     "items": 1
    },
-   "audience": "GTA fans, gamers, and pop culture enthusiasts",
+   "audience": "GTA fans, gamers, and streamers",
    "format": "facts",
-   "hook": "Did you know that GTA 6 is one of the most-read topics on Wikipedia right now?",
+   "hook": "Discover why GTA 6 is capturing the attention of thousands!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.43,
@@ -39,54 +39,21 @@
    "score": 63.8
   },
   {
-   "key": "gta-location-speculation",
-   "kind": "faceless",
-   "topic": "GTA 6 Location Speculation",
-   "why": "There is ongoing interest in the Pegassi Toros location in GTA 6, as indicated by Google Trends.",
-   "sources": [
-    {
-     "source": "googleTrends",
-     "title": "pegassi toros gta 6 location",
-     "url": "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
-     "publisher": "VICE",
-     "date": "Wed, 2 Dec 2026 22:00:00 -0800",
-     "metric": "100+"
-    }
-   ],
-   "researched": "2026-12-03T07:05:56.139Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "googleTrends"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans and gamers",
-   "format": "explainer",
-   "hook": "What does the Pegassi Toros location reveal about GTA 6?",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.36,
-   "niche": true,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 57.6
-  },
-  {
-   "key": "creator-kick-brunenger",
+   "key": "creator-kick-nallie",
    "kind": "clip",
-   "topic": "Brunenger (kick, Just Chatting)",
-   "why": "1 clip(s) with 11,149 views in the last day",
+   "topic": "nallie (kick, Fortnite)",
+   "why": "1 clip(s) with 22,107 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "MATALEÓN...",
-     "url": "https://kick.com/brunenger/clips/clip_01M8T11XQ4KRCB93BQS29N3HPP",
-     "publisher": "Kick · Brunenger",
-     "date": "2026-12-02T00:09:40.808228Z",
-     "metric": "11149 clip views"
+     "title": "67",
+     "url": "https://kick.com/nallie/clips/clip_01M8ZFCZ0QFX02RHC1PFX9YW5N",
+     "publisher": "Kick · nallie",
+     "date": "2026-12-04T02:51:19.557125Z",
+     "metric": "22107 clip views"
     }
    ],
-   "researched": "2026-12-03T07:05:56.139Z",
+   "researched": "2026-12-04T07:51:58.291Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -94,7 +61,7 @@
     ],
     "items": 1
    },
-   "audience": "Just Chatting viewers",
+   "audience": "Fortnite viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -103,7 +70,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Brunenger",
+   "creator": "nallie",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -112,7 +79,7 @@
    "key": "creator-kick-yung777mck",
    "kind": "clip",
    "topic": "yung777mck (kick, Slots & Casino)",
-   "why": "3 clip(s) with 8,661 views in the last day",
+   "why": "3 clip(s) with 8,907 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -120,7 +87,7 @@
      "url": "https://kick.com/yung777mck/clips/clip_01M8WP54KYQ5J2X48BSDBVN8KF",
      "publisher": "Kick · yung777mck",
      "date": "2026-12-03T00:51:47.664144Z",
-     "metric": "4253 clip views"
+     "metric": "4381 clip views"
     },
     {
      "source": "kick",
@@ -128,7 +95,7 @@
      "url": "https://kick.com/yung777mck/clips/clip_01M8WQQ1ZXRY0JDKG9Y72EPSZV",
      "publisher": "Kick · yung777mck",
      "date": "2026-12-03T01:19:06.019086Z",
-     "metric": "3145 clip views"
+     "metric": "3227 clip views"
     },
     {
      "source": "kick",
@@ -136,10 +103,10 @@
      "url": "https://kick.com/yung777mck/clips/clip_01M8WM5N0CXD6ZRT1B7PVWRJF8",
      "publisher": "Kick · yung777mck",
      "date": "2026-12-03T00:16:57.827625Z",
-     "metric": "1263 clip views"
+     "metric": "1299 clip views"
     }
    ],
-   "researched": "2026-12-03T07:05:56.139Z",
+   "researched": "2026-12-04T07:51:58.291Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -162,29 +129,29 @@
    "score": 45
   },
   {
-   "key": "creator-kick-elmiillor",
+   "key": "creator-kick-paymoneywubby",
    "kind": "clip",
-   "topic": "ElmiilloR (kick, League of Legends)",
-   "why": "2 clip(s) with 3,317 views in the last day",
+   "topic": "PaymoneyWubby (kick, Just Chatting)",
+   "why": "2 clip(s) with 7,766 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Guillermo por si no te ha quedado claro",
-     "url": "https://kick.com/elmiillor/clips/clip_01M8W3JX87MKHYT59XECBVHSP6",
-     "publisher": "Kick · ElmiilloR",
-     "date": "2026-12-02T19:27:21.134955Z",
-     "metric": "2155 clip views"
+     "title": "Ham Veto",
+     "url": "https://kick.com/paymoneywubby/clips/clip_01M8XGX7B5V6D58NACNH3AC58H",
+     "publisher": "Kick · PaymoneyWubby",
+     "date": "2026-12-03T08:40:22.735987Z",
+     "metric": "5888 clip views"
     },
     {
      "source": "kick",
-     "title": "ASDASGFASGASD",
-     "url": "https://kick.com/elmiillor/clips/clip_01M8W3BG1ZR2C1KS22A1E4J9EG",
-     "publisher": "Kick · ElmiilloR",
-     "date": "2026-12-02T19:23:23.71784Z",
-     "metric": "1162 clip views"
+     "title": "HAM WHY",
+     "url": "https://kick.com/paymoneywubby/clips/clip_01M8WM22B4WEBKK679CSHDWY8K",
+     "publisher": "Kick · PaymoneyWubby",
+     "date": "2026-12-03T00:15:39.929412Z",
+     "metric": "1878 clip views"
     }
    ],
-   "researched": "2026-12-03T07:05:56.139Z",
+   "researched": "2026-12-04T07:51:58.291Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -192,7 +159,7 @@
     ],
     "items": 2
    },
-   "audience": "League of Legends viewers",
+   "audience": "Just Chatting viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -201,7 +168,126 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "ElmiilloR",
+   "creator": "PaymoneyWubby",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-asmongold",
+   "kind": "clip",
+   "topic": "asmongold (kick, Grand Theft Auto VI (GTA))",
+   "why": "2 clip(s) with 6,795 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "dfngngdnd",
+     "url": "https://kick.com/asmongold/clips/clip_01M8WKD4M4GADF8BDGBM4AAZEJ",
+     "publisher": "Kick · asmongold",
+     "date": "2026-12-03T00:03:37.202472Z",
+     "metric": "4706 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "dsjcnk",
+     "url": "https://kick.com/asmongold/clips/clip_01M8ZF78K687M0Q4S60T449VPY",
+     "publisher": "Kick · asmongold",
+     "date": "2026-12-04T02:48:45.589139Z",
+     "metric": "2089 clip views"
+    }
+   ],
+   "researched": "2026-12-04T07:51:58.291Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "Grand Theft Auto VI (GTA) viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "asmongold",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-ffsokol",
+   "kind": "clip",
+   "topic": "FFSOKOL (kick, Slots & Casino)",
+   "why": "1 clip(s) with 2,853 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "2000$🎰",
+     "url": "https://kick.com/ffsokol/clips/clip_01M8YHB1X8WEF221CS607EP538",
+     "publisher": "Kick · FFSOKOL",
+     "date": "2026-12-03T18:07:04.582052Z",
+     "metric": "2853 clip views"
+    }
+   ],
+   "researched": "2026-12-04T07:51:58.291Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Slots & Casino viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "FFSOKOL",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-sergioeleven",
+   "kind": "clip",
+   "topic": "SergioEleven (kick, IRL)",
+   "why": "1 clip(s) with 2,841 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "así es ahora ? ",
+     "url": "https://kick.com/sergioeleven/clips/clip_01M8WNVDTHAMZZEMEBZVRDZRXV",
+     "publisher": "Kick · SergioEleven",
+     "date": "2026-12-03T00:46:49.248956Z",
+     "metric": "2841 clip views"
+    }
+   ],
+   "researched": "2026-12-04T07:51:58.291Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "IRL viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "SergioEleven",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -210,7 +296,7 @@
    "key": "creator-kick-destiny",
    "kind": "clip",
    "topic": "Destiny (kick, Just Chatting)",
-   "why": "1 clip(s) with 2,444 views in the last day",
+   "why": "1 clip(s) with 2,574 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -218,10 +304,10 @@
      "url": "https://kick.com/destiny/clips/clip_01M8WN9WSP1JGDSB42S921HHPP",
      "publisher": "Kick · Destiny",
      "date": "2026-12-03T00:37:42.162134Z",
-     "metric": "2444 clip views"
+     "metric": "2574 clip views"
     }
    ],
-   "researched": "2026-12-03T07:05:56.139Z",
+   "researched": "2026-12-04T07:51:58.291Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -244,21 +330,58 @@
    "score": 45
   },
   {
-   "key": "creator-kick-fedhss",
+   "key": "creator-kick-brunenger",
    "kind": "clip",
-   "topic": "fedhss (kick, IRL)",
-   "why": "1 clip(s) with 2,283 views in the last day",
+   "topic": "Brunenger (kick, Just Chatting)",
+   "why": "1 clip(s) with 2,559 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "potato",
-     "url": "https://kick.com/fedhss/clips/clip_01M8WE5PBNPJNFXTAT4CQD724V",
-     "publisher": "Kick · fedhss",
-     "date": "2026-12-02T22:32:16.131232Z",
-     "metric": "2283 clip views"
+     "title": "eeee",
+     "url": "https://kick.com/brunenger/clips/clip_01M8XVKQZND4EW0AAGFP1JJ0D2",
+     "publisher": "Kick · Brunenger",
+     "date": "2026-12-03T11:48:08.9306Z",
+     "metric": "2559 clip views"
     }
    ],
-   "researched": "2026-12-03T07:05:56.139Z",
+   "researched": "2026-12-04T07:51:58.291Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Brunenger",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-gabepeixe",
+   "kind": "clip",
+   "topic": "gabepeixe (kick, IRL)",
+   "why": "1 clip(s) with 2,555 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "Zd",
+     "url": "https://kick.com/gabepeixe/clips/clip_01M8ZDSJCZW10VD9HF6BYYRZA5",
+     "publisher": "Kick · gabepeixe",
+     "date": "2026-12-04T02:23:22.923021Z",
+     "metric": "2555 clip views"
+    }
+   ],
+   "researched": "2026-12-04T07:51:58.291Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -275,43 +398,35 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "fedhss",
+   "creator": "gabepeixe",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-coscu",
+   "key": "creator-kick-raymondthoughtsandmind",
    "kind": "clip",
-   "topic": "Coscu (kick, League of Legends)",
-   "why": "2 clip(s) with 2,067 views in the last day",
+   "topic": "RaymondThoughtsAndMind (kick, Just Chatting)",
+   "why": "1 clip(s) with 2,526 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "SHACO OTP ",
-     "url": "https://kick.com/coscu/clips/clip_01M8VSCN4FG6XPF5T0Y6W13584",
-     "publisher": "Kick · Coscu",
-     "date": "2026-12-02T16:29:21.872066Z",
-     "metric": "1119 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "LOL EN SU MAXIMO ESPLENDOR",
-     "url": "https://kick.com/coscu/clips/clip_01M8VRSVQ50QSVMQPH7DK7KSHP",
-     "publisher": "Kick · Coscu",
-     "date": "2026-12-02T16:19:06.803537Z",
-     "metric": "948 clip views"
+     "title": "Hh",
+     "url": "https://kick.com/raymondthoughtsandmind/clips/clip_01M8ZDYC1Y8C97N0SJHB29MDPS",
+     "publisher": "Kick · RaymondThoughtsAndMind",
+     "date": "2026-12-04T02:25:56.07054Z",
+     "metric": "2526 clip views"
     }
    ],
-   "researched": "2026-12-03T07:05:56.139Z",
+   "researched": "2026-12-04T07:51:58.291Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "kick"
     ],
-    "items": 2
+    "items": 1
    },
-   "audience": "League of Legends viewers",
+   "audience": "Just Chatting viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -320,27 +435,64 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Coscu",
+   "creator": "RaymondThoughtsAndMind",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-baldu",
+   "key": "creator-kick-rawsome",
    "kind": "clip",
-   "topic": "baldu (kick, League of Legends)",
-   "why": "1 clip(s) with 1,763 views in the last day",
+   "topic": "Rawsome (kick, Grand Theft Auto V (GTA))",
+   "why": "1 clip(s) with 1,628 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "QUE HACE BALDUUU???!!!",
-     "url": "https://kick.com/baldu/clips/clip_01M8VRB8ECVWVNAGVDN4P5FE4T",
-     "publisher": "Kick · baldu",
-     "date": "2026-12-02T16:10:57.692792Z",
-     "metric": "1763 clip views"
+     "title": "Mawa 💀",
+     "url": "https://kick.com/rawsome/clips/clip_01M8XFWWC0Z34AADJ1D2ZH91V7",
+     "publisher": "Kick · Rawsome",
+     "date": "2026-12-03T08:21:52.672086Z",
+     "metric": "1628 clip views"
     }
    ],
-   "researched": "2026-12-03T07:05:56.139Z",
+   "researched": "2026-12-04T07:51:58.291Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Grand Theft Auto V (GTA) viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Rawsome",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-nateruu",
+   "kind": "clip",
+   "topic": "NateRuu (kick, League of Legends)",
+   "why": "1 clip(s) with 1,380 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "te amo",
+     "url": "https://kick.com/nateruu/clips/clip_01M8YPMX049XNXN97J90XW63NJ",
+     "publisher": "Kick · NateRuu",
+     "date": "2026-12-03T19:39:26.448707Z",
+     "metric": "1380 clip views"
+    }
+   ],
+   "researched": "2026-12-04T07:51:58.291Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -357,192 +509,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "baldu",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-gaules",
-   "kind": "clip",
-   "topic": "Gaules (kick, Counter-Strike 2)",
-   "why": "1 clip(s) with 1,761 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "B1ad3 diz que Legacy será 0-3 no Major",
-     "url": "https://kick.com/gaules/clips/clip_01M8V9K0F4NXC6EPW79ZGJ2TQY",
-     "publisher": "Kick · Gaules",
-     "date": "2026-12-02T11:53:34.375835Z",
-     "metric": "1761 clip views"
-    }
-   ],
-   "researched": "2026-12-03T07:05:56.139Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Counter-Strike 2 viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Gaules",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-kingofmarbs",
-   "kind": "clip",
-   "topic": "Kingofmarbs (kick, IRL)",
-   "why": "1 clip(s) with 1,736 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Pred sting turn into prev fetish fulfilment ",
-     "url": "https://kick.com/kingofmarbs/clips/clip_01M8T6ADFYJMF9TWDS2MB1TB1W",
-     "publisher": "Kick · Kingofmarbs",
-     "date": "2026-12-02T01:45:04.914975Z",
-     "metric": "1736 clip views"
-    }
-   ],
-   "researched": "2026-12-03T07:05:56.139Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Kingofmarbs",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-asmongold",
-   "kind": "clip",
-   "topic": "asmongold (kick, Grand Theft Auto VI (GTA))",
-   "why": "1 clip(s) with 1,635 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "dfngngdnd",
-     "url": "https://kick.com/asmongold/clips/clip_01M8WKD4M4GADF8BDGBM4AAZEJ",
-     "publisher": "Kick · asmongold",
-     "date": "2026-12-03T00:03:37.202472Z",
-     "metric": "1635 clip views"
-    }
-   ],
-   "researched": "2026-12-03T07:05:56.139Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Grand Theft Auto VI (GTA) viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "asmongold",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-srguillermo",
-   "kind": "clip",
-   "topic": "SrGuillermo (kick, League of Legends)",
-   "why": "1 clip(s) with 1,434 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "WTF YA LO DESPIDIERON",
-     "url": "https://kick.com/srguillermo/clips/clip_01M8W3S80TSB43P4643GC9BHV4",
-     "publisher": "Kick · SrGuillermo",
-     "date": "2026-12-02T19:31:02.78598Z",
-     "metric": "1434 clip views"
-    }
-   ],
-   "researched": "2026-12-03T07:05:56.139Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "League of Legends viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "SrGuillermo",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-cardellidiego",
-   "kind": "clip",
-   "topic": "cardellidiego (kick, Slots & Casino)",
-   "why": "1 clip(s) with 1,370 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "5 palos",
-     "url": "https://kick.com/cardellidiego/clips/clip_01M8T4KA1KJQPQHZ3JVTKS49HH",
-     "publisher": "Kick · cardellidiego",
-     "date": "2026-12-02T01:07:48.079384Z",
-     "metric": "1370 clip views"
-    }
-   ],
-   "researched": "2026-12-03T07:05:56.139Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "cardellidiego",
+   "creator": "NateRuu",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
