@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T07:51:58.291Z",
+ "at": "2026-12-04T20:44:46.449Z",
  "days": [
   {
    "date": "2026-12-04",
@@ -24,7 +24,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 22,107 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-yung777mck",
@@ -51,18 +51,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,841 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-nateruu",
-     "topic": "NateRuu (kick, League of Legends)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 1,380 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -98,17 +87,17 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,853 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
-     "key": "creator-kick-rawsome",
-     "topic": "Rawsome (kick, Grand Theft Auto V (GTA))",
+     "key": "creator-kick-capped",
+     "topic": "Capped (kick, Grand Theft Auto V (GTA))",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 1,628 views in the last day",
+     "why": "1 clip(s) with 2,184 views in the last day",
      "status": "new"
     }
    ]
@@ -125,7 +114,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,555 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -136,29 +125,13 @@
  ],
  "replaced": [
   {
-   "topic": "ElmiilloR (kick, League of Legends)",
+   "topic": "NateRuu (kick, League of Legends)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "fedhss (kick, IRL)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Gaules (kick, Counter-Strike 2)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Coscu (kick, League of Legends)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "cardellidiego (kick, Slots & Casino)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Kingofmarbs (kick, IRL)",
+   "topic": "Rawsome (kick, Grand Theft Auto V (GTA))",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 2
+ "kept": 7
 }

@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T07:51:58.291Z",
+ "at": "2026-12-04T20:44:46.449Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
  "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
- "investigated": 72,
+ "investigated": 76,
  "opportunities": [
   {
    "key": "gta",
    "kind": "faceless",
-   "topic": "GTA 6",
-   "why": "GTA 6 is currently trending with significant interest as evidenced by its high view count on Wikipedia.",
+   "topic": "GTA VI",
+   "why": "GTA VI is currently trending with significant interest, as indicated by its high view count on Wikipedia.",
    "sources": [
     {
      "source": "wikipedia",
@@ -20,7 +20,7 @@
      "metric": "61793 views"
     }
    ],
-   "researched": "2026-12-04T07:51:58.291Z",
+   "researched": "2026-12-04T20:44:46.449Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -30,7 +30,7 @@
    },
    "audience": "GTA fans, gamers, and streamers",
    "format": "facts",
-   "hook": "Discover why GTA 6 is capturing the attention of thousands!",
+   "hook": "Discover why GTA VI is capturing the attention of so many!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.43,
@@ -42,7 +42,7 @@
    "key": "creator-kick-nallie",
    "kind": "clip",
    "topic": "nallie (kick, Fortnite)",
-   "why": "1 clip(s) with 22,107 views in the last day",
+   "why": "1 clip(s) with 22,492 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -50,10 +50,10 @@
      "url": "https://kick.com/nallie/clips/clip_01M8ZFCZ0QFX02RHC1PFX9YW5N",
      "publisher": "Kick · nallie",
      "date": "2026-12-04T02:51:19.557125Z",
-     "metric": "22107 clip views"
+     "metric": "22492 clip views"
     }
    ],
-   "researched": "2026-12-04T07:51:58.291Z",
+   "researched": "2026-12-04T20:44:46.449Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -76,108 +76,10 @@
    "score": 45
   },
   {
-   "key": "creator-kick-yung777mck",
-   "kind": "clip",
-   "topic": "yung777mck (kick, Slots & Casino)",
-   "why": "3 clip(s) with 8,907 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "занос в грязнульке на 300к",
-     "url": "https://kick.com/yung777mck/clips/clip_01M8WP54KYQ5J2X48BSDBVN8KF",
-     "publisher": "Kick · yung777mck",
-     "date": "2026-12-03T00:51:47.664144Z",
-     "metric": "4381 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "300к в зевсе и хедесе",
-     "url": "https://kick.com/yung777mck/clips/clip_01M8WQQ1ZXRY0JDKG9Y72EPSZV",
-     "publisher": "Kick · yung777mck",
-     "date": "2026-12-03T01:19:06.019086Z",
-     "metric": "3227 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "ХАХАХАХААХ",
-     "url": "https://kick.com/yung777mck/clips/clip_01M8WM5N0CXD6ZRT1B7PVWRJF8",
-     "publisher": "Kick · yung777mck",
-     "date": "2026-12-03T00:16:57.827625Z",
-     "metric": "1299 clip views"
-    }
-   ],
-   "researched": "2026-12-04T07:51:58.291Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 3
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "yung777mck",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-paymoneywubby",
-   "kind": "clip",
-   "topic": "PaymoneyWubby (kick, Just Chatting)",
-   "why": "2 clip(s) with 7,766 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Ham Veto",
-     "url": "https://kick.com/paymoneywubby/clips/clip_01M8XGX7B5V6D58NACNH3AC58H",
-     "publisher": "Kick · PaymoneyWubby",
-     "date": "2026-12-03T08:40:22.735987Z",
-     "metric": "5888 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "HAM WHY",
-     "url": "https://kick.com/paymoneywubby/clips/clip_01M8WM22B4WEBKK679CSHDWY8K",
-     "publisher": "Kick · PaymoneyWubby",
-     "date": "2026-12-03T00:15:39.929412Z",
-     "metric": "1878 clip views"
-    }
-   ],
-   "researched": "2026-12-04T07:51:58.291Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 2
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "PaymoneyWubby",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
    "key": "creator-kick-asmongold",
    "kind": "clip",
    "topic": "asmongold (kick, Grand Theft Auto VI (GTA))",
-   "why": "2 clip(s) with 6,795 views in the last day",
+   "why": "2 clip(s) with 10,057 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -185,7 +87,7 @@
      "url": "https://kick.com/asmongold/clips/clip_01M8WKD4M4GADF8BDGBM4AAZEJ",
      "publisher": "Kick · asmongold",
      "date": "2026-12-03T00:03:37.202472Z",
-     "metric": "4706 clip views"
+     "metric": "5246 clip views"
     },
     {
      "source": "kick",
@@ -193,10 +95,10 @@
      "url": "https://kick.com/asmongold/clips/clip_01M8ZF78K687M0Q4S60T449VPY",
      "publisher": "Kick · asmongold",
      "date": "2026-12-04T02:48:45.589139Z",
-     "metric": "2089 clip views"
+     "metric": "4811 clip views"
     }
    ],
-   "researched": "2026-12-04T07:51:58.291Z",
+   "researched": "2026-12-04T20:44:46.449Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -219,101 +121,35 @@
    "score": 45
   },
   {
-   "key": "creator-kick-ffsokol",
+   "key": "creator-kick-paymoneywubby",
    "kind": "clip",
-   "topic": "FFSOKOL (kick, Slots & Casino)",
-   "why": "1 clip(s) with 2,853 views in the last day",
+   "topic": "PaymoneyWubby (kick, Just Chatting)",
+   "why": "2 clip(s) with 8,335 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "2000$🎰",
-     "url": "https://kick.com/ffsokol/clips/clip_01M8YHB1X8WEF221CS607EP538",
-     "publisher": "Kick · FFSOKOL",
-     "date": "2026-12-03T18:07:04.582052Z",
-     "metric": "2853 clip views"
+     "title": "Ham Veto",
+     "url": "https://kick.com/paymoneywubby/clips/clip_01M8XGX7B5V6D58NACNH3AC58H",
+     "publisher": "Kick · PaymoneyWubby",
+     "date": "2026-12-03T08:40:22.735987Z",
+     "metric": "6337 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "HAM WHY",
+     "url": "https://kick.com/paymoneywubby/clips/clip_01M8WM22B4WEBKK679CSHDWY8K",
+     "publisher": "Kick · PaymoneyWubby",
+     "date": "2026-12-03T00:15:39.929412Z",
+     "metric": "1998 clip views"
     }
    ],
-   "researched": "2026-12-04T07:51:58.291Z",
+   "researched": "2026-12-04T20:44:46.449Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "kick"
     ],
-    "items": 1
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "FFSOKOL",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-sergioeleven",
-   "kind": "clip",
-   "topic": "SergioEleven (kick, IRL)",
-   "why": "1 clip(s) with 2,841 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "así es ahora ? ",
-     "url": "https://kick.com/sergioeleven/clips/clip_01M8WNVDTHAMZZEMEBZVRDZRXV",
-     "publisher": "Kick · SergioEleven",
-     "date": "2026-12-03T00:46:49.248956Z",
-     "metric": "2841 clip views"
-    }
-   ],
-   "researched": "2026-12-04T07:51:58.291Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "SergioEleven",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-destiny",
-   "kind": "clip",
-   "topic": "Destiny (kick, Just Chatting)",
-   "why": "1 clip(s) with 2,574 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "dhfnbsfnd",
-     "url": "https://kick.com/destiny/clips/clip_01M8WN9WSP1JGDSB42S921HHPP",
-     "publisher": "Kick · Destiny",
-     "date": "2026-12-03T00:37:42.162134Z",
-     "metric": "2574 clip views"
-    }
-   ],
-   "researched": "2026-12-04T07:51:58.291Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
+    "items": 2
    },
    "audience": "Just Chatting viewers",
    "format": "clip",
@@ -324,7 +160,52 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Destiny",
+   "creator": "PaymoneyWubby",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-yung777mck",
+   "kind": "clip",
+   "topic": "yung777mck (kick, Slots & Casino)",
+   "why": "2 clip(s) with 7,707 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "занос в грязнульке на 300к",
+     "url": "https://kick.com/yung777mck/clips/clip_01M8WP54KYQ5J2X48BSDBVN8KF",
+     "publisher": "Kick · yung777mck",
+     "date": "2026-12-03T00:51:47.664144Z",
+     "metric": "4439 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "300к в зевсе и хедесе",
+     "url": "https://kick.com/yung777mck/clips/clip_01M8WQQ1ZXRY0JDKG9Y72EPSZV",
+     "publisher": "Kick · yung777mck",
+     "date": "2026-12-03T01:19:06.019086Z",
+     "metric": "3268 clip views"
+    }
+   ],
+   "researched": "2026-12-04T20:44:46.449Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "Slots & Casino viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "yung777mck",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -333,7 +214,7 @@
    "key": "creator-kick-brunenger",
    "kind": "clip",
    "topic": "Brunenger (kick, Just Chatting)",
-   "why": "1 clip(s) with 2,559 views in the last day",
+   "why": "1 clip(s) with 5,104 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -341,10 +222,10 @@
      "url": "https://kick.com/brunenger/clips/clip_01M8XVKQZND4EW0AAGFP1JJ0D2",
      "publisher": "Kick · Brunenger",
      "date": "2026-12-03T11:48:08.9306Z",
-     "metric": "2559 clip views"
+     "metric": "5104 clip views"
     }
    ],
-   "researched": "2026-12-04T07:51:58.291Z",
+   "researched": "2026-12-04T20:44:46.449Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -367,10 +248,121 @@
    "score": 45
   },
   {
+   "key": "creator-kick-businator_streams",
+   "kind": "clip",
+   "topic": "Businator_streams (kick, Just Chatting)",
+   "why": "1 clip(s) with 4,458 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "she's live",
+     "url": "https://kick.com/businator_streams/clips/clip_01M90C5QS64YNEGWQJGBBTP2A7",
+     "publisher": "Kick · Businator_streams",
+     "date": "2026-12-04T11:14:12.468639Z",
+     "metric": "4458 clip views"
+    }
+   ],
+   "researched": "2026-12-04T20:44:46.449Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Businator_streams",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-sergioeleven",
+   "kind": "clip",
+   "topic": "SergioEleven (kick, IRL)",
+   "why": "1 clip(s) with 4,273 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "así es ahora ? ",
+     "url": "https://kick.com/sergioeleven/clips/clip_01M8WNVDTHAMZZEMEBZVRDZRXV",
+     "publisher": "Kick · SergioEleven",
+     "date": "2026-12-03T00:46:49.248956Z",
+     "metric": "4273 clip views"
+    }
+   ],
+   "researched": "2026-12-04T20:44:46.449Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "IRL viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "SergioEleven",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-ffsokol",
+   "kind": "clip",
+   "topic": "FFSOKOL (kick, Slots & Casino)",
+   "why": "1 clip(s) with 2,888 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "2000$🎰",
+     "url": "https://kick.com/ffsokol/clips/clip_01M8YHB1X8WEF221CS607EP538",
+     "publisher": "Kick · FFSOKOL",
+     "date": "2026-12-03T18:07:04.582052Z",
+     "metric": "2888 clip views"
+    }
+   ],
+   "researched": "2026-12-04T20:44:46.449Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Slots & Casino viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "FFSOKOL",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
    "key": "creator-kick-gabepeixe",
    "kind": "clip",
    "topic": "gabepeixe (kick, IRL)",
-   "why": "1 clip(s) with 2,555 views in the last day",
+   "why": "1 clip(s) with 2,755 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -378,10 +370,10 @@
      "url": "https://kick.com/gabepeixe/clips/clip_01M8ZDSJCZW10VD9HF6BYYRZA5",
      "publisher": "Kick · gabepeixe",
      "date": "2026-12-04T02:23:22.923021Z",
-     "metric": "2555 clip views"
+     "metric": "2755 clip views"
     }
    ],
-   "researched": "2026-12-04T07:51:58.291Z",
+   "researched": "2026-12-04T20:44:46.449Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -404,10 +396,47 @@
    "score": 45
   },
   {
+   "key": "creator-kick-destiny",
+   "kind": "clip",
+   "topic": "Destiny (kick, Just Chatting)",
+   "why": "1 clip(s) with 2,610 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "dhfnbsfnd",
+     "url": "https://kick.com/destiny/clips/clip_01M8WN9WSP1JGDSB42S921HHPP",
+     "publisher": "Kick · Destiny",
+     "date": "2026-12-03T00:37:42.162134Z",
+     "metric": "2610 clip views"
+    }
+   ],
+   "researched": "2026-12-04T20:44:46.449Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Destiny",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
    "key": "creator-kick-raymondthoughtsandmind",
    "kind": "clip",
    "topic": "RaymondThoughtsAndMind (kick, Just Chatting)",
-   "why": "1 clip(s) with 2,526 views in the last day",
+   "why": "1 clip(s) with 2,606 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -415,10 +444,10 @@
      "url": "https://kick.com/raymondthoughtsandmind/clips/clip_01M8ZDYC1Y8C97N0SJHB29MDPS",
      "publisher": "Kick · RaymondThoughtsAndMind",
      "date": "2026-12-04T02:25:56.07054Z",
-     "metric": "2526 clip views"
+     "metric": "2606 clip views"
     }
    ],
-   "researched": "2026-12-04T07:51:58.291Z",
+   "researched": "2026-12-04T20:44:46.449Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -441,21 +470,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-rawsome",
+   "key": "creator-kick-capped",
    "kind": "clip",
-   "topic": "Rawsome (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 1,628 views in the last day",
+   "topic": "Capped (kick, Grand Theft Auto V (GTA))",
+   "why": "1 clip(s) with 2,184 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Mawa 💀",
-     "url": "https://kick.com/rawsome/clips/clip_01M8XFWWC0Z34AADJ1D2ZH91V7",
-     "publisher": "Kick · Rawsome",
-     "date": "2026-12-03T08:21:52.672086Z",
-     "metric": "1628 clip views"
+     "title": "Classic DM driving",
+     "url": "https://kick.com/capped/clips/clip_01M8Z4G02ZZYT84W077K3MJ7YY",
+     "publisher": "Kick · Capped",
+     "date": "2026-12-03T23:41:04.827962Z",
+     "metric": "2184 clip views"
     }
    ],
-   "researched": "2026-12-04T07:51:58.291Z",
+   "researched": "2026-12-04T20:44:46.449Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -472,44 +501,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Rawsome",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-nateruu",
-   "kind": "clip",
-   "topic": "NateRuu (kick, League of Legends)",
-   "why": "1 clip(s) with 1,380 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "te amo",
-     "url": "https://kick.com/nateruu/clips/clip_01M8YPMX049XNXN97J90XW63NJ",
-     "publisher": "Kick · NateRuu",
-     "date": "2026-12-03T19:39:26.448707Z",
-     "metric": "1380 clip views"
-    }
-   ],
-   "researched": "2026-12-04T07:51:58.291Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "League of Legends viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "NateRuu",
+   "creator": "Capped",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
