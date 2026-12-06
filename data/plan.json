@@ -1,58 +1,9 @@
 {
- "at": "2026-12-05T20:24:42.231Z",
+ "at": "2026-12-06T07:25:33.417Z",
  "days": [
-  {
-   "date": "2026-12-05",
-   "slots": [
-    {
-     "key": "creator-kick-nallie",
-     "topic": "nallie (kick, Fortnite)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 22,750 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-eli_unique",
-     "topic": "Eli_unique (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 15,014 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-cordiseps",
-     "topic": "Cordiseps (kick, Games + Demos)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 7,641 views in the last day",
-     "status": "kept"
-    }
-   ]
-  },
   {
    "date": "2026-12-06",
    "slots": [
-    {
-     "key": "creator-kick-asmongold",
-     "topic": "asmongold (kick, Grand Theft Auto VI (GTA))",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 5,522 views in the last day",
-     "status": "kept"
-    },
     {
      "key": "creator-kick-migr3n",
      "topic": "MIGR3N (kick, Rainbow Six Siege)",
@@ -62,7 +13,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 3,083,463 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-kaosstv",
@@ -73,79 +24,159 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 9,614 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-odablock",
+     "topic": "Odablock (kick, Old School RuneScape)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "3 clip(s) with 21,702 views in the last day",
      "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-07",
-   "slots": []
-  },
-  {
-   "date": "2026-12-08",
-   "slots": []
-  },
-  {
-   "date": "2026-12-09",
    "slots": [
     {
-     "key": "creator-kick-gabepeixe",
-     "topic": "gabepeixe (kick, IRL)",
+     "key": "creator-kick-eli_unique",
+     "topic": "Eli_unique (kick, Just Chatting)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 2,555 views in the last day",
+     "why": "1 clip(s) with 18,003 views in the last day",
      "status": "kept"
     },
     {
-     "key": "creator-kick-paymoneywubby",
-     "topic": "PaymoneyWubby (kick, Just Chatting)",
+     "key": "creator-kick-cordiseps",
+     "topic": "Cordiseps (kick, Games + Demos)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "4 clip(s) with 6,413 views in the last day",
+     "why": "1 clip(s) with 8,035 views in the last day",
      "status": "kept"
+    },
+    {
+     "key": "creator-kick-oldschool8k",
+     "topic": "OldSchool8K (kick, Rocket League)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 3,384 views in the last day",
+     "status": "new"
     }
    ]
+  },
+  {
+   "date": "2026-12-08",
+   "slots": [
+    {
+     "key": "creator-kick-cenk",
+     "topic": "cenk (kick, IRL)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 3,125 views in the last day",
+     "status": "new"
+    },
+    {
+     "key": "creator-kick-haiset",
+     "topic": "HAISET (kick, Fortnite)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 2,800 views in the last day",
+     "status": "new"
+    },
+    {
+     "key": "creator-kick-xqc",
+     "topic": "xQc (kick, Rob Run)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 1,845 views in the last day",
+     "status": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "slots": []
   },
   {
    "date": "2026-12-10",
    "slots": [
     {
-     "key": "creator-kick-theprgoddess",
-     "topic": "ThePRGoddess (kick, Grand Theft Auto VI (GTA))",
+     "key": "creator-kick-yung777mck",
+     "topic": "yung777mck (kick, Slots & Casino)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 2,426 views in the last day",
+     "why": "1 clip(s) with 2,456 views in the last day",
      "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-11",
+   "slots": [
+    {
+     "key": "creator-kick-sornerking",
+     "topic": "sornerking (kick, Just Chatting)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 3,305 views in the last day",
+     "status": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-12",
    "slots": []
   }
  ],
  "replaced": [
   {
-   "topic": "yung777mck (kick, Slots & Casino)",
+   "topic": "nallie (kick, Fortnite)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "jade (kick, League of Legends)",
+   "topic": "asmongold (kick, Grand Theft Auto VI (GTA))",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "oumb (kick, Grand Theft Auto VI (GTA))",
+   "topic": "gabepeixe (kick, IRL)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "PaymoneyWubby (kick, Just Chatting)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "ThePRGoddess (kick, Grand Theft Auto VI (GTA))",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 6
+ "kept": 2
 }
