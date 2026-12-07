@@ -1,69 +1,9 @@
 {
- "at": "2026-12-06T20:26:08.387Z",
+ "at": "2026-12-07T07:59:52.987Z",
  "days": [
-  {
-   "date": "2026-12-06",
-   "slots": [
-    {
-     "key": "creator-kick-migr3n",
-     "topic": "MIGR3N (kick, Rainbow Six Siege)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 3,083,463 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-kaosstv",
-     "topic": "KAOSSTV (kick, Slots & Casino)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 9,614 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-odablock",
-     "topic": "Odablock (kick, Old School RuneScape)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "3 clip(s) with 21,702 views in the last day",
-     "status": "kept"
-    }
-   ]
-  },
   {
    "date": "2026-12-07",
    "slots": [
-    {
-     "key": "creator-kick-eli_unique",
-     "topic": "Eli_unique (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 18,003 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-cordiseps",
-     "topic": "Cordiseps (kick, Games + Demos)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 8,035 views in the last day",
-     "status": "kept"
-    },
     {
      "key": "creator-kick-oldschool8k",
      "topic": "OldSchool8K (kick, Rocket League)",
@@ -74,6 +14,28 @@
      "score": 45,
      "why": "1 clip(s) with 3,384 views in the last day",
      "status": "kept"
+    },
+    {
+     "key": "creator-kick-odablock",
+     "topic": "Odablock (kick, Old School RuneScape)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "3 clip(s) with 35,371 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-dona",
+     "topic": "dona (kick, IRL)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "2 clip(s) with 8,502 views in the last day",
+     "status": "new"
     }
    ]
   },
@@ -81,25 +43,36 @@
    "date": "2026-12-08",
    "slots": [
     {
-     "key": "creator-kick-cenk",
-     "topic": "cenk (kick, IRL)",
+     "key": "creator-kick-studytwt",
+     "topic": "studytwt (kick, Just Chatting)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 3,125 views in the last day",
-     "status": "kept"
+     "why": "1 clip(s) with 3,224 views in the last day",
+     "status": "new"
     },
     {
-     "key": "creator-kick-haiset",
-     "topic": "HAISET (kick, Fortnite)",
+     "key": "creator-kick-vooltbanicja",
+     "topic": "VooltBanicja (kick, Chat Roulette)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 2,800 views in the last day",
+     "why": "1 clip(s) with 2,651 views in the last day",
+     "status": "new"
+    },
+    {
+     "key": "creator-kick-migr3n",
+     "topic": "MIGR3N (kick, Rainbow Six Siege)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 2,160 views in the last day",
      "status": "kept"
     }
    ]
@@ -120,7 +93,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 12,802 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -128,32 +101,60 @@
    "date": "2026-12-11",
    "slots": [
     {
-     "key": "creator-kick-sornerking",
-     "topic": "sornerking (kick, Just Chatting)",
+     "key": "creator-kick-skyrairl",
+     "topic": "skyrairl (kick, IRL)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 3,305 views in the last day",
-     "status": "kept"
+     "why": "1 clip(s) with 5,480 views in the last day",
+     "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-12",
+   "slots": [
+    {
+     "key": "creator-kick-paymoneywubby",
+     "topic": "PaymoneyWubby (kick, Just Chatting)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 1,587 views in the last day",
+     "status": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
    "slots": []
   }
  ],
  "replaced": [
   {
-   "topic": "xQc (kick, Rob Run)",
+   "topic": "Eli_unique (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "yung777mck (kick, Slots & Casino)",
+   "topic": "Cordiseps (kick, Games + Demos)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "cenk (kick, IRL)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "HAISET (kick, Fortnite)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "sornerking (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 9
+ "kept": 2
 }
