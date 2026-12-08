@@ -1,26 +1,92 @@
 {
- "at": "2026-12-08T01:55:18.827Z",
+ "at": "2026-12-08T18:13:16.512Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 8 opportunities with citations",
- "investigated": 41,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 2 opportunities with citations",
+ "investigated": 79,
  "opportunities": [
   {
-   "key": "creator-kick-mosab7x",
+   "key": "gta",
+   "kind": "faceless",
+   "topic": "GTA VI",
+   "why": "GTA VI is currently trending with significant interest, as evidenced by its high view count on Wikipedia.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Grand Theft Auto VI",
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-07",
+     "metric": "58540 views"
+    }
+   ],
+   "researched": "2026-12-08T18:13:16.512Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA fans, gamers, and pop culture enthusiasts",
+   "format": "facts",
+   "hook": "Discover why GTA VI is capturing the attention of so many!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.43,
+   "niche": true,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 63.8
+  },
+  {
+   "key": "gta-streamers",
+   "kind": "faceless",
+   "topic": "GTA Streamers",
+   "why": "The popularity of streamers playing GTA games continues to grow, making it a hot topic.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Grand Theft Auto VI",
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-07",
+     "metric": "58540 views"
+    }
+   ],
+   "researched": "2026-12-08T18:13:16.512Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA fans and streaming enthusiasts",
+   "format": "story",
+   "hook": "Explore the rise of GTA streamers and their impact on the gaming community!",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.43,
+   "niche": true,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 61.8
+  },
+  {
+   "key": "creator-kick-raoufbelkacemi",
    "kind": "clip",
-   "topic": "Mosab7x (kick, Just Chatting)",
-   "why": "1 clip(s) with 509,065 views in the last day",
+   "topic": "RaoufBelkacemi (kick, Just Chatting)",
+   "why": "1 clip(s) with 585,348 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "NIGHT CORE ON THE TOP!",
-     "url": "https://kick.com/mosab7x/clips/clip_01M989VCP63A4TF6K2EB8JYP76",
-     "publisher": "Kick · Mosab7x",
-     "date": "2026-12-07T13:08:06.243676Z",
-     "metric": "509065 clip views"
+     "title": "تحياتنا للأمن السيبراني 😉",
+     "url": "https://kick.com/raoufbelkacemi/clips/clip_01M9ASPZVJ159MECD61GCZ7H06",
+     "publisher": "Kick · RaoufBelkacemi",
+     "date": "2026-12-08T12:26:41.764947Z",
+     "metric": "585348 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -37,7 +103,60 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Mosab7x",
+   "creator": "RaoufBelkacemi",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-1traedakidd",
+   "kind": "clip",
+   "topic": "1Traedakidd (kick, IRL)",
+   "why": "3 clip(s) with 11,258 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "!",
+     "url": "https://kick.com/1traedakidd/clips/clip_01M97D8C43G93C9T87TYE4MWN6",
+     "publisher": "Kick · 1Traedakidd",
+     "date": "2026-12-07T04:48:03.489345Z",
+     "metric": "4866 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "WEEK DAYS!",
+     "url": "https://kick.com/1traedakidd/clips/clip_01M97C48271VPKP81B3K0Q68X5",
+     "publisher": "Kick · 1Traedakidd",
+     "date": "2026-12-07T04:28:12.93818Z",
+     "metric": "3741 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "FUK YA NIGGX HOE!",
+     "url": "https://kick.com/1traedakidd/clips/clip_01M98P95XPH425SMVYBBSB258G",
+     "publisher": "Kick · 1Traedakidd",
+     "date": "2026-12-07T16:45:08.666023Z",
+     "metric": "2651 clip views"
+    }
+   ],
+   "researched": "2026-12-08T18:13:16.512Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 3
+   },
+   "audience": "IRL viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "1Traedakidd",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -46,7 +165,7 @@
    "key": "creator-kick-dona",
    "kind": "clip",
    "topic": "dona (kick, IRL)",
-   "why": "2 clip(s) with 9,837 views in the last day",
+   "why": "2 clip(s) with 10,257 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -54,7 +173,7 @@
      "url": "https://kick.com/dona/clips/clip_01M97F86X9DNWFBDHWGYS3C2ZZ",
      "publisher": "Kick · dona",
      "date": "2026-12-07T05:22:49.704238Z",
-     "metric": "6773 clip views"
+     "metric": "7094 clip views"
     },
     {
      "source": "kick",
@@ -62,10 +181,10 @@
      "url": "https://kick.com/dona/clips/clip_01M97F7WP9YWB5MMH30MQNW2K2",
      "publisher": "Kick · dona",
      "date": "2026-12-07T05:22:55.105678Z",
-     "metric": "3064 clip views"
+     "metric": "3163 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -88,10 +207,84 @@
    "score": 45
   },
   {
+   "key": "creator-kick-oldschool8k",
+   "kind": "clip",
+   "topic": "OldSchool8K (kick, Rocket League)",
+   "why": "1 clip(s) with 3,826 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "Me quiero cortar la p.....",
+     "url": "https://kick.com/oldschool8k/clips/clip_01M99N09M5J32KM0WC4Z4ER2JA",
+     "publisher": "Kick · OldSchool8K",
+     "date": "2026-12-08T01:46:30.132012Z",
+     "metric": "3826 clip views"
+    }
+   ],
+   "researched": "2026-12-08T18:13:16.512Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Rocket League viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "OldSchool8K",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-cirilotv",
+   "kind": "clip",
+   "topic": "ciriloTV (kick, IRL)",
+   "why": "1 clip(s) with 3,592 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "GORDO NO CREO QUE LLAMES A ESTE SUJETO NO?",
+     "url": "https://kick.com/cirilotv/clips/clip_01M99S3AG9BCPFRYERKEGBYHYG",
+     "publisher": "Kick · ciriloTV",
+     "date": "2026-12-08T02:53:53.428086Z",
+     "metric": "3592 clip views"
+    }
+   ],
+   "researched": "2026-12-08T18:13:16.512Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "IRL viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "ciriloTV",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
    "key": "creator-kick-nopas2002",
    "kind": "clip",
    "topic": "Nopas2002 (kick, Chat Roulette)",
-   "why": "1 clip(s) with 2,906 views in the last day",
+   "why": "1 clip(s) with 3,433 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -99,10 +292,10 @@
      "url": "https://kick.com/nopas2002/clips/clip_01M999SBZKYYC2B6Q6FA8J4513",
      "publisher": "Kick · Nopas2002",
      "date": "2026-12-07T22:28:14.37853Z",
-     "metric": "2906 clip views"
+     "metric": "3433 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -125,35 +318,27 @@
    "score": 45
   },
   {
-   "key": "creator-kick-core_playz",
+   "key": "creator-kick-buddha",
    "kind": "clip",
-   "topic": "Core_Playz (kick, Grand Theft Auto V (GTA))",
-   "why": "2 clip(s) with 1,924 views in the last day",
+   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+   "why": "1 clip(s) with 3,209 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "badmashi ",
-     "url": "https://kick.com/core_playz/clips/clip_01M989TAYHB2S0RCDEM59HAKST",
-     "publisher": "Kick · Core_Playz",
-     "date": "2026-12-07T13:07:28.746159Z",
-     "metric": "1205 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "hacker",
-     "url": "https://kick.com/core_playz/clips/clip_01M985FTW3F9T46NX3F0V662B2",
-     "publisher": "Kick · Core_Playz",
-     "date": "2026-12-07T11:51:26.26102Z",
-     "metric": "719 clip views"
+     "title": "DA, PD, DOJ, Government",
+     "url": "https://kick.com/buddha/clips/clip_01M99P5SN917BHMJKBRG1S0HPM",
+     "publisher": "Kick · Buddha",
+     "date": "2026-12-08T02:04:58.929163Z",
+     "metric": "3209 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "kick"
     ],
-    "items": 2
+    "items": 1
    },
    "audience": "Grand Theft Auto V (GTA) viewers",
    "format": "clip",
@@ -164,70 +349,41 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Core_Playz",
+   "creator": "Buddha",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-doughboy96",
+   "key": "creator-kick-paymoneywubby",
    "kind": "clip",
-   "topic": "doughboy96 (kick, Old School RuneScape)",
-   "why": "1 clip(s) with 1,228 views in the last day",
+   "topic": "PaymoneyWubby (kick, Just Chatting)",
+   "why": "2 clip(s) with 2,773 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Rank 1 TOA dies in Hardcore Worlds",
-     "url": "https://kick.com/doughboy96/clips/clip_01M97M7C656RPVDH741FHTX1ZN",
-     "publisher": "Kick · doughboy96",
-     "date": "2026-12-07T06:49:55.744535Z",
-     "metric": "1228 clip views"
+     "title": "Josh almost saves the day",
+     "url": "https://kick.com/paymoneywubby/clips/clip_01M9A12RSAAZDC3TSDSXF91CQ2",
+     "publisher": "Kick · PaymoneyWubby",
+     "date": "2026-12-08T05:13:38.559451Z",
+     "metric": "1427 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "ruining hams mood",
+     "url": "https://kick.com/paymoneywubby/clips/clip_01M9988J86R9R71XPVS2DC3Y47",
+     "publisher": "Kick · PaymoneyWubby",
+     "date": "2026-12-07T22:00:32.680777Z",
+     "metric": "1346 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "kick"
     ],
-    "items": 1
-   },
-   "audience": "Old School RuneScape viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "doughboy96",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-xqc",
-   "kind": "clip",
-   "topic": "xQc (kick, Just Chatting)",
-   "why": "1 clip(s) with 1,194 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "buddha",
-     "url": "https://kick.com/xqc/clips/clip_01M98XWCWZC3VNAC9RJ3M5SA0B",
-     "publisher": "Kick · xQc",
-     "date": "2026-12-07T18:57:39.279037Z",
-     "metric": "1194 clip views"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
+    "items": 2
    },
    "audience": "Just Chatting viewers",
    "format": "clip",
@@ -238,27 +394,27 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "xQc",
+   "creator": "PaymoneyWubby",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-nateruu",
+   "key": "creator-kick-opduel",
    "kind": "clip",
-   "topic": "NateRuu (kick, League of Legends)",
-   "why": "1 clip(s) with 1,186 views in the last day",
+   "topic": "Opduel (kick, Poker)",
+   "why": "1 clip(s) with 2,484 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "LA SONRISA CUANDO APARECE RYM",
-     "url": "https://kick.com/nateruu/clips/clip_01M997WY8VRD976F2CYEG2JW7G",
-     "publisher": "Kick · NateRuu",
-     "date": "2026-12-07T21:53:03.887918Z",
-     "metric": "1186 clip views"
+     "title": "Big Sugar Rush Hit!",
+     "url": "https://kick.com/opduel/clips/clip_01M9AWTFHGBFZTNEHY1PJBKRTN",
+     "publisher": "Kick · Opduel",
+     "date": "2026-12-08T13:17:51.327165Z",
+     "metric": "2484 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -266,7 +422,7 @@
     ],
     "items": 1
    },
-   "audience": "League of Legends viewers",
+   "audience": "Poker viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -275,44 +431,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "NateRuu",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-sergioeleven",
-   "kind": "clip",
-   "topic": "SergioEleven (kick, Just Chatting)",
-   "why": "1 clip(s) with 1,170 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Bb",
-     "url": "https://kick.com/sergioeleven/clips/clip_01M970AMCN207GDG10Q8BSZ2WM",
-     "publisher": "Kick · SergioEleven",
-     "date": "2026-12-07T01:01:54.49329Z",
-     "metric": "1170 clip views"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "SergioEleven",
+   "creator": "Opduel",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -321,7 +440,7 @@
    "key": "creator-kick-kastiann",
    "kind": "clip",
    "topic": "Kastiann (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 910 views in the last day",
+   "why": "1 clip(s) with 2,049 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -329,10 +448,10 @@
      "url": "https://kick.com/kastiann/clips/clip_01M99E8MB043ERVDR30JX1SR89",
      "publisher": "Kick · Kastiann",
      "date": "2026-12-07T23:44:12.101716Z",
-     "metric": "910 clip views"
+     "metric": "2049 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -355,58 +474,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-lequ",
+   "key": "creator-kick-nateruu",
    "kind": "clip",
-   "topic": "LeQu (kick, Counter-Strike 2)",
-   "why": "1 clip(s) with 901 views in the last day",
+   "topic": "NateRuu (kick, League of Legends)",
+   "why": "1 clip(s) with 2,040 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "xd",
-     "url": "https://kick.com/lequ/clips/clip_01M98H6JBDGNE30FT3XV6KNA66",
-     "publisher": "Kick · LeQu",
-     "date": "2026-12-07T15:16:21.95098Z",
-     "metric": "901 clip views"
+     "title": "LA SONRISA CUANDO APARECE RYM",
+     "url": "https://kick.com/nateruu/clips/clip_01M997WY8VRD976F2CYEG2JW7G",
+     "publisher": "Kick · NateRuu",
+     "date": "2026-12-07T21:53:03.887918Z",
+     "metric": "2040 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Counter-Strike 2 viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "LeQu",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-th3antonio",
-   "kind": "clip",
-   "topic": "Th3Antonio (kick, League of Legends)",
-   "why": "1 clip(s) with 832 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Antonio Elogiando a Baldu",
-     "url": "https://kick.com/th3antonio/clips/clip_01M99GT05BF9HZHJMPNW4H83PX",
-     "publisher": "Kick · Th3Antonio",
-     "date": "2026-12-08T00:28:51.664128Z",
-     "metric": "832 clip views"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -423,27 +505,27 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Th3Antonio",
+   "creator": "NateRuu",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-paymoneywubby",
+   "key": "creator-kick-ajimmyy",
    "kind": "clip",
-   "topic": "PaymoneyWubby (kick, Just Chatting)",
-   "why": "1 clip(s) with 724 views in the last day",
+   "topic": "aJimmyy (kick, Grand Theft Auto V (GTA))",
+   "why": "1 clip(s) with 2,002 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "ruining hams mood",
-     "url": "https://kick.com/paymoneywubby/clips/clip_01M9988J86R9R71XPVS2DC3Y47",
-     "publisher": "Kick · PaymoneyWubby",
-     "date": "2026-12-07T22:00:32.680777Z",
-     "metric": "724 clip views"
+     "title": "Voodoo boys cause mayhem at burgershot",
+     "url": "https://kick.com/ajimmyy/clips/clip_01M998F8ARZDNWV4Z5815SK7XH",
+     "publisher": "Kick · aJimmyy",
+     "date": "2026-12-07T22:03:30.310904Z",
+     "metric": "2002 clip views"
     }
    ],
-   "researched": "2026-12-08T01:55:18.827Z",
+   "researched": "2026-12-08T18:13:16.512Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -451,310 +533,19 @@
     ],
     "items": 1
    },
-   "audience": "Just Chatting viewers",
+   "audience": "Grand Theft Auto V (GTA) viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
    "risks": [
     "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
    ],
-   "confidence": 0.49,
+   "confidence": 0.5,
    "niche": true,
-   "creator": "PaymoneyWubby",
+   "creator": "aJimmyy",
    "platform": "kick",
    "method": "platform clip data",
-   "score": 44.5
-  },
-  {
-   "key": "mathematics-technology",
-   "kind": "faceless",
-   "topic": "Mathematics in Technology",
-   "why": "A significant appreciation for mathematics has emerged, highlighting its importance in tech.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Thank You HN: Six Years of Mathematics",
-     "url": "https://news.ycombinator.com/item?id=50798828",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T18:46:09Z",
-     "metric": "657 points"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "students, educators, tech enthusiasts",
-   "format": "educational",
-   "hook": "Discover how mathematics shapes the tech world.",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22
-  },
-  {
-   "key": "free-movement-software",
-   "kind": "faceless",
-   "topic": "Free Software Movement",
-   "why": "The conversation around free software and its implications is increasingly relevant in tech discussions.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "So all software is free as in money now?",
-     "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T08:43:46Z",
-     "metric": "500 points"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "developers, open-source advocates",
-   "format": "explainer",
-   "hook": "What does it mean for software to be 'free'?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.4
-  },
-  {
-   "key": "trends-vibecoding",
-   "kind": "faceless",
-   "topic": "Vibecoding Trends",
-   "why": "The concept of 'vibecoding' is gaining popularity, reflecting new trends in coding culture.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "They are vibecoding in the field",
-     "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T17:00:54Z",
-     "metric": "447 points"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "developers, tech culture enthusiasts",
-   "format": "story",
-   "hook": "What is vibecoding and why is it trending?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.4
-  },
-  {
-   "key": "github-moderation",
-   "kind": "faceless",
-   "topic": "GitHub Moderation",
-   "why": "Discussion around the need for collective moderation on platforms like GitHub is gaining traction.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "GitHub needs collective moderation primitives",
-     "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T16:54:26Z",
-     "metric": "180 points"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Disruption with GitHub Actions",
-     "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T19:30:37Z",
-     "metric": "101 points"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 2
-   },
-   "audience": "developers, tech enthusiasts",
-   "format": "technology",
-   "hook": "Explore the future of moderation in tech communities.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.42,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.2
-  },
-  {
-   "key": "grid-technology",
-   "kind": "faceless",
-   "topic": "Off-Grid Technology",
-   "why": "Innovative solutions for off-grid living are becoming more relevant as sustainability trends rise.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
-     "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T10:46:20Z",
-     "metric": "504 points"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "environmentalists, tech enthusiasts",
-   "format": "technology",
-   "hook": "Learn how technology can support off-grid living.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20
-  },
-  {
-   "key": "cryptography-curve-elliptic",
-   "kind": "faceless",
-   "topic": "Elliptic Curve Cryptography",
-   "why": "The death of a major elliptic curve raises questions about cryptographic security.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
-     "url": "https://www.int08h.com/post/p-256-obituary/",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T13:02:00Z",
-     "metric": "374 points"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "cryptography enthusiasts, tech professionals",
-   "format": "technology",
-   "hook": "What does the end of P-256 mean for cryptography?",
-   "difficulty": 3,
-   "risks": [
-    "speculation",
-    "sensitive topic: check before covering"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.4
-  },
-  {
-   "key": "cybersecurity-vulnerabilities",
-   "kind": "faceless",
-   "topic": "Cybersecurity Vulnerabilities",
-   "why": "Critical vulnerabilities in widely used software like TeamViewer are a hot topic in cybersecurity.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Critical Vulnerability Chain in TeamViewer Clients",
-     "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T11:35:17Z",
-     "metric": "522 points"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "cybersecurity professionals, tech users",
-   "format": "facts",
-   "hook": "Stay informed about the latest cybersecurity threats.",
-   "difficulty": 4,
-   "risks": [
-    "tragedy",
-    "rights"
-   ],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 18
-  },
-  {
-   "key": "flaws-linux-security",
-   "kind": "faceless",
-   "topic": "Linux Security Flaws",
-   "why": "Recent vulnerabilities in Linux kernels are critical for users to understand.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-     "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-     "publisher": "Hacker News",
-     "date": "2026-12-07T21:06:26Z",
-     "metric": "381 points"
-    }
-   ],
-   "researched": "2026-12-08T01:55:18.827Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "system administrators, tech users",
-   "format": "facts",
-   "hook": "Are you aware of the latest Linux security vulnerabilities?",
-   "difficulty": 4,
-   "risks": [
-    "tragedy",
-    "rights"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 17.4
+   "score": 45
   }
  ]
 }

@@ -1,20 +1,9 @@
 {
- "at": "2026-12-08T01:55:18.827Z",
+ "at": "2026-12-08T18:13:16.512Z",
  "days": [
   {
    "date": "2026-12-08",
    "slots": [
-    {
-     "key": "creator-kick-mosab7x",
-     "topic": "Mosab7x (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 509,065 views in the last day",
-     "status": "new"
-    },
     {
      "key": "creator-kick-dona",
      "topic": "dona (kick, IRL)",
@@ -35,6 +24,17 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,906 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-raoufbelkacemi",
+     "topic": "RaoufBelkacemi (kick, Just Chatting)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 585,348 views in the last day",
      "status": "new"
     }
    ]
@@ -42,28 +42,6 @@
   {
    "date": "2026-12-09",
    "slots": [
-    {
-     "key": "creator-kick-core_playz",
-     "topic": "Core_Playz (kick, Grand Theft Auto V (GTA))",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 1,924 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-doughboy96",
-     "topic": "doughboy96 (kick, Old School RuneScape)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 1,228 views in the last day",
-     "status": "new"
-    },
     {
      "key": "creator-kick-nateruu",
      "topic": "NateRuu (kick, League of Legends)",
@@ -73,6 +51,28 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 1,186 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-oldschool8k",
+     "topic": "OldSchool8K (kick, Rocket League)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 3,826 views in the last day",
+     "status": "new"
+    },
+    {
+     "key": "creator-kick-buddha",
+     "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 3,209 views in the last day",
      "status": "new"
     }
    ]
@@ -81,14 +81,14 @@
    "date": "2026-12-10",
    "slots": [
     {
-     "key": "creator-kick-lequ",
-     "topic": "LeQu (kick, Counter-Strike 2)",
+     "key": "creator-kick-opduel",
+     "topic": "Opduel (kick, Poker)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 901 views in the last day",
+     "why": "1 clip(s) with 2,484 views in the last day",
      "status": "new"
     }
    ]
@@ -110,6 +110,17 @@
      "score": 45,
      "why": "1 clip(s) with 1,587 views in the last day",
      "status": "kept"
+    },
+    {
+     "key": "creator-kick-1traedakidd",
+     "topic": "1Traedakidd (kick, IRL)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "3 clip(s) with 11,258 views in the last day",
+     "status": "new"
     }
    ]
   },
@@ -125,18 +136,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 910 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-th3antonio",
-     "topic": "Th3Antonio (kick, League of Legends)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 832 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -147,33 +147,25 @@
  ],
  "replaced": [
   {
-   "topic": "OldSchool8K (kick, Rocket League)",
+   "topic": "Mosab7x (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "Odablock (kick, Old School RuneScape)",
+   "topic": "Core_Playz (kick, Grand Theft Auto V (GTA))",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "studytwt (kick, Just Chatting)",
+   "topic": "doughboy96 (kick, Old School RuneScape)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "VooltBanicja (kick, Chat Roulette)",
+   "topic": "LeQu (kick, Counter-Strike 2)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "MIGR3N (kick, Rainbow Six Siege)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "misshenley (kick, Slots & Casino)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "skyrairl (kick, IRL)",
+   "topic": "Th3Antonio (kick, League of Legends)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 1
+ "kept": 5
 }
