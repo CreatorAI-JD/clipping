@@ -1,5 +1,5 @@
 {
- "at": "2026-12-09T03:43:33.177Z",
+ "at": "2026-12-09T20:47:28.205Z",
  "days": [
   {
    "date": "2026-12-09",
@@ -35,24 +35,13 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 7,053 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
   {
    "date": "2026-12-10",
    "slots": [
-    {
-     "key": "creator-kick-opduel",
-     "topic": "Opduel (kick, Poker)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 2,484 views in the last day",
-     "status": "kept"
-    },
     {
      "key": "creator-kick-rymxyz",
      "topic": "rymxyz (kick, League of Legends)",
@@ -62,7 +51,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "3 clip(s) with 5,117 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-cirilotv",
@@ -73,6 +62,17 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 3,778 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-raoufbelkacemi",
+     "topic": "RaoufBelkacemi (kick, Just Chatting)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 985,921 views in the last day",
      "status": "new"
     }
    ]
@@ -89,25 +89,13 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 3,449 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
   {
    "date": "2026-12-12",
-   "slots": [
-    {
-     "key": "creator-kick-paymoneywubby",
-     "topic": "PaymoneyWubby (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 1,587 views in the last day",
-     "status": "kept"
-    }
-   ]
+   "slots": []
   },
   {
    "date": "2026-12-13",
@@ -121,13 +109,36 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,446 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-kaosstv",
+     "topic": "KAOSSTV (kick, Slots & Casino)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "2 clip(s) with 9,697 views in the last day",
      "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-14",
-   "slots": []
+   "slots": [
+    {
+     "key": "creator-kick-destiny",
+     "topic": "Destiny (kick, Just Chatting)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 11,846 views in the last day",
+     "status": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-15",
@@ -136,25 +147,13 @@
  ],
  "replaced": [
   {
-   "topic": "dona (kick, IRL)",
+   "topic": "Opduel (kick, Poker)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "Nopas2002 (kick, Chat Roulette)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "NateRuu (kick, League of Legends)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "1Traedakidd (kick, IRL)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Kastiann (kick, Grand Theft Auto V (GTA))",
+   "topic": "PaymoneyWubby (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 4
+ "kept": 7
 }
