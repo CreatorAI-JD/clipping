@@ -1,26 +1,26 @@
 {
- "at": "2026-12-08T18:13:16.512Z",
+ "at": "2026-12-09T03:43:33.177Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 2 opportunities with citations",
- "investigated": 79,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 3 opportunities with citations",
+ "investigated": 80,
  "opportunities": [
   {
    "key": "gta",
    "kind": "faceless",
-   "topic": "GTA VI",
-   "why": "GTA VI is currently trending with significant interest, as evidenced by its high view count on Wikipedia.",
+   "topic": "GTA 6",
+   "why": "GTA 6 is currently trending with significant interest, as evidenced by its high view count on Wikipedia.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Grand Theft Auto VI",
      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-07",
-     "metric": "58540 views"
+     "date": "2026-12-08",
+     "metric": "49811 views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -29,8 +29,8 @@
     "items": 1
    },
    "audience": "GTA fans, gamers, and pop culture enthusiasts",
-   "format": "facts",
-   "hook": "Discover why GTA VI is capturing the attention of so many!",
+   "format": "explainer",
+   "hook": "Discover why GTA 6 is capturing the attention of millions!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.43,
@@ -39,43 +39,10 @@
    "score": 63.8
   },
   {
-   "key": "gta-streamers",
-   "kind": "faceless",
-   "topic": "GTA Streamers",
-   "why": "The popularity of streamers playing GTA games continues to grow, making it a hot topic.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Grand Theft Auto VI",
-     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-07",
-     "metric": "58540 views"
-    }
-   ],
-   "researched": "2026-12-08T18:13:16.512Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans and streaming enthusiasts",
-   "format": "story",
-   "hook": "Explore the rise of GTA streamers and their impact on the gaming community!",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": true,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 61.8
-  },
-  {
    "key": "creator-kick-raoufbelkacemi",
    "kind": "clip",
    "topic": "RaoufBelkacemi (kick, Just Chatting)",
-   "why": "1 clip(s) with 585,348 views in the last day",
+   "why": "1 clip(s) with 585,697 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -83,10 +50,10 @@
      "url": "https://kick.com/raoufbelkacemi/clips/clip_01M9ASPZVJ159MECD61GCZ7H06",
      "publisher": "Kick · RaoufBelkacemi",
      "date": "2026-12-08T12:26:41.764947Z",
-     "metric": "585348 clip views"
+     "metric": "585697 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -109,82 +76,29 @@
    "score": 45
   },
   {
-   "key": "creator-kick-1traedakidd",
+   "key": "creator-kick-djinix444",
    "kind": "clip",
-   "topic": "1Traedakidd (kick, IRL)",
-   "why": "3 clip(s) with 11,258 views in the last day",
+   "topic": "DJINIX444 (kick, Slots & Casino)",
+   "why": "2 clip(s) with 7,053 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "!",
-     "url": "https://kick.com/1traedakidd/clips/clip_01M97D8C43G93C9T87TYE4MWN6",
-     "publisher": "Kick · 1Traedakidd",
-     "date": "2026-12-07T04:48:03.489345Z",
-     "metric": "4866 clip views"
+     "title": "tochi.bet good casino",
+     "url": "https://kick.com/djinix444/clips/clip_01M9BQF235AT0N9HQWP3Y5T3A3",
+     "publisher": "Kick · DJINIX444",
+     "date": "2026-12-08T21:03:52.670476Z",
+     "metric": "4011 clip views"
     },
     {
      "source": "kick",
-     "title": "WEEK DAYS!",
-     "url": "https://kick.com/1traedakidd/clips/clip_01M97C48271VPKP81B3K0Q68X5",
-     "publisher": "Kick · 1Traedakidd",
-     "date": "2026-12-07T04:28:12.93818Z",
-     "metric": "3741 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "FUK YA NIGGX HOE!",
-     "url": "https://kick.com/1traedakidd/clips/clip_01M98P95XPH425SMVYBBSB258G",
-     "publisher": "Kick · 1Traedakidd",
-     "date": "2026-12-07T16:45:08.666023Z",
-     "metric": "2651 clip views"
+     "title": "toshi.bet best casino 🤩",
+     "url": "https://kick.com/djinix444/clips/clip_01M9BQ3FJG6FGJDTZBYH3K16EM",
+     "publisher": "Kick · DJINIX444",
+     "date": "2026-12-08T20:59:15.739211Z",
+     "metric": "3042 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 3
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "1Traedakidd",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-dona",
-   "kind": "clip",
-   "topic": "dona (kick, IRL)",
-   "why": "2 clip(s) with 10,257 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "vulto",
-     "url": "https://kick.com/dona/clips/clip_01M97F86X9DNWFBDHWGYS3C2ZZ",
-     "publisher": "Kick · dona",
-     "date": "2026-12-07T05:22:49.704238Z",
-     "metric": "7094 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "to vendo coisa já kkkkkk (passou oq ali??)",
-     "url": "https://kick.com/dona/clips/clip_01M97F7WP9YWB5MMH30MQNW2K2",
-     "publisher": "Kick · dona",
-     "date": "2026-12-07T05:22:55.105678Z",
-     "metric": "3163 clip views"
-    }
-   ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -192,7 +106,7 @@
     ],
     "items": 2
    },
-   "audience": "IRL viewers",
+   "audience": "Slots & Casino viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -201,7 +115,60 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "dona",
+   "creator": "DJINIX444",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-rymxyz",
+   "kind": "clip",
+   "topic": "rymxyz (kick, League of Legends)",
+   "why": "3 clip(s) with 5,117 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "ES MIO",
+     "url": "https://kick.com/rymxyz/clips/clip_01M9BNJW1383NVXGTWSEX7SV97",
+     "publisher": "Kick · rymxyz",
+     "date": "2026-12-08T20:30:54.864163Z",
+     "metric": "2675 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "GOOOL",
+     "url": "https://kick.com/rymxyz/clips/clip_01M9BNR9S2YGECP5DYQD74MKB2",
+     "publisher": "Kick · rymxyz",
+     "date": "2026-12-08T20:34:46.133054Z",
+     "metric": "1233 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "no quiso corazon :c",
+     "url": "https://kick.com/rymxyz/clips/clip_01M9BHNJE2T88CAGY569YBG66P",
+     "publisher": "Kick · rymxyz",
+     "date": "2026-12-08T19:23:25.311694Z",
+     "metric": "1209 clip views"
+    }
+   ],
+   "researched": "2026-12-09T03:43:33.177Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 3
+   },
+   "audience": "League of Legends viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "rymxyz",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -210,7 +177,7 @@
    "key": "creator-kick-oldschool8k",
    "kind": "clip",
    "topic": "OldSchool8K (kick, Rocket League)",
-   "why": "1 clip(s) with 3,826 views in the last day",
+   "why": "1 clip(s) with 3,882 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -218,10 +185,10 @@
      "url": "https://kick.com/oldschool8k/clips/clip_01M99N09M5J32KM0WC4Z4ER2JA",
      "publisher": "Kick · OldSchool8K",
      "date": "2026-12-08T01:46:30.132012Z",
-     "metric": "3826 clip views"
+     "metric": "3882 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -247,7 +214,7 @@
    "key": "creator-kick-cirilotv",
    "kind": "clip",
    "topic": "ciriloTV (kick, IRL)",
-   "why": "1 clip(s) with 3,592 views in the last day",
+   "why": "1 clip(s) with 3,778 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -255,10 +222,10 @@
      "url": "https://kick.com/cirilotv/clips/clip_01M99S3AG9BCPFRYERKEGBYHYG",
      "publisher": "Kick · ciriloTV",
      "date": "2026-12-08T02:53:53.428086Z",
-     "metric": "3592 clip views"
+     "metric": "3778 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -281,47 +248,10 @@
    "score": 45
   },
   {
-   "key": "creator-kick-nopas2002",
-   "kind": "clip",
-   "topic": "Nopas2002 (kick, Chat Roulette)",
-   "why": "1 clip(s) with 3,433 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "co bedzie dla najlepszego shotera 🤤",
-     "url": "https://kick.com/nopas2002/clips/clip_01M999SBZKYYC2B6Q6FA8J4513",
-     "publisher": "Kick · Nopas2002",
-     "date": "2026-12-07T22:28:14.37853Z",
-     "metric": "3433 clip views"
-    }
-   ],
-   "researched": "2026-12-08T18:13:16.512Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Chat Roulette viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Nopas2002",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
    "key": "creator-kick-buddha",
    "kind": "clip",
    "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 3,209 views in the last day",
+   "why": "1 clip(s) with 3,758 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -329,10 +259,10 @@
      "url": "https://kick.com/buddha/clips/clip_01M99P5SN917BHMJKBRG1S0HPM",
      "publisher": "Kick · Buddha",
      "date": "2026-12-08T02:04:58.929163Z",
-     "metric": "3209 clip views"
+     "metric": "3758 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -355,35 +285,27 @@
    "score": 45
   },
   {
-   "key": "creator-kick-paymoneywubby",
+   "key": "creator-kick-destiny",
    "kind": "clip",
-   "topic": "PaymoneyWubby (kick, Just Chatting)",
-   "why": "2 clip(s) with 2,773 views in the last day",
+   "topic": "Destiny (kick, Just Chatting)",
+   "why": "1 clip(s) with 3,613 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Josh almost saves the day",
-     "url": "https://kick.com/paymoneywubby/clips/clip_01M9A12RSAAZDC3TSDSXF91CQ2",
-     "publisher": "Kick · PaymoneyWubby",
-     "date": "2026-12-08T05:13:38.559451Z",
-     "metric": "1427 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "ruining hams mood",
-     "url": "https://kick.com/paymoneywubby/clips/clip_01M9988J86R9R71XPVS2DC3Y47",
-     "publisher": "Kick · PaymoneyWubby",
-     "date": "2026-12-07T22:00:32.680777Z",
-     "metric": "1346 clip views"
+     "title": "Destiny on Hasan acting nice with Stephen Gillett",
+     "url": "https://kick.com/destiny/clips/clip_01M9C0Y5B8RBE6MZYNG8HKKC35",
+     "publisher": "Kick · Destiny",
+     "date": "2026-12-08T23:49:10.255051Z",
+     "metric": "3613 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "kick"
     ],
-    "items": 2
+    "items": 1
    },
    "audience": "Just Chatting viewers",
    "format": "clip",
@@ -394,7 +316,44 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "PaymoneyWubby",
+   "creator": "Destiny",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-vjlinktopgamer",
+   "kind": "clip",
+   "topic": "VJLinktopgamer (kick, Warcraft III: Reign of Chaos)",
+   "why": "1 clip(s) with 3,449 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "???",
+     "url": "https://kick.com/vjlinktopgamer/clips/clip_01M9C368VVE49Y5ZERD3FQ4SBD",
+     "publisher": "Kick · VJLinktopgamer",
+     "date": "2026-12-09T00:28:23.406391Z",
+     "metric": "3449 clip views"
+    }
+   ],
+   "researched": "2026-12-09T03:43:33.177Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Warcraft III: Reign of Chaos viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "VJLinktopgamer",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -403,7 +362,7 @@
    "key": "creator-kick-opduel",
    "kind": "clip",
    "topic": "Opduel (kick, Poker)",
-   "why": "1 clip(s) with 2,484 views in the last day",
+   "why": "1 clip(s) with 2,495 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -411,10 +370,10 @@
      "url": "https://kick.com/opduel/clips/clip_01M9AWTFHGBFZTNEHY1PJBKRTN",
      "publisher": "Kick · Opduel",
      "date": "2026-12-08T13:17:51.327165Z",
-     "metric": "2484 clip views"
+     "metric": "2495 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -437,21 +396,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-kastiann",
+   "key": "creator-kick-sykkuno",
    "kind": "clip",
-   "topic": "Kastiann (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 2,049 views in the last day",
+   "topic": "Sykkuno (kick, Grand Theft Auto V (GTA))",
+   "why": "1 clip(s) with 2,446 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "cuffed",
-     "url": "https://kick.com/kastiann/clips/clip_01M99E8MB043ERVDR30JX1SR89",
-     "publisher": "Kick · Kastiann",
-     "date": "2026-12-07T23:44:12.101716Z",
-     "metric": "2049 clip views"
+     "title": "Grinder vs Grindr",
+     "url": "https://kick.com/sykkuno/clips/clip_01M99P0H6CAXQR0JH5ZP4QM09Q",
+     "publisher": "Kick · Sykkuno",
+     "date": "2026-12-08T02:00:27.463214Z",
+     "metric": "2446 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -468,27 +427,27 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Kastiann",
+   "creator": "Sykkuno",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-nateruu",
+   "key": "creator-kick-paymoneywubby",
    "kind": "clip",
-   "topic": "NateRuu (kick, League of Legends)",
-   "why": "1 clip(s) with 2,040 views in the last day",
+   "topic": "PaymoneyWubby (kick, Just Chatting)",
+   "why": "1 clip(s) with 1,739 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "LA SONRISA CUANDO APARECE RYM",
-     "url": "https://kick.com/nateruu/clips/clip_01M997WY8VRD976F2CYEG2JW7G",
-     "publisher": "Kick · NateRuu",
-     "date": "2026-12-07T21:53:03.887918Z",
-     "metric": "2040 clip views"
+     "title": "Josh almost saves the day",
+     "url": "https://kick.com/paymoneywubby/clips/clip_01M9A12RSAAZDC3TSDSXF91CQ2",
+     "publisher": "Kick · PaymoneyWubby",
+     "date": "2026-12-08T05:13:38.559451Z",
+     "metric": "1739 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -496,7 +455,7 @@
     ],
     "items": 1
    },
-   "audience": "League of Legends viewers",
+   "audience": "Just Chatting viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -505,27 +464,27 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "NateRuu",
+   "creator": "PaymoneyWubby",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-ajimmyy",
+   "key": "creator-kick-sergioeleven",
    "kind": "clip",
-   "topic": "aJimmyy (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 2,002 views in the last day",
+   "topic": "SergioEleven (kick, Just Chatting)",
+   "why": "1 clip(s) with 1,566 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Voodoo boys cause mayhem at burgershot",
-     "url": "https://kick.com/ajimmyy/clips/clip_01M998F8ARZDNWV4Z5815SK7XH",
-     "publisher": "Kick · aJimmyy",
-     "date": "2026-12-07T22:03:30.310904Z",
-     "metric": "2002 clip views"
+     "title": "ee",
+     "url": "https://kick.com/sergioeleven/clips/clip_01M99GZWVYCBNMY0EP8S69EFG1",
+     "publisher": "Kick · SergioEleven",
+     "date": "2026-12-08T00:31:35.035431Z",
+     "metric": "1566 clip views"
     }
    ],
-   "researched": "2026-12-08T18:13:16.512Z",
+   "researched": "2026-12-09T03:43:33.177Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -533,7 +492,7 @@
     ],
     "items": 1
    },
-   "audience": "Grand Theft Auto V (GTA) viewers",
+   "audience": "Just Chatting viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -542,10 +501,87 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "aJimmyy",
+   "creator": "SergioEleven",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
+  },
+  {
+   "key": "frank-miller",
+   "kind": "faceless",
+   "topic": "Frank Miller",
+   "why": "Frank Miller's recent passing has generated a lot of discussion and interest, making it a timely topic.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Frank Miller",
+     "url": "https://en.wikipedia.org/wiki/Frank_Miller",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-08",
+     "metric": "233380 views"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Frank Miller has died",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+     "publisher": "Hacker News",
+     "date": "2026-12-08T17:15:28Z",
+     "metric": "269 points"
+    }
+   ],
+   "researched": "2026-12-09T03:43:33.177Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "wikipedia",
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "comic book fans, film enthusiasts",
+   "format": "story",
+   "hook": "Explore the legacy of Frank Miller and his impact on the comic book industry.",
+   "difficulty": 3,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.73,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 39.8
+  },
+  {
+   "key": "accumulation-primitive",
+   "kind": "faceless",
+   "topic": "Primitive accumulation",
+   "why": "This topic has garnered significant attention, indicating a growing interest in economic theories.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Primitive accumulation",
+     "url": "https://en.wikipedia.org/wiki/Primitive_accumulation",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-08",
+     "metric": "329428 views"
+    }
+   ],
+   "researched": "2026-12-09T03:43:33.177Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "students, academics, and those interested in economics",
+   "format": "educational",
+   "hook": "What is primitive accumulation and why is it relevant today?",
+   "difficulty": 4,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 30.4
   }
  ]
 }
