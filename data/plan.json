@@ -1,78 +1,40 @@
 {
- "at": "2026-12-09T20:47:28.205Z",
+ "at": "2026-12-10T14:23:45.511Z",
  "days": [
-  {
-   "date": "2026-12-09",
-   "slots": [
-    {
-     "key": "creator-kick-oldschool8k",
-     "topic": "OldSchool8K (kick, Rocket League)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 3,826 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-buddha",
-     "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 3,209 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-djinix444",
-     "topic": "DJINIX444 (kick, Slots & Casino)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 7,053 views in the last day",
-     "status": "kept"
-    }
-   ]
-  },
   {
    "date": "2026-12-10",
    "slots": [
     {
-     "key": "creator-kick-rymxyz",
-     "topic": "rymxyz (kick, League of Legends)",
+     "key": "creator-kick-osutakuu",
+     "topic": "Osutakuu (kick, Rainbow Six Siege)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "3 clip(s) with 5,117 views in the last day",
-     "status": "kept"
+     "why": "1 clip(s) with 20,491 views in the last day",
+     "status": "new"
     },
     {
-     "key": "creator-kick-cirilotv",
-     "topic": "ciriloTV (kick, IRL)",
+     "key": "creator-kick-elzeein",
+     "topic": "ElZeein (kick, Special Events)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 3,778 views in the last day",
-     "status": "kept"
+     "why": "1 clip(s) with 10,014 views in the last day",
+     "status": "new"
     },
     {
-     "key": "creator-kick-raoufbelkacemi",
-     "topic": "RaoufBelkacemi (kick, Just Chatting)",
+     "key": "creator-kick-xqc",
+     "topic": "xQc (kick, Just Chatting)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 985,921 views in the last day",
+     "why": "2 clip(s) with 6,383 views in the last day",
      "status": "new"
     }
    ]
@@ -81,36 +43,59 @@
    "date": "2026-12-11",
    "slots": [
     {
-     "key": "creator-kick-vjlinktopgamer",
-     "topic": "VJLinktopgamer (kick, Warcraft III: Reign of Chaos)",
+     "key": "creator-kick-aariyan138",
+     "topic": "Aariyan138 (kick, VALORANT)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 3,449 views in the last day",
-     "status": "kept"
+     "why": "1 clip(s) with 6,046 views in the last day",
+     "status": "new"
+    },
+    {
+     "key": "creator-kick-bocade09",
+     "topic": "bocade09 (kick, IRL)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "2 clip(s) with 3,983 views in the last day",
+     "status": "new"
+    },
+    {
+     "key": "creator-kick-asmongold",
+     "topic": "asmongold (kick, World of Warcraft: Forever)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 3,113 views in the last day",
+     "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-12",
-   "slots": []
-  },
-  {
-   "date": "2026-12-13",
    "slots": [
     {
-     "key": "creator-kick-sykkuno",
-     "topic": "Sykkuno (kick, Grand Theft Auto V (GTA))",
+     "key": "creator-kick-capped",
+     "topic": "Capped (kick, Grand Theft Auto V (GTA))",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 2,446 views in the last day",
-     "status": "kept"
-    },
+     "why": "1 clip(s) with 2,279 views in the last day",
+     "status": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "slots": [
     {
      "key": "creator-kick-kaosstv",
      "topic": "KAOSSTV (kick, Slots & Casino)",
@@ -120,7 +105,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 9,697 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -128,14 +113,14 @@
    "date": "2026-12-14",
    "slots": [
     {
-     "key": "creator-kick-destiny",
-     "topic": "Destiny (kick, Just Chatting)",
+     "key": "creator-kick-abuswe7l",
+     "topic": "AbuSwe7l (kick, Just Chatting)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 11,846 views in the last day",
+     "why": "1 clip(s) with 2,807 views in the last day",
      "status": "new"
     }
    ]
@@ -143,17 +128,45 @@
   {
    "date": "2026-12-15",
    "slots": []
+  },
+  {
+   "date": "2026-12-16",
+   "slots": []
   }
  ],
  "replaced": [
   {
-   "topic": "Opduel (kick, Poker)",
+   "topic": "OldSchool8K (kick, Rocket League)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "PaymoneyWubby (kick, Just Chatting)",
+   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "rymxyz (kick, League of Legends)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "ciriloTV (kick, IRL)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "RaoufBelkacemi (kick, Just Chatting)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "VJLinktopgamer (kick, Warcraft III: Reign of Chaos)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "Sykkuno (kick, Grand Theft Auto V (GTA))",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "Destiny (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 7
+ "kept": 1
 }
