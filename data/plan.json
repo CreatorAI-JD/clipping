@@ -1,18 +1,29 @@
 {
- "at": "2026-12-10T14:23:45.511Z",
+ "at": "2026-12-11T09:11:25.719Z",
  "days": [
   {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "slots": [
     {
-     "key": "creator-kick-osutakuu",
-     "topic": "Osutakuu (kick, Rainbow Six Siege)",
+     "key": "creator-kick-asmongold",
+     "topic": "asmongold (kick, World of Warcraft: Forever)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 20,491 views in the last day",
+     "why": "1 clip(s) with 3,113 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-trainwreckstv",
+     "topic": "Trainwreckstv (kick, Slots & Casino)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 14,349 views in the last day",
      "status": "new"
     },
     {
@@ -23,57 +34,8 @@
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 10,014 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-xqc",
-     "topic": "xQc (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 6,383 views in the last day",
-     "status": "new"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "slots": [
-    {
-     "key": "creator-kick-aariyan138",
-     "topic": "Aariyan138 (kick, VALORANT)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 6,046 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-bocade09",
-     "topic": "bocade09 (kick, IRL)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 3,983 views in the last day",
-     "status": "new"
-    },
-    {
-     "key": "creator-kick-asmongold",
-     "topic": "asmongold (kick, World of Warcraft: Forever)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 3,113 views in the last day",
-     "status": "new"
+     "why": "1 clip(s) with 10,308 views in the last day",
+     "status": "kept"
     }
    ]
   },
@@ -89,84 +51,98 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,279 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-xqc",
+     "topic": "xQc (kick, Just Chatting)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "3 clip(s) with 7,889 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-kangjoel",
+     "topic": "kangjoel (kick, IRL)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 3,149 views in the last day",
      "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-13",
-   "slots": [
-    {
-     "key": "creator-kick-kaosstv",
-     "topic": "KAOSSTV (kick, Slots & Casino)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 9,697 views in the last day",
-     "status": "kept"
-    }
-   ]
+   "slots": []
   },
   {
    "date": "2026-12-14",
+   "slots": []
+  },
+  {
+   "date": "2026-12-15",
    "slots": [
     {
-     "key": "creator-kick-abuswe7l",
-     "topic": "AbuSwe7l (kick, Just Chatting)",
+     "key": "creator-kick-yung777mck",
+     "topic": "yung777mck (kick, Slots & Casino)",
      "kind": "clip",
      "format": "clip",
      "hook": "",
      "confidence": 0.5,
      "score": 45,
-     "why": "1 clip(s) with 2,807 views in the last day",
+     "why": "1 clip(s) with 11,138 views in the last day",
      "status": "new"
     }
    ]
   },
   {
-   "date": "2026-12-15",
-   "slots": []
+   "date": "2026-12-16",
+   "slots": [
+    {
+     "key": "creator-kick-ahapulco",
+     "topic": "AHAPULCO (kick, Just Chatting)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 3,088 views in the last day",
+     "status": "new"
+    }
+   ]
   },
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "slots": []
   }
  ],
  "replaced": [
   {
-   "topic": "OldSchool8K (kick, Rocket League)",
+   "topic": "Osutakuu (kick, Rainbow Six Siege)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+   "topic": "Aariyan138 (kick, VALORANT)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "rymxyz (kick, League of Legends)",
+   "topic": "bocade09 (kick, IRL)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "ciriloTV (kick, IRL)",
+   "topic": "KAOSSTV (kick, Slots & Casino)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "RaoufBelkacemi (kick, Just Chatting)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "VJLinktopgamer (kick, Warcraft III: Reign of Chaos)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Sykkuno (kick, Grand Theft Auto V (GTA))",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Destiny (kick, Just Chatting)",
+   "topic": "AbuSwe7l (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 1
+ "kept": 2
 }
