@@ -1,20 +1,9 @@
 {
- "at": "2026-12-12T05:49:50.297Z",
+ "at": "2026-12-12T22:02:10.688Z",
  "days": [
   {
    "date": "2026-12-12",
    "slots": [
-    {
-     "key": "creator-kick-nikavladich",
-     "topic": "nikavladich (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 18,523 views in the last day",
-     "status": "new"
-    },
     {
      "key": "creator-kick-malakaq",
      "topic": "Malakaq (kick, Minecraft)",
@@ -24,7 +13,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 6,318 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-elmiillor",
@@ -35,6 +24,17 @@
      "confidence": 0.5,
      "score": 45,
      "why": "3 clip(s) with 4,317 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-paymoneywubby",
+     "topic": "PaymoneyWubby (kick, Just Chatting)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 2,705 views in the last day",
      "status": "new"
     }
    ]
@@ -42,17 +42,6 @@
   {
    "date": "2026-12-13",
    "slots": [
-    {
-     "key": "creator-kick-reyych9",
-     "topic": "ReyyCh9 (kick, Chat Roulette)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 1,743 views in the last day",
-     "status": "new"
-    },
     {
      "key": "creator-kick-saab",
      "topic": "Saab (kick, Rob Run)",
@@ -62,7 +51,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 1,573 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-pgl",
@@ -73,13 +62,36 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 1,430 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-bokoen",
+     "topic": "Bokoen (kick, Grand Theft Auto VI (GTA))",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 1,880 views in the last day",
      "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-14",
-   "slots": []
+   "slots": [
+    {
+     "key": "creator-kick-itsjjx",
+     "topic": "ItsJJx (kick, Fortnite)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 1,849 views in the last day",
+     "status": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-15",
@@ -109,7 +121,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 3,679 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-charlesdobronxs",
@@ -120,7 +132,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,129 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -135,33 +147,13 @@
  ],
  "replaced": [
   {
-   "topic": "asmongold (kick, World of Warcraft: Forever)",
+   "topic": "nikavladich (kick, Just Chatting)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "Trainwreckstv (kick, Slots & Casino)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "ElZeein (kick, Special Events)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Capped (kick, Grand Theft Auto V (GTA))",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "xQc (kick, Just Chatting)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "kangjoel (kick, IRL)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "AHAPULCO (kick, Just Chatting)",
+   "topic": "ReyyCh9 (kick, Chat Roulette)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 1
+ "kept": 7
 }
