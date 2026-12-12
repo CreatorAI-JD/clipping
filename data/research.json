@@ -1,68 +1,59 @@
 {
- "at": "2026-12-11T09:11:25.719Z",
+ "at": "2026-12-12T05:49:50.297Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 11 opportunities with citations",
- "investigated": 78,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 14 opportunities with citations",
+ "investigated": 75,
  "opportunities": [
   {
-   "key": "anticipation-gta",
+   "key": "gta",
    "kind": "faceless",
-   "topic": "GTA 6 Anticipation",
-   "why": "The ongoing interest in GTA 6 suggests a growing audience eager for updates and discussions.",
+   "topic": "GTA 6",
+   "why": "GTA 6 is currently trending with significant interest, as indicated by its high view count on Wikipedia.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Time Person of the Year",
-     "url": "https://en.wikipedia.org/wiki/Time_Person_of_the_Year",
+     "title": "Grand Theft Auto VI",
+     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "85064 views"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Art is best seen in person",
-     "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-     "publisher": "Hacker News",
-     "date": "2026-12-10T19:40:09Z",
-     "metric": "126 points"
+     "date": "2026-12-11",
+     "metric": "107073 views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
-    "independentSources": 2,
+    "independentSources": 1,
     "sources": [
-     "wikipedia",
-     "hackerNews"
+     "wikipedia"
     ],
-    "items": 2
+    "items": 1
    },
-   "audience": "GTA fans, gamers, streamers",
-   "format": "explainer",
-   "hook": "What makes GTA 6 one of the most anticipated games?",
-   "difficulty": 3,
+   "audience": "GTA fans, gamers, and pop culture enthusiasts",
+   "format": "facts",
+   "hook": "Discover why GTA 6 is capturing the attention of millions!",
+   "difficulty": 2,
    "risks": [],
-   "confidence": 0.72,
-   "niche": false,
+   "confidence": 0.43,
+   "niche": true,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 49.2
+   "score": 63.8
   },
   {
-   "key": "creator-kick-trainwreckstv",
+   "key": "creator-kick-nikavladich",
    "kind": "clip",
-   "topic": "Trainwreckstv (kick, Slots & Casino)",
-   "why": "1 clip(s) with 14,349 views in the last day",
+   "topic": "nikavladich (kick, Just Chatting)",
+   "why": "1 clip(s) with 18,523 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Drake reacts to Stable Ronaldo buying his skin",
-     "url": "https://kick.com/trainwreckstv/clips/clip_01M9GTZGCRK5XRV4XN0DGXVEQP",
-     "publisher": "Kick · Trainwreckstv",
-     "date": "2026-12-10T20:41:03.841981Z",
-     "metric": "14349 clip views"
+     "title": "tiger 🐅 mommy ( 🐉 )",
+     "url": "https://kick.com/nikavladich/clips/clip_01M9J4Z4NKX1VDH8WKAE2XDK70",
+     "publisher": "Kick · nikavladich",
+     "date": "2026-12-11T08:57:02.732425Z",
+     "metric": "18523 clip views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -70,7 +61,7 @@
     ],
     "items": 1
    },
-   "audience": "Slots & Casino viewers",
+   "audience": "Just Chatting viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -79,7 +70,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Trainwreckstv",
+   "creator": "nikavladich",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -88,7 +79,7 @@
    "key": "creator-kick-yung777mck",
    "kind": "clip",
    "topic": "yung777mck (kick, Slots & Casino)",
-   "why": "1 clip(s) with 11,138 views in the last day",
+   "why": "1 clip(s) with 11,339 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -96,10 +87,10 @@
      "url": "https://kick.com/yung777mck/clips/clip_01M9HMSVDTTF69S6HWWA8GG1MG",
      "publisher": "Kick · yung777mck",
      "date": "2026-12-11T04:12:23.888693Z",
-     "metric": "11138 clip views"
+     "metric": "11339 clip views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -122,21 +113,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-elzeein",
+   "key": "creator-kick-malakaq",
    "kind": "clip",
-   "topic": "ElZeein (kick, Special Events)",
-   "why": "1 clip(s) with 10,308 views in the last day",
+   "topic": "Malakaq (kick, Minecraft)",
+   "why": "1 clip(s) with 6,318 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "xd",
-     "url": "https://kick.com/elzeein/clips/clip_01M9ESQVRY6QVD7F76GR0PP499",
-     "publisher": "Kick · ElZeein",
-     "date": "2026-12-10T01:41:00.0105Z",
-     "metric": "10308 clip views"
+     "title": "oyna.demomc.com",
+     "url": "https://kick.com/malakaq/clips/clip_01M9KX6BG11PE735SZKTB26B9Q",
+     "publisher": "Kick · Malakaq",
+     "date": "2026-12-12T01:17:42.687504Z",
+     "metric": "6318 clip views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -144,7 +135,7 @@
     ],
     "items": 1
    },
-   "audience": "Special Events viewers",
+   "audience": "Minecraft viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -153,43 +144,43 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "ElZeein",
+   "creator": "Malakaq",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-xqc",
+   "key": "creator-kick-elmiillor",
    "kind": "clip",
-   "topic": "xQc (kick, Just Chatting)",
-   "why": "3 clip(s) with 7,889 views in the last day",
+   "topic": "ElmiilloR (kick, League of Legends)",
+   "why": "3 clip(s) with 4,317 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Claude tries to escape XQC",
-     "url": "https://kick.com/xqc/clips/clip_01M9F9DG74DPXNY2APSNVQTN9R",
-     "publisher": "Kick · xQc",
-     "date": "2026-12-10T06:15:06.712951Z",
-     "metric": "4226 clip views"
+     "title": "Se enojo elmiyor",
+     "url": "https://kick.com/elmiillor/clips/clip_01M9KVHG0G3HW444WZ57EWNY3R",
+     "publisher": "Kick · ElmiilloR",
+     "date": "2026-12-12T00:49:30.116722Z",
+     "metric": "1570 clip views"
     },
     {
      "source": "kick",
-     "title": "xQc reacts to Agent00 streaming an NBA game",
-     "url": "https://kick.com/xqc/clips/clip_01M9GMP5G4SRFBXQBEHBJXV7VJ",
-     "publisher": "Kick · xQc",
-     "date": "2026-12-10T18:51:15.236015Z",
-     "metric": "2471 clip views"
+     "title": "EL MILLOR LLORA POR EL GAP DE BALDU",
+     "url": "https://kick.com/elmiillor/clips/clip_01M9KS8HBFJA4R3NTHFJ9K98NV",
+     "publisher": "Kick · ElmiilloR",
+     "date": "2026-12-12T00:08:49.026005Z",
+     "metric": "1428 clip views"
     },
     {
      "source": "kick",
-     "title": "emergency agents meeting",
-     "url": "https://kick.com/xqc/clips/clip_01M9F1G274SBPR7MCD6YAH8GAS",
-     "publisher": "Kick · xQc",
-     "date": "2026-12-10T03:57:38.057683Z",
-     "metric": "1192 clip views"
+     "title": "POR ESO ERES MASTER!!!!!",
+     "url": "https://kick.com/elmiillor/clips/clip_01M9KVHFZJB8JS698MMP6CRTEK",
+     "publisher": "Kick · ElmiilloR",
+     "date": "2026-12-12T00:48:49.14871Z",
+     "metric": "1319 clip views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -197,7 +188,7 @@
     ],
     "items": 3
    },
-   "audience": "Just Chatting viewers",
+   "audience": "League of Legends viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -206,372 +197,440 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "xQc",
+   "creator": "ElmiilloR",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-capped",
+   "key": "creator-kick-pausenpaii",
    "kind": "clip",
-   "topic": "Capped (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 3,874 views in the last day",
+   "topic": "PauSenpaii (kick, League of Legends)",
+   "why": "2 clip(s) with 3,679 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "Andi gets blooded in",
-     "url": "https://kick.com/capped/clips/clip_01M9EXA7TWYZD5RDBVHM30BW4B",
-     "publisher": "Kick · Capped",
-     "date": "2026-12-10T02:45:01.256224Z",
-     "metric": "3874 clip views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Grand Theft Auto V (GTA) viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Capped",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-asmongold",
-   "kind": "clip",
-   "topic": "asmongold (kick, World of Warcraft: Forever)",
-   "why": "1 clip(s) with 3,306 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Asmon reacts to Destiny calling Hasan an idiot",
-     "url": "https://kick.com/asmongold/clips/clip_01M9ET2JF7PXZGMJ7G7BJ78B1G",
-     "publisher": "Kick · asmongold",
-     "date": "2026-12-10T01:46:45.996827Z",
-     "metric": "3306 clip views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "World of Warcraft: Forever viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "asmongold",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-kangjoel",
-   "kind": "clip",
-   "topic": "kangjoel (kick, IRL)",
-   "why": "1 clip(s) with 3,149 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Volcano erupts during Hiking Trip  ",
-     "url": "https://kick.com/kangjoel/clips/clip_01M9EQJ78QS7XRH7KDSKWKCQSA",
-     "publisher": "Kick · kangjoel",
-     "date": "2026-12-10T01:04:48.9269Z",
-     "metric": "3149 clip views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "kangjoel",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-ahapulco",
-   "kind": "clip",
-   "topic": "AHAPULCO (kick, Just Chatting)",
-   "why": "1 clip(s) with 3,088 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Beka Roku 2027 🤣 Hit Polskiego Internetu",
-     "url": "https://kick.com/ahapulco/clips/clip_01M9FPXPZYVC69TXDYPBMS3KBY",
-     "publisher": "Kick · AHAPULCO",
-     "date": "2026-12-10T10:13:13.360984Z",
-     "metric": "3088 clip views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "AHAPULCO",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-misshenley",
-   "kind": "clip",
-   "topic": "misshenley (kick, Slots & Casino)",
-   "why": "1 clip(s) with 3,058 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Merry GYATTmas",
-     "url": "https://kick.com/misshenley/clips/clip_01M9HP75KZW3PP0Z0EZBFAHPYR",
-     "publisher": "Kick · misshenley",
-     "date": "2026-12-11T04:38:35.76509Z",
-     "metric": "3058 clip views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "misshenley",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-bor0v777",
-   "kind": "clip",
-   "topic": "BOR0V777 (kick, Slots & Casino)",
-   "why": "1 clip(s) with 2,383 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "1К БАКСОВ ПО 2$ И 17 СПИНОВ!!!!!!! ",
-     "url": "https://kick.com/bor0v777/clips/clip_01M9GQKR0PDV85MQ3X7QKW669T",
-     "publisher": "Kick · BOR0V777",
-     "date": "2026-12-10T19:43:14.133912Z",
-     "metric": "2383 clip views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "BOR0V777",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-zyanngg",
-   "kind": "clip",
-   "topic": "ZyannGG (kick, Slots & Casino)",
-   "why": "1 clip(s) with 2,349 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "15k$ hit ",
-     "url": "https://kick.com/zyanngg/clips/clip_01M9GG3M3ZZA83T8ZADSCT5B64",
-     "publisher": "Kick · ZyannGG",
-     "date": "2026-12-10T17:31:41.43163Z",
-     "metric": "2349 clip views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "ZyannGG",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-paymoneywubby",
-   "kind": "clip",
-   "topic": "PaymoneyWubby (kick, Just Chatting)",
-   "why": "1 clip(s) with 1,549 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Highlight of the sub-a-thon",
-     "url": "https://kick.com/paymoneywubby/clips/clip_01M9F5YE98CGD3NH1B3F3K83NF",
-     "publisher": "Kick · PaymoneyWubby",
-     "date": "2026-12-10T05:14:30.028568Z",
-     "metric": "1549 clip views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "PaymoneyWubby",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "gta-online-trends",
-   "kind": "faceless",
-   "topic": "GTA Online Trends",
-   "why": "The popularity of GTA Online continues to attract attention, making it relevant for discussions on current trends.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Killing of Jacky Jie Cai Liang",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "175043 views"
+     "title": "pau?",
+     "url": "https://kick.com/pausenpaii/clips/clip_01M9KQB8QC98VCP9XD8DTA86FS",
+     "publisher": "Kick · PauSenpaii",
+     "date": "2026-12-11T23:35:09.870728Z",
+     "metric": "2498 clip views"
     },
     {
-     "source": "wikipedia",
-     "title": "Killing of JonBenét Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "139972 views"
+     "source": "kick",
+     "title": "CON CARIÑO, MI AMOR?",
+     "url": "https://kick.com/pausenpaii/clips/clip_01M9H88XK941R6J7Q3YNHPBB2A",
+     "publisher": "Kick · PauSenpaii",
+     "date": "2026-12-11T00:34:20.169818Z",
+     "metric": "1181 clip views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "kick"
     ],
     "items": 2
    },
-   "audience": "GTA Online players, streamers",
-   "format": "facts",
-   "hook": "Discover the latest trends in GTA Online gameplay!",
+   "audience": "League of Legends viewers",
+   "format": "clip",
+   "hook": "",
    "difficulty": 2,
-   "risks": [],
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
    "confidence": 0.5,
+   "niche": true,
+   "creator": "PauSenpaii",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-baldu",
+   "kind": "clip",
+   "topic": "baldu (kick, League of Legends)",
+   "why": "2 clip(s) with 2,265 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "alta zanja y yo sin botas",
+     "url": "https://kick.com/baldu/clips/clip_01M9KMKH7NZ4A6C2FYS9WS49AP",
+     "publisher": "Kick · baldu",
+     "date": "2026-12-11T22:48:36.16749Z",
+     "metric": "1234 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "TE QUEREMOS BALDUUUU ,dale wacho",
+     "url": "https://kick.com/baldu/clips/clip_01M9KW7GYCCBA73NWQ4SASN2E6",
+     "publisher": "Kick · baldu",
+     "date": "2026-12-12T01:01:15.726027Z",
+     "metric": "1031 clip views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "League of Legends viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "baldu",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-charlesdobronxs",
+   "kind": "clip",
+   "topic": "Charlesdobronxs (kick, Just Chatting)",
+   "why": "1 clip(s) with 2,129 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "charles chorando ",
+     "url": "https://kick.com/charlesdobronxs/clips/clip_01M9HVGWCMYA8CTTC6VD3CQ6W2",
+     "publisher": "Kick · Charlesdobronxs",
+     "date": "2026-12-11T06:09:47.101495Z",
+     "metric": "2129 clip views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Charlesdobronxs",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-grafo",
+   "kind": "clip",
+   "topic": "grafo (kick, League of Legends)",
+   "why": "2 clip(s) with 1,954 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "SEGUILOOOOOOOOO",
+     "url": "https://kick.com/grafo/clips/clip_01M9KS0T7PW1NDK62C5QD45ET9",
+     "publisher": "Kick · grafo",
+     "date": "2026-12-12T00:04:51.567033Z",
+     "metric": "1128 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "todo un caballero",
+     "url": "https://kick.com/grafo/clips/clip_01M9KGH5KAEYA579RHTAMA68QH",
+     "publisher": "Kick · grafo",
+     "date": "2026-12-11T21:36:35.524034Z",
+     "metric": "826 clip views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "League of Legends viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "grafo",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-reyych9",
+   "kind": "clip",
+   "topic": "ReyyCh9 (kick, Chat Roulette)",
+   "why": "2 clip(s) with 1,743 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "quetetomas",
+     "url": "https://kick.com/reyych9/clips/clip_01M9J87Q2XQNEZ9KW9ZA20ZGW8",
+     "publisher": "Kick · ReyyCh9",
+     "date": "2026-12-11T09:52:16.794368Z",
+     "metric": "961 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "teclas",
+     "url": "https://kick.com/reyych9/clips/clip_01M9J87KXC1KFGANWDTY24MTET",
+     "publisher": "Kick · ReyyCh9",
+     "date": "2026-12-11T09:52:16.107864Z",
+     "metric": "782 clip views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "Chat Roulette viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "ReyyCh9",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-destiny",
+   "kind": "clip",
+   "topic": "Destiny (kick, Just Chatting)",
+   "why": "1 clip(s) with 1,663 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "destiny recognizes somebody ",
+     "url": "https://kick.com/destiny/clips/clip_01M9KKJ1ZJ09KVHEXDY2PVFMJM",
+     "publisher": "Kick · Destiny",
+     "date": "2026-12-11T22:31:30.818783Z",
+     "metric": "1663 clip views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Destiny",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-saab",
+   "kind": "clip",
+   "topic": "Saab (kick, Rob Run)",
+   "why": "1 clip(s) with 1,573 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "NAHHHHH",
+     "url": "https://kick.com/saab/clips/clip_01M9HVVFQAGY0TZXMVXV8YRXQ6",
+     "publisher": "Kick · Saab",
+     "date": "2026-12-11T06:16:28.575748Z",
+     "metric": "1573 clip views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Rob Run viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Saab",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-pgl",
+   "kind": "clip",
+   "topic": "PGL (kick, Counter-Strike 2)",
+   "why": "1 clip(s) with 1,430 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "FalleN revela que passou call na Ancient | Dust2BR",
+     "url": "https://kick.com/pgl/clips/clip_01M9K1D2NP7DH83CB5J93C2SEA",
+     "publisher": "Kick · PGL",
+     "date": "2026-12-11T17:12:29.696039Z",
+     "metric": "1430 clip views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Counter-Strike 2 viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "PGL",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "amodei-dario",
+   "kind": "faceless",
+   "topic": "Dario Amodei",
+   "why": "Dario Amodei is a notable figure in the tech industry, and discussions around him are gaining traction.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dario Amodei",
+     "url": "https://en.wikipedia.org/wiki/Dario_Amodei",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "59406 views"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+     "publisher": "Hacker News",
+     "date": "2026-12-11T12:28:05Z",
+     "metric": "1912 points"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "wikipedia",
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "tech enthusiasts and industry insiders",
+   "format": "explainer",
+   "hook": "Who is Dario Amodei and why is he making headlines?",
+   "difficulty": 2,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.73,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 38
+   "score": 41.8
   },
   {
-   "key": "gta-streamers",
+   "key": "monkey-punch",
    "kind": "faceless",
-   "topic": "GTA Streamers",
-   "why": "The rise of streamers playing GTA games can provide insights into gaming culture and community.",
+   "topic": "Punch (monkey)",
+   "why": "The unusual topic of Punch the monkey has garnered significant interest, making it a quirky content opportunity.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Eamonn Holmes",
-     "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+     "title": "Punch (monkey)",
+     "url": "https://en.wikipedia.org/wiki/Punch_(monkey)",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "490657 views"
+     "date": "2026-12-11",
+     "metric": "164041 views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "animal lovers and quirky content seekers",
+   "format": "facts",
+   "hook": "Meet Punch, the monkey that's capturing hearts online!",
+   "difficulty": 1,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 36.4
+  },
+  {
+   "key": "awards-game",
+   "kind": "faceless",
+   "topic": "The Game Awards 2026",
+   "why": "The Game Awards are a major event in the gaming community, and the 2026 edition is generating substantial interest.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "The Game Awards 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards_2026",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "403393 views"
     },
     {
      "source": "wikipedia",
-     "title": "Elizabeth Holmes",
-     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+     "title": "The Game Awards",
+     "url": "https://en.wikipedia.org/wiki/The_Game_Awards",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "48498 views"
+     "date": "2026-12-11",
+     "metric": "89739 views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -579,9 +638,9 @@
     ],
     "items": 2
    },
-   "audience": "gamers, streaming enthusiasts",
+   "audience": "gamers, industry professionals, and award show followers",
    "format": "story",
-   "hook": "Meet the top streamers who are redefining GTA gameplay!",
+   "hook": "What made The Game Awards 2026 a must-watch event?",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.5,
@@ -590,87 +649,21 @@
    "score": 36
   },
   {
-   "key": "gta-online-updates",
+   "key": "don-mclean",
    "kind": "faceless",
-   "topic": "GTA Online Updates",
-   "why": "Regular updates in GTA Online keep the community engaged and informed.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Ramayana (2026 film)",
-     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "103101 views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA Online players, streamers",
-   "format": "facts",
-   "hook": "What are the latest updates in GTA Online?",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 33.8
-  },
-  {
-   "key": "gta-merchandise",
-   "kind": "faceless",
-   "topic": "GTA Merchandise",
-   "why": "Merchandise related to GTA can attract collectors and fans.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Eetha",
-     "url": "https://en.wikipedia.org/wiki/Eetha",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "90783 views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "collectors, fans",
-   "format": "list",
-   "hook": "Must-have GTA merchandise for every fan!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 33.8
-  },
-  {
-   "key": "franchise-gta-history",
-   "kind": "faceless",
-   "topic": "GTA Franchise History",
-   "why": "Understanding the history of the GTA franchise can provide context for its evolution.",
+   "topic": "Don McLean",
+   "why": "Don McLean's popularity is highlighted by his significant view count, indicating renewed interest.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Don McLean",
      "url": "https://en.wikipedia.org/wiki/Don_McLean",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "192046 views"
+     "date": "2026-12-11",
+     "metric": "393476 views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -678,75 +671,215 @@
     ],
     "items": 1
    },
-   "audience": "newcomers to the franchise, long-time fans",
-   "format": "history",
-   "hook": "How did GTA become a cultural phenomenon?",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
-  },
-  {
-   "key": "game-gta-mechanics",
-   "kind": "faceless",
-   "topic": "GTA Game Mechanics",
-   "why": "Exploring game mechanics can attract gamers interested in gameplay strategies.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Benjamin Netanyahu",
-     "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "158409 views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, developers",
-   "format": "educational",
-   "hook": "What innovative mechanics can we expect in GTA 6?",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
-  },
-  {
-   "key": "culture-gaming-gta-impact",
-   "kind": "faceless",
-   "topic": "GTA's Impact on Gaming Culture",
-   "why": "Exploring the impact of GTA on gaming culture can provide valuable insights.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Three",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "89322 views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, cultural analysts",
+   "audience": "music fans and cultural historians",
    "format": "story",
-   "hook": "How has GTA shaped the gaming landscape?",
+   "hook": "Explore the legacy of Don McLean and his impact on music!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "eamonn-holmes",
+   "kind": "faceless",
+   "topic": "Eamonn Holmes",
+   "why": "Eamonn Holmes is a well-known media personality, and his recent popularity is noteworthy.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Eamonn Holmes",
+     "url": "https://en.wikipedia.org/wiki/Eamonn_Holmes",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "160008 views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "media followers and entertainment fans",
+   "format": "story",
+   "hook": "What’s new with Eamonn Holmes in the media landscape?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "dickert-jake",
+   "kind": "faceless",
+   "topic": "Jake Dickert",
+   "why": "Jake Dickert's rising profile in sports is reflected in his view count, indicating growing interest.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Jake Dickert",
+     "url": "https://en.wikipedia.org/wiki/Jake_Dickert",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "129110 views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "sports fans and followers of college football",
+   "format": "story",
+   "hook": "Who is Jake Dickert and what’s his impact on college football?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "fury-tyson",
+   "kind": "faceless",
+   "topic": "Tyson Fury",
+   "why": "Tyson Fury's prominence in sports continues to attract attention, as shown by his view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Tyson Fury",
+     "url": "https://en.wikipedia.org/wiki/Tyson_Fury",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "113078 views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "boxing fans and sports enthusiasts",
+   "format": "story",
+   "hook": "What’s next for boxing champion Tyson Fury?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 33.8
+  },
+  {
+   "key": "anthony-joshua",
+   "kind": "faceless",
+   "topic": "Anthony Joshua",
+   "why": "Anthony Joshua remains a key figure in boxing, with significant public interest.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Anthony Joshua",
+     "url": "https://en.wikipedia.org/wiki/Anthony_Joshua",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "109759 views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "boxing fans and sports enthusiasts",
+   "format": "story",
+   "hook": "What are the latest updates on Anthony Joshua's boxing career?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 33.8
+  },
+  {
+   "key": "astra-gpt",
+   "kind": "faceless",
+   "topic": "GPT-6.3 Astra",
+   "why": "The advancements in AI technology, particularly GPT-6.3 Astra, are sparking interest in the tech community.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+     "publisher": "Hacker News",
+     "date": "2026-12-11T18:57:48Z",
+     "metric": "1292 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+     "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+     "publisher": "Hacker News",
+     "date": "2026-12-11T21:12:51Z",
+     "metric": "346 points"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "AI enthusiasts and tech followers",
+   "format": "technology",
+   "hook": "What makes GPT-6.3 Astra a game-changer in AI?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 32.4
+  },
+  {
+   "key": "avengers-doomsday",
+   "kind": "faceless",
+   "topic": "Avengers: Doomsday",
+   "why": "The upcoming film 'Avengers: Doomsday' is generating buzz in the entertainment industry.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "116995 views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "movie fans and superhero enthusiasts",
+   "format": "explainer",
+   "hook": "What can we expect from the highly anticipated 'Avengers: Doomsday'?",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.43,
@@ -755,89 +888,21 @@
    "score": 31.8
   },
   {
-   "key": "graphics-gta-technology",
+   "key": "eisenkot-gadi",
    "kind": "faceless",
-   "topic": "GTA 6 Graphics and Technology",
-   "why": "Discussions about graphics and technology can attract tech-savvy gamers.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "112083 views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "tech enthusiasts, gamers",
-   "format": "technology",
-   "hook": "What groundbreaking technology will power GTA 6?",
-   "difficulty": 4,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 29.8
-  },
-  {
-   "key": "fan-gta-theories",
-   "kind": "faceless",
-   "topic": "GTA Fan Theories",
-   "why": "Fan theories can create engaging content that sparks discussions.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Ruth Langsford",
-     "url": "https://en.wikipedia.org/wiki/Ruth_Langsford",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "96010 views"
-    }
-   ],
-   "researched": "2026-12-11T09:11:25.719Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, theorists",
-   "format": "reaction",
-   "hook": "What are the most intriguing fan theories about GTA?",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
-   "key": "gta-speculations",
-   "kind": "faceless",
-   "topic": "GTA 6 Speculations",
-   "why": "Speculations around GTA 6 can engage audiences eager for news and theories.",
+   "topic": "Gadi Eisenkot",
+   "why": "Gadi Eisenkot's prominence is reflected in his high view count, suggesting a growing interest in his work.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Gadi Eisenkot",
      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-10",
-     "metric": "263558 views"
+     "date": "2026-12-11",
+     "metric": "371420 views"
     }
    ],
-   "researched": "2026-12-11T09:11:25.719Z",
+   "researched": "2026-12-12T05:49:50.297Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -845,17 +910,87 @@
     ],
     "items": 1
    },
-   "audience": "GTA fans, theorists",
-   "format": "reaction",
-   "hook": "What are the wildest theories about GTA 6?",
-   "difficulty": 4,
+   "audience": "political analysts and history buffs",
+   "format": "history",
+   "hook": "Who is Gadi Eisenkot and what role has he played in recent events?",
+   "difficulty": 3,
    "risks": [
-    "speculation"
+    "politics"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20.4
+   "score": 22.4
+  },
+  {
+   "key": "benjamin-netanyahu",
+   "kind": "faceless",
+   "topic": "Benjamin Netanyahu",
+   "why": "Benjamin Netanyahu remains a significant figure in global politics, as shown by his high view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Benjamin Netanyahu",
+     "url": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "206154 views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "politics enthusiasts and news followers",
+   "format": "explainer",
+   "hook": "What are the latest developments surrounding Benjamin Netanyahu?",
+   "difficulty": 3,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "deaths",
+   "kind": "faceless",
+   "topic": "Deaths in 2026",
+   "why": "The topic of notable deaths in 2026 is timely and relevant, given the ongoing news cycle.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Deaths in 2026",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-11",
+     "metric": "149513 views"
+    }
+   ],
+   "researched": "2026-12-12T05:49:50.297Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "general public and news followers",
+   "format": "list",
+   "hook": "Remembering the notable figures we lost in 2026.",
+   "difficulty": 3,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
   }
  ]
 }
