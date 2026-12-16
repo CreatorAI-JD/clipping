@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T05:54:13.384Z",
+ "at": "2026-12-16T17:08:00.340Z",
  "days": [
   {
    "date": "2026-12-16",
@@ -35,7 +35,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,469 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -51,7 +51,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 1,773 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -98,25 +98,13 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 3,268 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
   {
    "date": "2026-12-21",
-   "slots": [
-    {
-     "key": "creator-kick-rymxyz",
-     "topic": "rymxyz (kick, League of Legends)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 1,412 views in the last day",
-     "status": "new"
-    }
-   ]
+   "slots": []
   },
   {
    "date": "2026-12-22",
@@ -125,25 +113,9 @@
  ],
  "replaced": [
   {
-   "topic": "baldu (kick, League of Legends)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "LaSapaaaaa (kick, Special Events)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "deibyruiz (kick, IRL)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "lilskydie (kick, Apex Legends)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "dona (kick, Special Events)",
+   "topic": "rymxyz (kick, League of Legends)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 4
+ "kept": 7
 }

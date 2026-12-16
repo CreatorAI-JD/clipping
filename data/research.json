@@ -1,15 +1,50 @@
 {
- "at": "2026-12-16T05:54:13.384Z",
+ "at": "2026-12-16T17:08:00.340Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 4 opportunities with citations",
- "investigated": 73,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 8 opportunities with citations",
+ "investigated": 70,
  "opportunities": [
+  {
+   "key": "crypto-theft",
+   "kind": "faceless",
+   "topic": "Crypto Theft",
+   "why": "A significant report highlights North Korea's involvement in global crypto theft, raising concerns about cybersecurity and financial safety.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T09:09:48Z",
+     "metric": "268 points"
+    }
+   ],
+   "researched": "2026-12-16T17:08:00.340Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, crypto enthusiasts, general public",
+   "format": "educational",
+   "hook": "Discover the alarming statistics behind global crypto theft and its implications.",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.39,
+   "niche": true,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 49.4
+  },
   {
    "key": "creator-kick-jlexis",
    "kind": "clip",
    "topic": "Jlexis (kick, IRL)",
-   "why": "3 clip(s) with 34,849 views in the last day",
+   "why": "3 clip(s) with 48,098 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -17,7 +52,7 @@
      "url": "https://kick.com/jlexis/clips/clip_01M9VPY5RXB7F3540JA0EKB06Y",
      "publisher": "Kick · Jlexis",
      "date": "2026-12-15T02:02:03.931413Z",
-     "metric": "28808 clip views"
+     "metric": "39873 clip views"
     },
     {
      "source": "kick",
@@ -25,7 +60,7 @@
      "url": "https://kick.com/jlexis/clips/clip_01M9VS6B0V0FT6P0WZJKF0WWNE",
      "publisher": "Kick · Jlexis",
      "date": "2026-12-15T02:41:35.85317Z",
-     "metric": "4589 clip views"
+     "metric": "6432 clip views"
     },
     {
      "source": "kick",
@@ -33,10 +68,10 @@
      "url": "https://kick.com/jlexis/clips/clip_01M9VQDTW0T93NFXC070TRDB2J",
      "publisher": "Kick · Jlexis",
      "date": "2026-12-15T02:10:18.434859Z",
-     "metric": "1452 clip views"
+     "metric": "1793 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -62,7 +97,7 @@
    "key": "creator-kick-la_cukiss",
    "kind": "clip",
    "topic": "La_Cukiss (kick, Just Chatting)",
-   "why": "3 clip(s) with 34,309 views in the last day",
+   "why": "3 clip(s) with 38,288 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -70,7 +105,7 @@
      "url": "https://kick.com/la_cukiss/clips/clip_01M9VWVAMW4HBABFAYCY3SDJV3",
      "publisher": "Kick · La_Cukiss",
      "date": "2026-12-15T03:45:01.242217Z",
-     "metric": "26678 clip views"
+     "metric": "29738 clip views"
     },
     {
      "source": "kick",
@@ -78,7 +113,7 @@
      "url": "https://kick.com/la_cukiss/clips/clip_01M9VXD739YK72AJ3DPHYX30D0",
      "publisher": "Kick · La_Cukiss",
      "date": "2026-12-15T03:55:18.833932Z",
-     "metric": "5836 clip views"
+     "metric": "6496 clip views"
     },
     {
      "source": "kick",
@@ -86,10 +121,10 @@
      "url": "https://kick.com/la_cukiss/clips/clip_01M9VXYZZFXWN7CD62DB3CA755",
      "publisher": "Kick · La_Cukiss",
      "date": "2026-12-15T04:04:30.545325Z",
-     "metric": "1795 clip views"
+     "metric": "2054 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -115,7 +150,7 @@
    "key": "creator-kick-destiny",
    "kind": "clip",
    "topic": "Destiny (kick, Just Chatting)",
-   "why": "1 clip(s) with 23,590 views in the last day",
+   "why": "1 clip(s) with 24,809 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -123,10 +158,10 @@
      "url": "https://kick.com/destiny/clips/clip_01M9VJNWQ5FJMCA55XKP58RNZ9",
      "publisher": "Kick · Destiny",
      "date": "2026-12-15T00:48:06.278931Z",
-     "metric": "23590 clip views"
+     "metric": "24809 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -152,7 +187,7 @@
    "key": "creator-kick-missbombastic",
    "kind": "clip",
    "topic": "MissBombastic (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 7,005 views in the last day",
+   "why": "1 clip(s) with 7,531 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -160,10 +195,10 @@
      "url": "https://kick.com/missbombastic/clips/clip_01M9VZKQ5VRGTSVJ19RPEZWBZB",
      "publisher": "Kick · MissBombastic",
      "date": "2026-12-15T04:34:05.813282Z",
-     "metric": "7005 clip views"
+     "metric": "7531 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -189,7 +224,7 @@
    "key": "creator-kick-asmongold",
    "kind": "clip",
    "topic": "asmongold (kick, Just Chatting)",
-   "why": "1 clip(s) with 4,625 views in the last day",
+   "why": "1 clip(s) with 5,712 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -197,10 +232,10 @@
      "url": "https://kick.com/asmongold/clips/clip_01M9XFEYXG4PQXNGCYPF5MFPFK",
      "publisher": "Kick · asmongold",
      "date": "2026-12-15T18:30:35.065829Z",
-     "metric": "4625 clip views"
+     "metric": "5712 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -223,47 +258,10 @@
    "score": 45
   },
   {
-   "key": "creator-kick-selenareyezz",
-   "kind": "clip",
-   "topic": "SelenaReyezZ (kick, Just Chatting)",
-   "why": "1 clip(s) with 3,390 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "SON FELICES JUNTOOOOOOOOOS💗",
-     "url": "https://kick.com/selenareyezz/clips/clip_01M9VTSW8GKXAGQ9BJMHZY1H65",
-     "publisher": "Kick · SelenaReyezZ",
-     "date": "2026-12-15T03:09:51.222832Z",
-     "metric": "3390 clip views"
-    }
-   ],
-   "researched": "2026-12-16T05:54:13.384Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "SelenaReyezZ",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
    "key": "creator-kick-buddha",
    "kind": "clip",
    "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
-   "why": "2 clip(s) with 3,268 views in the last day",
+   "why": "2 clip(s) with 4,660 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -271,7 +269,7 @@
      "url": "https://kick.com/buddha/clips/clip_01M9XKC6KQH4W66N134WR7BJDJ",
      "publisher": "Kick · Buddha",
      "date": "2026-12-15T19:39:54.058354Z",
-     "metric": "1867 clip views"
+     "metric": "2473 clip views"
     },
     {
      "source": "kick",
@@ -279,10 +277,10 @@
      "url": "https://kick.com/buddha/clips/clip_01M9XVCR5N6FTBFVA8W69S3D5P",
      "publisher": "Kick · Buddha",
      "date": "2026-12-15T22:00:00.563873Z",
-     "metric": "1401 clip views"
+     "metric": "2187 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -305,10 +303,47 @@
    "score": 45
   },
   {
+   "key": "creator-kick-selenareyezz",
+   "kind": "clip",
+   "topic": "SelenaReyezZ (kick, Just Chatting)",
+   "why": "1 clip(s) with 3,825 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "SON FELICES JUNTOOOOOOOOOS💗",
+     "url": "https://kick.com/selenareyezz/clips/clip_01M9VTSW8GKXAGQ9BJMHZY1H65",
+     "publisher": "Kick · SelenaReyezZ",
+     "date": "2026-12-15T03:09:51.222832Z",
+     "metric": "3825 clip views"
+    }
+   ],
+   "researched": "2026-12-16T17:08:00.340Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "SelenaReyezZ",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
    "key": "creator-kick-herabtv1",
    "kind": "clip",
    "topic": "HERABTV1 (kick, Slots & Casino)",
-   "why": "1 clip(s) with 2,469 views in the last day",
+   "why": "1 clip(s) with 2,503 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -316,10 +351,10 @@
      "url": "https://kick.com/herabtv1/clips/clip_01M9X6PV9P7Q4FFV9Z31DN2VVA",
      "publisher": "Kick · HERABTV1",
      "date": "2026-12-15T15:57:15.952824Z",
-     "metric": "2469 clip views"
+     "metric": "2503 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -345,7 +380,7 @@
    "key": "creator-kick-grafo",
    "kind": "clip",
    "topic": "grafo (kick, League of Legends)",
-   "why": "1 clip(s) with 1,773 views in the last day",
+   "why": "1 clip(s) with 1,841 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -353,10 +388,10 @@
      "url": "https://kick.com/grafo/clips/clip_01M9VRMRBARPHMSPW0BNZEBPVA",
      "publisher": "Kick · grafo",
      "date": "2026-12-15T02:31:50.387784Z",
-     "metric": "1773 clip views"
+     "metric": "1841 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -379,21 +414,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-kingteka",
+   "key": "creator-kick-sergioeleven",
    "kind": "clip",
-   "topic": "Kingteka (kick, Just Chatting)",
-   "why": "1 clip(s) with 1,584 views in the last day",
+   "topic": "SergioEleven (kick, Just Chatting)",
+   "why": "1 clip(s) with 1,781 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "MALDITOOO",
-     "url": "https://kick.com/kingteka/clips/clip_01M9VJHX4X2JDWNKAW80FB5DPN",
-     "publisher": "Kick · Kingteka",
-     "date": "2026-12-15T00:45:17.723706Z",
-     "metric": "1584 clip views"
+     "title": "beso 2",
+     "url": "https://kick.com/sergioeleven/clips/clip_01M9VGF3ME8P1RJBCRFKG2YY1F",
+     "publisher": "Kick · SergioEleven",
+     "date": "2026-12-15T00:09:22.782281Z",
+     "metric": "1781 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -410,27 +445,27 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "Kingteka",
+   "creator": "SergioEleven",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "creator-kick-rymxyz",
+   "key": "creator-kick-xenathewitch",
    "kind": "clip",
-   "topic": "rymxyz (kick, League of Legends)",
-   "why": "1 clip(s) with 1,412 views in the last day",
+   "topic": "Xenathewitch (kick, Grand Theft Auto VI (GTA))",
+   "why": "1 clip(s) with 1,668 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "RYM LE DICE VIRGO A NATE",
-     "url": "https://kick.com/rymxyz/clips/clip_01M9XYVDRXNR7T4TQ834VX2TQ4",
-     "publisher": "Kick · rymxyz",
-     "date": "2026-12-15T22:58:53.218926Z",
-     "metric": "1412 clip views"
+     "title": "STRIP CLUB fun ",
+     "url": "https://kick.com/xenathewitch/clips/clip_01M9WD784M5BNKXH8HC9Q6FQ7T",
+     "publisher": "Kick · Xenathewitch",
+     "date": "2026-12-15T08:31:15.410377Z",
+     "metric": "1668 clip views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -438,7 +473,7 @@
     ],
     "items": 1
    },
-   "audience": "League of Legends viewers",
+   "audience": "Grand Theft Auto VI (GTA) viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -447,16 +482,163 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "rymxyz",
+   "creator": "Xenathewitch",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
   },
   {
-   "key": "cinematic-marvel-universe",
+   "key": "g20-miami-summit",
    "kind": "faceless",
-   "topic": "Marvel Cinematic Universe",
-   "why": "The popularity of Marvel films indicates a thriving interest in cinematic universes and their developments.",
+   "topic": "G20 Miami Summit",
+   "why": "The G20 Miami summit is trending, indicating a heightened interest in global economic discussions and their implications.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "2026 G20 Miami summit",
+     "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "53767 views"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+     "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T12:26:54Z",
+     "metric": "337 points"
+    }
+   ],
+   "researched": "2026-12-16T17:08:00.340Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "wikipedia",
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "gamers, political enthusiasts, general public",
+   "format": "facts",
+   "hook": "What were the key takeaways from the G20 Miami summit that could impact the gaming industry?",
+   "difficulty": 2,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.72,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 41.2
+  },
+  {
+   "key": "gemini-titanium",
+   "kind": "faceless",
+   "topic": "Gemini Titanium",
+   "why": "Recent discussions around Gemini Titanium are gaining traction, reflecting interest in technological advancements.",
+   "sources": [
+    {
+     "source": "googleTrends",
+     "title": "gemini titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "publisher": "blog.google",
+     "date": "Wed, 16 Dec 2026 08:30:00 -0800",
+     "metric": "500+"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Gemini Decision 2",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "publisher": "Hacker News",
+     "date": "2026-12-15T22:07:20Z",
+     "metric": "555 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Gemini Titanium",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T16:03:28Z",
+     "metric": "185 points"
+    }
+   ],
+   "researched": "2026-12-16T17:08:00.340Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "googleTrends",
+     "hackerNews"
+    ],
+    "items": 3
+   },
+   "audience": "tech enthusiasts, gamers",
+   "format": "technology",
+   "hook": "Explore the latest innovations in technology with Gemini Titanium and its potential impact.",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.69,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 37.4
+  },
+  {
+   "key": "bigg-boss-season",
+   "kind": "faceless",
+   "topic": "Bigg Boss Season 20",
+   "why": "The popularity of Bigg Boss indicates a strong interest in reality TV, which can be linked to gaming culture.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXX (film series)",
+     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "52131 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "XXX (2002 film)",
+     "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "49442 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Bigg Boss (Hindi TV series) season 20",
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "46386 views"
+    }
+   ],
+   "researched": "2026-12-16T17:08:00.340Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 3
+   },
+   "audience": "gamers, reality TV fans",
+   "format": "reaction",
+   "hook": "Join the conversation about Bigg Boss Season 20 and its influence on gaming culture.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "avengers-doomsday",
+   "kind": "faceless",
+   "topic": "Avengers: Doomsday",
+   "why": "The high view count for Avengers: Doomsday suggests a strong interest in superhero narratives, which can tie into gaming themes.",
    "sources": [
     {
      "source": "wikipedia",
@@ -475,7 +657,7 @@
      "metric": "53871 views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -483,21 +665,23 @@
     ],
     "items": 2
    },
-   "audience": "movie fans",
-   "format": "facts",
-   "hook": "Discover the latest buzz surrounding the Marvel Cinematic Universe and its upcoming films.",
-   "difficulty": 2,
-   "risks": [],
+   "audience": "gamers, movie fans",
+   "format": "story",
+   "hook": "Dive into the epic storyline of Avengers: Doomsday and its connections to gaming lore.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 38
+   "score": 26
   },
   {
-   "key": "film-rankings",
+   "key": "cinematic-marvel-universe",
    "kind": "faceless",
-   "topic": "Film Rankings",
-   "why": "Lists of highest-grossing films attract viewers who are interested in cinema performance.",
+   "topic": "Marvel Cinematic Universe",
+   "why": "The ongoing interest in the Marvel Cinematic Universe reflects a strong connection to gaming narratives and fan culture.",
    "sources": [
     {
      "source": "wikipedia",
@@ -516,7 +700,7 @@
      "metric": "52148 views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -524,21 +708,23 @@
     ],
     "items": 2
    },
-   "audience": "film buffs",
-   "format": "list",
-   "hook": "Check out the top-grossing Indian films and see how they stack up!",
-   "difficulty": 2,
-   "risks": [],
+   "audience": "gamers, movie fans",
+   "format": "facts",
+   "hook": "Explore the evolution of the Marvel Cinematic Universe and its impact on gaming.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 38
+   "score": 26
   },
   {
-   "key": "cases-high-profile",
+   "key": "case-jonben-ramsey",
    "kind": "faceless",
-   "topic": "High-Profile Cases",
-   "why": "The continued interest in high-profile cases like the killing of JonBenét Ramsey suggests a strong audience engagement with crime stories.",
+   "topic": "JonBenét Ramsey Case",
+   "why": "The ongoing interest in the JonBenét Ramsey case indicates a fascination with true crime stories, which can be linked to gaming narratives.",
    "sources": [
     {
      "source": "wikipedia",
@@ -565,7 +751,7 @@
      "metric": "74624 views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -573,23 +759,23 @@
     ],
     "items": 5
    },
-   "audience": "true crime enthusiasts",
+   "audience": "gamers, true crime fans",
    "format": "story",
-   "hook": "Explore the chilling details behind one of the most talked-about cases in history.",
-   "difficulty": 3,
+   "hook": "Uncover the chilling details of the JonBenét Ramsey case that continue to captivate audiences.",
+   "difficulty": 4,
    "risks": [
     "tragedy"
    ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
+   "score": 24
   },
   {
-   "key": "adult-film-industry",
+   "key": "domain-xxx",
    "kind": "faceless",
-   "topic": "Adult Film Industry",
-   "why": "The interest in .xxx suggests a curiosity about the adult film industry and its cultural impact.",
+   "topic": ".xxx Domain",
+   "why": "The .xxx domain's popularity suggests a discussion around digital culture and its implications for gaming.",
    "sources": [
     {
      "source": "wikipedia",
@@ -600,7 +786,7 @@
      "metric": "175968 views"
     }
    ],
-   "researched": "2026-12-16T05:54:13.384Z",
+   "researched": "2026-12-16T17:08:00.340Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -608,12 +794,12 @@
     ],
     "items": 1
    },
-   "audience": "adults interested in media",
-   "format": "explainer",
-   "hook": "Uncover the significance of the .xxx domain in the adult film industry.",
+   "audience": "gamers, internet culture enthusiasts",
+   "format": "educational",
+   "hook": "What does the rise of the .xxx domain mean for digital culture and gaming?",
    "difficulty": 3,
    "risks": [
-    "rights"
+    "speculation"
    ],
    "confidence": 0.44,
    "niche": false,
