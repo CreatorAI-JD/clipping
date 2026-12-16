@@ -1,58 +1,9 @@
 {
- "at": "2026-12-15T10:00:39.664Z",
+ "at": "2026-12-16T05:54:13.384Z",
  "days": [
-  {
-   "date": "2026-12-15",
-   "slots": [
-    {
-     "key": "creator-kick-baldu",
-     "topic": "baldu (kick, League of Legends)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 4,275 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-lasapaaaaa",
-     "topic": "LaSapaaaaa (kick, Special Events)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 2,107 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-deibyruiz",
-     "topic": "deibyruiz (kick, IRL)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "6 clip(s) with 48,986 views in the last day",
-     "status": "new"
-    }
-   ]
-  },
   {
    "date": "2026-12-16",
    "slots": [
-    {
-     "key": "creator-kick-lilskydie",
-     "topic": "lilskydie (kick, Apex Legends)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "5 clip(s) with 32,345 views in the last day",
-     "status": "new"
-    },
     {
      "key": "creator-kick-la_cukiss",
      "topic": "La_Cukiss (kick, Just Chatting)",
@@ -62,7 +13,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "2 clip(s) with 15,245 views in the last day",
-     "status": "new"
+     "status": "kept"
     },
     {
      "key": "creator-kick-missbombastic",
@@ -73,13 +24,36 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 2,451 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-herabtv1",
+     "topic": "HERABTV1 (kick, Slots & Casino)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 2,469 views in the last day",
      "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-17",
-   "slots": []
+   "slots": [
+    {
+     "key": "creator-kick-grafo",
+     "topic": "grafo (kick, League of Legends)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 1,773 views in the last day",
+     "status": "new"
+    }
+   ]
   },
   {
    "date": "2026-12-18",
@@ -89,17 +63,6 @@
    "date": "2026-12-19",
    "slots": [
     {
-     "key": "creator-kick-dona",
-     "topic": "dona (kick, Special Events)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 1,906 views in the last day",
-     "status": "kept"
-    },
-    {
      "key": "creator-kick-jlexis",
      "topic": "Jlexis (kick, IRL)",
      "kind": "clip",
@@ -108,7 +71,7 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 7,130 views in the last day",
-     "status": "new"
+     "status": "kept"
     }
    ]
   },
@@ -124,40 +87,63 @@
      "confidence": 0.5,
      "score": 45,
      "why": "1 clip(s) with 12,405 views in the last day",
+     "status": "kept"
+    },
+    {
+     "key": "creator-kick-buddha",
+     "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "2 clip(s) with 3,268 views in the last day",
      "status": "new"
     }
    ]
   },
   {
    "date": "2026-12-21",
+   "slots": [
+    {
+     "key": "creator-kick-rymxyz",
+     "topic": "rymxyz (kick, League of Legends)",
+     "kind": "clip",
+     "format": "clip",
+     "hook": "",
+     "confidence": 0.5,
+     "score": 45,
+     "why": "1 clip(s) with 1,412 views in the last day",
+     "status": "new"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
    "slots": []
   }
  ],
  "replaced": [
   {
-   "topic": "Hazchiz (kick, Slots & Casino)",
+   "topic": "baldu (kick, League of Legends)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "dreamistrue (kick, Just Chatting)",
+   "topic": "LaSapaaaaa (kick, Special Events)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "Malakaq (kick, Minecraft)",
+   "topic": "deibyruiz (kick, IRL)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "PauSenpaii (kick, Counter-Strike 2)",
+   "topic": "lilskydie (kick, Apex Legends)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   },
   {
-   "topic": "SergioEleven (kick, Just Chatting)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "PGL (kick, Counter-Strike 2)",
+   "topic": "dona (kick, Special Events)",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 3
+ "kept": 4
 }

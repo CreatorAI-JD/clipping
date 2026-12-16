@@ -1,123 +1,48 @@
 {
- "at": "2026-12-15T10:00:39.664Z",
+ "at": "2026-12-16T05:54:13.384Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 2 opportunities with citations",
- "investigated": 74,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 4 opportunities with citations",
+ "investigated": 73,
  "opportunities": [
   {
-   "key": "gta-loading-online-times",
-   "kind": "faceless",
-   "topic": "GTA Online Loading Times",
-   "why": "A significant reduction in loading times can enhance player experience, making it a hot topic among gamers.",
-   "sources": [
-    {
-     "source": "googleTrends",
-     "title": "gta 6 online",
-     "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
-     "publisher": "Kotaku",
-     "date": "Tue, 15 Dec 2026 01:30:00 -0800",
-     "metric": "100+"
-    },
-    {
-     "source": "hackerNews",
-     "title": "I cut GTA Online loading times by 70% (2021)",
-     "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-     "publisher": "Hacker News",
-     "date": "2026-12-14T18:00:33Z",
-     "metric": "353 points"
-    }
-   ],
-   "researched": "2026-12-15T10:00:39.664Z",
-   "evidence": {
-    "independentSources": 2,
-    "sources": [
-     "googleTrends",
-     "hackerNews"
-    ],
-    "items": 2
-   },
-   "audience": "GTA Online players",
-   "format": "technology",
-   "hook": "Discover how one player managed to cut GTA Online loading times by 70%!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.65,
-   "niche": true,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 77
-  },
-  {
-   "key": "gta-popularity",
-   "kind": "faceless",
-   "topic": "GTA VI Popularity",
-   "why": "GTA VI is currently trending with high viewership on Wikipedia, indicating strong public interest.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Grand Theft Auto VI",
-     "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-14",
-     "metric": "50742 views"
-    }
-   ],
-   "researched": "2026-12-15T10:00:39.664Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans and gamers",
-   "format": "facts",
-   "hook": "Why is Grand Theft Auto VI one of the most-read topics right now?",
-   "difficulty": 1,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": true,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 65.8
-  },
-  {
-   "key": "creator-kick-deibyruiz",
+   "key": "creator-kick-jlexis",
    "kind": "clip",
-   "topic": "deibyruiz (kick, IRL)",
-   "why": "6 clip(s) with 48,986 views in the last day",
+   "topic": "Jlexis (kick, IRL)",
+   "why": "3 clip(s) with 34,849 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "bdjdkd",
-     "url": "https://kick.com/deibyruiz/clips/clip_01M9VBX3SSEMDKA6FTS63D95QW",
-     "publisher": "Kick · deibyruiz",
-     "date": "2026-12-14T22:49:01.395728Z",
-     "metric": "26281 clip views"
+     "title": "Los nenes😍✨",
+     "url": "https://kick.com/jlexis/clips/clip_01M9VPY5RXB7F3540JA0EKB06Y",
+     "publisher": "Kick · Jlexis",
+     "date": "2026-12-15T02:02:03.931413Z",
+     "metric": "28808 clip views"
     },
     {
      "source": "kick",
-     "title": "vvv",
-     "url": "https://kick.com/deibyruiz/clips/clip_01M9VBYD9DYFJP5XZ7FJ9EB875",
-     "publisher": "Kick · deibyruiz",
-     "date": "2026-12-14T22:49:38.02669Z",
-     "metric": "7709 clip views"
+     "title": "anuel reaccion",
+     "url": "https://kick.com/jlexis/clips/clip_01M9VS6B0V0FT6P0WZJKF0WWNE",
+     "publisher": "Kick · Jlexis",
+     "date": "2026-12-15T02:41:35.85317Z",
+     "metric": "4589 clip views"
     },
     {
      "source": "kick",
-     "title": "jorjais",
-     "url": "https://kick.com/deibyruiz/clips/clip_01M9VCFXNFPA24CVH38RR6WMXY",
-     "publisher": "Kick · deibyruiz",
-     "date": "2026-12-14T22:59:28.961766Z",
-     "metric": "6277 clip views"
+     "title": "jjdfj",
+     "url": "https://kick.com/jlexis/clips/clip_01M9VQDTW0T93NFXC070TRDB2J",
+     "publisher": "Kick · Jlexis",
+     "date": "2026-12-15T02:10:18.434859Z",
+     "metric": "1452 clip views"
     }
    ],
-   "researched": "2026-12-15T10:00:39.664Z",
+   "researched": "2026-12-16T05:54:13.384Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "kick"
     ],
-    "items": 6
+    "items": 3
    },
    "audience": "IRL viewers",
    "format": "clip",
@@ -128,60 +53,7 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "deibyruiz",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-lilskydie",
-   "kind": "clip",
-   "topic": "lilskydie (kick, Apex Legends)",
-   "why": "5 clip(s) with 32,345 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "running into cheater",
-     "url": "https://kick.com/lilskydie/clips/clip_01M9VAA33X9MQCSN8N869FFS6X",
-     "publisher": "Kick · lilskydie",
-     "date": "2026-12-14T22:22:23.775586Z",
-     "metric": "11005 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "OMG CHEATER",
-     "url": "https://kick.com/lilskydie/clips/clip_01M9VAF5X04VPBW6D7GG2PGG59",
-     "publisher": "Kick · lilskydie",
-     "date": "2026-12-14T22:24:52.571711Z",
-     "metric": "5386 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "he is cheating",
-     "url": "https://kick.com/lilskydie/clips/clip_01M9VAJ4G3QW4BAZYEK12P4PTZ",
-     "publisher": "Kick · lilskydie",
-     "date": "2026-12-14T22:26:02.02946Z",
-     "metric": "5344 clip views"
-    }
-   ],
-   "researched": "2026-12-15T10:00:39.664Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 5
-   },
-   "audience": "Apex Legends viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "lilskydie",
+   "creator": "Jlexis",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
@@ -190,7 +62,7 @@
    "key": "creator-kick-la_cukiss",
    "kind": "clip",
    "topic": "La_Cukiss (kick, Just Chatting)",
-   "why": "2 clip(s) with 15,245 views in the last day",
+   "why": "3 clip(s) with 34,309 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -198,7 +70,7 @@
      "url": "https://kick.com/la_cukiss/clips/clip_01M9VWVAMW4HBABFAYCY3SDJV3",
      "publisher": "Kick · La_Cukiss",
      "date": "2026-12-15T03:45:01.242217Z",
-     "metric": "12756 clip views"
+     "metric": "26678 clip views"
     },
     {
      "source": "kick",
@@ -206,16 +78,24 @@
      "url": "https://kick.com/la_cukiss/clips/clip_01M9VXD739YK72AJ3DPHYX30D0",
      "publisher": "Kick · La_Cukiss",
      "date": "2026-12-15T03:55:18.833932Z",
-     "metric": "2489 clip views"
+     "metric": "5836 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "jfjxxj",
+     "url": "https://kick.com/la_cukiss/clips/clip_01M9VXYZZFXWN7CD62DB3CA755",
+     "publisher": "Kick · La_Cukiss",
+     "date": "2026-12-15T04:04:30.545325Z",
+     "metric": "1795 clip views"
     }
    ],
-   "researched": "2026-12-15T10:00:39.664Z",
+   "researched": "2026-12-16T05:54:13.384Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "kick"
     ],
-    "items": 2
+    "items": 3
    },
    "audience": "Just Chatting viewers",
    "format": "clip",
@@ -235,7 +115,7 @@
    "key": "creator-kick-destiny",
    "kind": "clip",
    "topic": "Destiny (kick, Just Chatting)",
-   "why": "1 clip(s) with 12,405 views in the last day",
+   "why": "1 clip(s) with 23,590 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -243,10 +123,10 @@
      "url": "https://kick.com/destiny/clips/clip_01M9VJNWQ5FJMCA55XKP58RNZ9",
      "publisher": "Kick · Destiny",
      "date": "2026-12-15T00:48:06.278931Z",
-     "metric": "12405 clip views"
+     "metric": "23590 clip views"
     }
    ],
-   "researched": "2026-12-15T10:00:39.664Z",
+   "researched": "2026-12-16T05:54:13.384Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -269,158 +149,10 @@
    "score": 45
   },
   {
-   "key": "creator-kick-jlexis",
-   "kind": "clip",
-   "topic": "Jlexis (kick, IRL)",
-   "why": "1 clip(s) with 7,130 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Los nenes😍✨",
-     "url": "https://kick.com/jlexis/clips/clip_01M9VPY5RXB7F3540JA0EKB06Y",
-     "publisher": "Kick · Jlexis",
-     "date": "2026-12-15T02:02:03.931413Z",
-     "metric": "7130 clip views"
-    }
-   ],
-   "researched": "2026-12-15T10:00:39.664Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Jlexis",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-xqc",
-   "kind": "clip",
-   "topic": "xQc (kick, Just Chatting)",
-   "why": "1 clip(s) with 7,060 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "fihshdkq",
-     "url": "https://kick.com/xqc/clips/clip_01M9VCFJTZ2NRF3CW8RBNX8051",
-     "publisher": "Kick · xQc",
-     "date": "2026-12-14T22:59:13.01855Z",
-     "metric": "7060 clip views"
-    }
-   ],
-   "researched": "2026-12-15T10:00:39.664Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "xQc",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-baldu",
-   "kind": "clip",
-   "topic": "baldu (kick, League of Legends)",
-   "why": "1 clip(s) with 4,936 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "F Silla",
-     "url": "https://kick.com/baldu/clips/clip_01M9SBSWA8NDP0BTBVTYYNXSXF",
-     "publisher": "Kick · baldu",
-     "date": "2026-12-14T04:08:45.995197Z",
-     "metric": "4936 clip views"
-    }
-   ],
-   "researched": "2026-12-15T10:00:39.664Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "League of Legends viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "baldu",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-lasapaaaaa",
-   "kind": "clip",
-   "topic": "LaSapaaaaa (kick, Special Events)",
-   "why": "1 clip(s) with 2,652 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "NO LE PEGUE A LA NEGRA",
-     "url": "https://kick.com/lasapaaaaa/clips/clip_01M9S7SYHVGE2D38DWN346GC3Q",
-     "publisher": "Kick · LaSapaaaaa",
-     "date": "2026-12-14T02:58:59.467313Z",
-     "metric": "2652 clip views"
-    }
-   ],
-   "researched": "2026-12-15T10:00:39.664Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Special Events viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "LaSapaaaaa",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
    "key": "creator-kick-missbombastic",
    "kind": "clip",
    "topic": "MissBombastic (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 2,451 views in the last day",
+   "why": "1 clip(s) with 7,005 views in the last day",
    "sources": [
     {
      "source": "kick",
@@ -428,10 +160,10 @@
      "url": "https://kick.com/missbombastic/clips/clip_01M9VZKQ5VRGTSVJ19RPEZWBZB",
      "publisher": "Kick · MissBombastic",
      "date": "2026-12-15T04:34:05.813282Z",
-     "metric": "2451 clip views"
+     "metric": "7005 clip views"
     }
    ],
-   "researched": "2026-12-15T10:00:39.664Z",
+   "researched": "2026-12-16T05:54:13.384Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -454,21 +186,21 @@
    "score": 45
   },
   {
-   "key": "creator-kick-dona",
+   "key": "creator-kick-asmongold",
    "kind": "clip",
-   "topic": "dona (kick, Special Events)",
-   "why": "1 clip(s) with 2,184 views in the last day",
+   "topic": "asmongold (kick, Just Chatting)",
+   "why": "1 clip(s) with 4,625 views in the last day",
    "sources": [
     {
      "source": "kick",
-     "title": "JUIZ FAZENDO COM A MÃO QUE ACABOU",
-     "url": "https://kick.com/dona/clips/clip_01M9S6N6HP1P7GSPBQQHG9J92H",
-     "publisher": "Kick · dona",
-     "date": "2026-12-14T02:39:01.893755Z",
-     "metric": "2184 clip views"
+     "title": "pxhgwnzetu",
+     "url": "https://kick.com/asmongold/clips/clip_01M9XFEYXG4PQXNGCYPF5MFPFK",
+     "publisher": "Kick · asmongold",
+     "date": "2026-12-15T18:30:35.065829Z",
+     "metric": "4625 clip views"
     }
    ],
-   "researched": "2026-12-15T10:00:39.664Z",
+   "researched": "2026-12-16T05:54:13.384Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -476,7 +208,7 @@
     ],
     "items": 1
    },
-   "audience": "Special Events viewers",
+   "audience": "Just Chatting viewers",
    "format": "clip",
    "hook": "",
    "difficulty": 2,
@@ -485,10 +217,408 @@
    ],
    "confidence": 0.5,
    "niche": true,
-   "creator": "dona",
+   "creator": "asmongold",
    "platform": "kick",
    "method": "platform clip data",
    "score": 45
+  },
+  {
+   "key": "creator-kick-selenareyezz",
+   "kind": "clip",
+   "topic": "SelenaReyezZ (kick, Just Chatting)",
+   "why": "1 clip(s) with 3,390 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "SON FELICES JUNTOOOOOOOOOS💗",
+     "url": "https://kick.com/selenareyezz/clips/clip_01M9VTSW8GKXAGQ9BJMHZY1H65",
+     "publisher": "Kick · SelenaReyezZ",
+     "date": "2026-12-15T03:09:51.222832Z",
+     "metric": "3390 clip views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "SelenaReyezZ",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-buddha",
+   "kind": "clip",
+   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
+   "why": "2 clip(s) with 3,268 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "lang verdict",
+     "url": "https://kick.com/buddha/clips/clip_01M9XKC6KQH4W66N134WR7BJDJ",
+     "publisher": "Kick · Buddha",
+     "date": "2026-12-15T19:39:54.058354Z",
+     "metric": "1867 clip views"
+    },
+    {
+     "source": "kick",
+     "title": "Classic Lang Getaway",
+     "url": "https://kick.com/buddha/clips/clip_01M9XVCR5N6FTBFVA8W69S3D5P",
+     "publisher": "Kick · Buddha",
+     "date": "2026-12-15T22:00:00.563873Z",
+     "metric": "1401 clip views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 2
+   },
+   "audience": "Grand Theft Auto V (GTA) viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Buddha",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-herabtv1",
+   "kind": "clip",
+   "topic": "HERABTV1 (kick, Slots & Casino)",
+   "why": "1 clip(s) with 2,469 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "snow party x 2377",
+     "url": "https://kick.com/herabtv1/clips/clip_01M9X6PV9P7Q4FFV9Z31DN2VVA",
+     "publisher": "Kick · HERABTV1",
+     "date": "2026-12-15T15:57:15.952824Z",
+     "metric": "2469 clip views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Slots & Casino viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "HERABTV1",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-grafo",
+   "kind": "clip",
+   "topic": "grafo (kick, League of Legends)",
+   "why": "1 clip(s) with 1,773 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "pau se mata sola",
+     "url": "https://kick.com/grafo/clips/clip_01M9VRMRBARPHMSPW0BNZEBPVA",
+     "publisher": "Kick · grafo",
+     "date": "2026-12-15T02:31:50.387784Z",
+     "metric": "1773 clip views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "League of Legends viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "grafo",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-kingteka",
+   "kind": "clip",
+   "topic": "Kingteka (kick, Just Chatting)",
+   "why": "1 clip(s) with 1,584 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "MALDITOOO",
+     "url": "https://kick.com/kingteka/clips/clip_01M9VJHX4X2JDWNKAW80FB5DPN",
+     "publisher": "Kick · Kingteka",
+     "date": "2026-12-15T00:45:17.723706Z",
+     "metric": "1584 clip views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "Just Chatting viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "Kingteka",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "creator-kick-rymxyz",
+   "kind": "clip",
+   "topic": "rymxyz (kick, League of Legends)",
+   "why": "1 clip(s) with 1,412 views in the last day",
+   "sources": [
+    {
+     "source": "kick",
+     "title": "RYM LE DICE VIRGO A NATE",
+     "url": "https://kick.com/rymxyz/clips/clip_01M9XYVDRXNR7T4TQ834VX2TQ4",
+     "publisher": "Kick · rymxyz",
+     "date": "2026-12-15T22:58:53.218926Z",
+     "metric": "1412 clip views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "kick"
+    ],
+    "items": 1
+   },
+   "audience": "League of Legends viewers",
+   "format": "clip",
+   "hook": "",
+   "difficulty": 2,
+   "risks": [
+    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
+   ],
+   "confidence": 0.5,
+   "niche": true,
+   "creator": "rymxyz",
+   "platform": "kick",
+   "method": "platform clip data",
+   "score": 45
+  },
+  {
+   "key": "cinematic-marvel-universe",
+   "kind": "faceless",
+   "topic": "Marvel Cinematic Universe",
+   "why": "The popularity of Marvel films indicates a thriving interest in cinematic universes and their developments.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "595017 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "53871 views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "movie fans",
+   "format": "facts",
+   "hook": "Discover the latest buzz surrounding the Marvel Cinematic Universe and its upcoming films.",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 38
+  },
+  {
+   "key": "film-rankings",
+   "kind": "faceless",
+   "topic": "Film Rankings",
+   "why": "Lists of highest-grossing films attract viewers who are interested in cinema performance.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "List of Marvel Cinematic Universe films",
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "57605 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "List of highest-grossing Indian films",
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "52148 views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "film buffs",
+   "format": "list",
+   "hook": "Check out the top-grossing Indian films and see how they stack up!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 38
+  },
+  {
+   "key": "cases-high-profile",
+   "kind": "faceless",
+   "topic": "High-Profile Cases",
+   "why": "The continued interest in high-profile cases like the killing of JonBenét Ramsey suggests a strong audience engagement with crime stories.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Killing of JonBenét Ramsey",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "238596 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Killing of Jacky Jie Cai Liang",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "133012 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Patsy Ramsey",
+     "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "74624 views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 5
+   },
+   "audience": "true crime enthusiasts",
+   "format": "story",
+   "hook": "Explore the chilling details behind one of the most talked-about cases in history.",
+   "difficulty": 3,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 26
+  },
+  {
+   "key": "adult-film-industry",
+   "kind": "faceless",
+   "topic": "Adult Film Industry",
+   "why": "The interest in .xxx suggests a curiosity about the adult film industry and its cultural impact.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-15",
+     "metric": "175968 views"
+    }
+   ],
+   "researched": "2026-12-16T05:54:13.384Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "adults interested in media",
+   "format": "explainer",
+   "hook": "Uncover the significance of the .xxx domain in the adult film industry.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
   }
  ]
 }
