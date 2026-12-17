@@ -1,59 +1,9 @@
 {
- "at": "2026-12-16T17:08:00.340Z",
+ "at": "2026-12-17T00:00:06.442Z",
  "days": [
   {
-   "date": "2026-12-16",
-   "slots": [
-    {
-     "key": "creator-kick-la_cukiss",
-     "topic": "La_Cukiss (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 15,245 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-missbombastic",
-     "topic": "MissBombastic (kick, Grand Theft Auto V (GTA))",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 2,451 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-herabtv1",
-     "topic": "HERABTV1 (kick, Slots & Casino)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 2,469 views in the last day",
-     "status": "kept"
-    }
-   ]
-  },
-  {
    "date": "2026-12-17",
-   "slots": [
-    {
-     "key": "creator-kick-grafo",
-     "topic": "grafo (kick, League of Legends)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 1,773 views in the last day",
-     "status": "kept"
-    }
-   ]
+   "slots": []
   },
   {
    "date": "2026-12-18",
@@ -61,46 +11,11 @@
   },
   {
    "date": "2026-12-19",
-   "slots": [
-    {
-     "key": "creator-kick-jlexis",
-     "topic": "Jlexis (kick, IRL)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 7,130 views in the last day",
-     "status": "kept"
-    }
-   ]
+   "slots": []
   },
   {
    "date": "2026-12-20",
-   "slots": [
-    {
-     "key": "creator-kick-destiny",
-     "topic": "Destiny (kick, Just Chatting)",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "1 clip(s) with 12,405 views in the last day",
-     "status": "kept"
-    },
-    {
-     "key": "creator-kick-buddha",
-     "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
-     "kind": "clip",
-     "format": "clip",
-     "hook": "",
-     "confidence": 0.5,
-     "score": 45,
-     "why": "2 clip(s) with 3,268 views in the last day",
-     "status": "kept"
-    }
-   ]
+   "slots": []
   },
   {
    "date": "2026-12-21",
@@ -109,13 +24,41 @@
   {
    "date": "2026-12-22",
    "slots": []
+  },
+  {
+   "date": "2026-12-23",
+   "slots": []
   }
  ],
  "replaced": [
   {
-   "topic": "rymxyz (kick, League of Legends)",
+   "topic": "La_Cukiss (kick, Just Chatting)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "MissBombastic (kick, Grand Theft Auto V (GTA))",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "HERABTV1 (kick, Slots & Casino)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "grafo (kick, League of Legends)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "Jlexis (kick, IRL)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "Destiny (kick, Just Chatting)",
+   "reason": "evidence went stale or a stronger opportunity replaced it"
+  },
+  {
+   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
    "reason": "evidence went stale or a stronger opportunity replaced it"
   }
  ],
- "kept": 7
+ "kept": 0
 }

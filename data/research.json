@@ -1,810 +1,452 @@
 {
- "at": "2026-12-16T17:08:00.340Z",
+ "at": "2026-12-17T00:00:06.442Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 8 opportunities with citations",
- "investigated": 70,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 13 opportunities with citations",
+ "investigated": 29,
  "opportunities": [
-  {
-   "key": "crypto-theft",
-   "kind": "faceless",
-   "topic": "Crypto Theft",
-   "why": "A significant report highlights North Korea's involvement in global crypto theft, raising concerns about cybersecurity and financial safety.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-     "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T09:09:48Z",
-     "metric": "268 points"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, crypto enthusiasts, general public",
-   "format": "educational",
-   "hook": "Discover the alarming statistics behind global crypto theft and its implications.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": true,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 49.4
-  },
-  {
-   "key": "creator-kick-jlexis",
-   "kind": "clip",
-   "topic": "Jlexis (kick, IRL)",
-   "why": "3 clip(s) with 48,098 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "Los nenes😍✨",
-     "url": "https://kick.com/jlexis/clips/clip_01M9VPY5RXB7F3540JA0EKB06Y",
-     "publisher": "Kick · Jlexis",
-     "date": "2026-12-15T02:02:03.931413Z",
-     "metric": "39873 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "anuel reaccion",
-     "url": "https://kick.com/jlexis/clips/clip_01M9VS6B0V0FT6P0WZJKF0WWNE",
-     "publisher": "Kick · Jlexis",
-     "date": "2026-12-15T02:41:35.85317Z",
-     "metric": "6432 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "jjdfj",
-     "url": "https://kick.com/jlexis/clips/clip_01M9VQDTW0T93NFXC070TRDB2J",
-     "publisher": "Kick · Jlexis",
-     "date": "2026-12-15T02:10:18.434859Z",
-     "metric": "1793 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 3
-   },
-   "audience": "IRL viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Jlexis",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-la_cukiss",
-   "kind": "clip",
-   "topic": "La_Cukiss (kick, Just Chatting)",
-   "why": "3 clip(s) with 38,288 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "dsa",
-     "url": "https://kick.com/la_cukiss/clips/clip_01M9VWVAMW4HBABFAYCY3SDJV3",
-     "publisher": "Kick · La_Cukiss",
-     "date": "2026-12-15T03:45:01.242217Z",
-     "metric": "29738 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "Hola cukisss❤️❤️❤️",
-     "url": "https://kick.com/la_cukiss/clips/clip_01M9VXD739YK72AJ3DPHYX30D0",
-     "publisher": "Kick · La_Cukiss",
-     "date": "2026-12-15T03:55:18.833932Z",
-     "metric": "6496 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "jfjxxj",
-     "url": "https://kick.com/la_cukiss/clips/clip_01M9VXYZZFXWN7CD62DB3CA755",
-     "publisher": "Kick · La_Cukiss",
-     "date": "2026-12-15T04:04:30.545325Z",
-     "metric": "2054 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 3
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "La_Cukiss",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-destiny",
-   "kind": "clip",
-   "topic": "Destiny (kick, Just Chatting)",
-   "why": "1 clip(s) with 24,809 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "qzvrtoplk",
-     "url": "https://kick.com/destiny/clips/clip_01M9VJNWQ5FJMCA55XKP58RNZ9",
-     "publisher": "Kick · Destiny",
-     "date": "2026-12-15T00:48:06.278931Z",
-     "metric": "24809 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Destiny",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-missbombastic",
-   "kind": "clip",
-   "topic": "MissBombastic (kick, Grand Theft Auto V (GTA))",
-   "why": "1 clip(s) with 7,531 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "that was cool ",
-     "url": "https://kick.com/missbombastic/clips/clip_01M9VZKQ5VRGTSVJ19RPEZWBZB",
-     "publisher": "Kick · MissBombastic",
-     "date": "2026-12-15T04:34:05.813282Z",
-     "metric": "7531 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Grand Theft Auto V (GTA) viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "MissBombastic",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-asmongold",
-   "kind": "clip",
-   "topic": "asmongold (kick, Just Chatting)",
-   "why": "1 clip(s) with 5,712 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "pxhgwnzetu",
-     "url": "https://kick.com/asmongold/clips/clip_01M9XFEYXG4PQXNGCYPF5MFPFK",
-     "publisher": "Kick · asmongold",
-     "date": "2026-12-15T18:30:35.065829Z",
-     "metric": "5712 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "asmongold",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-buddha",
-   "kind": "clip",
-   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
-   "why": "2 clip(s) with 4,660 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "lang verdict",
-     "url": "https://kick.com/buddha/clips/clip_01M9XKC6KQH4W66N134WR7BJDJ",
-     "publisher": "Kick · Buddha",
-     "date": "2026-12-15T19:39:54.058354Z",
-     "metric": "2473 clip views"
-    },
-    {
-     "source": "kick",
-     "title": "Classic Lang Getaway",
-     "url": "https://kick.com/buddha/clips/clip_01M9XVCR5N6FTBFVA8W69S3D5P",
-     "publisher": "Kick · Buddha",
-     "date": "2026-12-15T22:00:00.563873Z",
-     "metric": "2187 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 2
-   },
-   "audience": "Grand Theft Auto V (GTA) viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Buddha",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-selenareyezz",
-   "kind": "clip",
-   "topic": "SelenaReyezZ (kick, Just Chatting)",
-   "why": "1 clip(s) with 3,825 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "SON FELICES JUNTOOOOOOOOOS💗",
-     "url": "https://kick.com/selenareyezz/clips/clip_01M9VTSW8GKXAGQ9BJMHZY1H65",
-     "publisher": "Kick · SelenaReyezZ",
-     "date": "2026-12-15T03:09:51.222832Z",
-     "metric": "3825 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "SelenaReyezZ",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-herabtv1",
-   "kind": "clip",
-   "topic": "HERABTV1 (kick, Slots & Casino)",
-   "why": "1 clip(s) with 2,503 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "snow party x 2377",
-     "url": "https://kick.com/herabtv1/clips/clip_01M9X6PV9P7Q4FFV9Z31DN2VVA",
-     "publisher": "Kick · HERABTV1",
-     "date": "2026-12-15T15:57:15.952824Z",
-     "metric": "2503 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Slots & Casino viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "HERABTV1",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-grafo",
-   "kind": "clip",
-   "topic": "grafo (kick, League of Legends)",
-   "why": "1 clip(s) with 1,841 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "pau se mata sola",
-     "url": "https://kick.com/grafo/clips/clip_01M9VRMRBARPHMSPW0BNZEBPVA",
-     "publisher": "Kick · grafo",
-     "date": "2026-12-15T02:31:50.387784Z",
-     "metric": "1841 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "League of Legends viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "grafo",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-sergioeleven",
-   "kind": "clip",
-   "topic": "SergioEleven (kick, Just Chatting)",
-   "why": "1 clip(s) with 1,781 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "beso 2",
-     "url": "https://kick.com/sergioeleven/clips/clip_01M9VGF3ME8P1RJBCRFKG2YY1F",
-     "publisher": "Kick · SergioEleven",
-     "date": "2026-12-15T00:09:22.782281Z",
-     "metric": "1781 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Just Chatting viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "SergioEleven",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "creator-kick-xenathewitch",
-   "kind": "clip",
-   "topic": "Xenathewitch (kick, Grand Theft Auto VI (GTA))",
-   "why": "1 clip(s) with 1,668 views in the last day",
-   "sources": [
-    {
-     "source": "kick",
-     "title": "STRIP CLUB fun ",
-     "url": "https://kick.com/xenathewitch/clips/clip_01M9WD784M5BNKXH8HC9Q6FQ7T",
-     "publisher": "Kick · Xenathewitch",
-     "date": "2026-12-15T08:31:15.410377Z",
-     "metric": "1668 clip views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "kick"
-    ],
-    "items": 1
-   },
-   "audience": "Grand Theft Auto VI (GTA) viewers",
-   "format": "clip",
-   "hook": "",
-   "difficulty": 2,
-   "risks": [
-    "clipping rights: only clip this creator with permission (your own channel, a clipping campaign, or written permission)"
-   ],
-   "confidence": 0.5,
-   "niche": true,
-   "creator": "Xenathewitch",
-   "platform": "kick",
-   "method": "platform clip data",
-   "score": 45
-  },
-  {
-   "key": "g20-miami-summit",
-   "kind": "faceless",
-   "topic": "G20 Miami Summit",
-   "why": "The G20 Miami summit is trending, indicating a heightened interest in global economic discussions and their implications.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "2026 G20 Miami summit",
-     "url": "https://en.wikipedia.org/wiki/2026_G20_Miami_summit",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "53767 views"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-     "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T12:26:54Z",
-     "metric": "337 points"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 2,
-    "sources": [
-     "wikipedia",
-     "hackerNews"
-    ],
-    "items": 2
-   },
-   "audience": "gamers, political enthusiasts, general public",
-   "format": "facts",
-   "hook": "What were the key takeaways from the G20 Miami summit that could impact the gaming industry?",
-   "difficulty": 2,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.72,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 41.2
-  },
   {
    "key": "gemini-titanium",
    "kind": "faceless",
    "topic": "Gemini Titanium",
-   "why": "Recent discussions around Gemini Titanium are gaining traction, reflecting interest in technological advancements.",
+   "why": "The topic has gained significant attention on Hacker News, indicating a growing interest in new technology.",
    "sources": [
-    {
-     "source": "googleTrends",
-     "title": "gemini titanium",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-     "publisher": "blog.google",
-     "date": "Wed, 16 Dec 2026 08:30:00 -0800",
-     "metric": "500+"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Gemini Decision 2",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-     "publisher": "Hacker News",
-     "date": "2026-12-15T22:07:20Z",
-     "metric": "555 points"
-    },
     {
      "source": "hackerNews",
      "title": "Gemini Titanium",
      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
      "publisher": "Hacker News",
      "date": "2026-12-16T16:03:28Z",
-     "metric": "185 points"
+     "metric": "619 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Gemini Live 1 and Gemini Live Duplex 1",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T20:07:25Z",
+     "metric": "200 points"
     }
    ],
-   "researched": "2026-12-16T17:08:00.340Z",
+   "researched": "2026-12-17T00:00:06.442Z",
    "evidence": {
-    "independentSources": 2,
+    "independentSources": 1,
     "sources": [
-     "googleTrends",
      "hackerNews"
     ],
-    "items": 3
+    "items": 2
    },
-   "audience": "tech enthusiasts, gamers",
+   "audience": "Tech enthusiasts",
    "format": "technology",
-   "hook": "Explore the latest innovations in technology with Gemini Titanium and its potential impact.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.69,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 37.4
-  },
-  {
-   "key": "bigg-boss-season",
-   "kind": "faceless",
-   "topic": "Bigg Boss Season 20",
-   "why": "The popularity of Bigg Boss indicates a strong interest in reality TV, which can be linked to gaming culture.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX (film series)",
-     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "52131 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "XXX (2002 film)",
-     "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "49442 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Bigg Boss (Hindi TV series) season 20",
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "46386 views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 3
-   },
-   "audience": "gamers, reality TV fans",
-   "format": "reaction",
-   "hook": "Join the conversation about Bigg Boss Season 20 and its influence on gaming culture.",
+   "hook": "Discover the latest advancements with Gemini Titanium!",
    "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.5,
+   "risks": [],
+   "confidence": 0.43,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
+   "score": 33.8
   },
   {
-   "key": "avengers-doomsday",
+   "key": "initiative-own-phone",
    "kind": "faceless",
-   "topic": "Avengers: Doomsday",
-   "why": "The high view count for Avengers: Doomsday suggests a strong interest in superhero narratives, which can tie into gaming themes.",
+   "topic": "Own Your Phone Initiative",
+   "why": "This initiative is gaining traction, reflecting a growing concern for privacy and ownership in technology.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "595017 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "53871 views"
+     "source": "hackerNews",
+     "title": "Own Your Phone Initiative",
+     "url": "https://www.ownyourphone.org/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T19:58:25Z",
+     "metric": "554 points"
     }
    ],
-   "researched": "2026-12-16T17:08:00.340Z",
+   "researched": "2026-12-17T00:00:06.442Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "gamers, movie fans",
-   "format": "story",
-   "hook": "Dive into the epic storyline of Avengers: Doomsday and its connections to gaming lore.",
-   "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "cinematic-marvel-universe",
-   "kind": "faceless",
-   "topic": "Marvel Cinematic Universe",
-   "why": "The ongoing interest in the Marvel Cinematic Universe reflects a strong connection to gaming narratives and fan culture.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "List of Marvel Cinematic Universe films",
-     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "57605 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "List of highest-grossing Indian films",
-     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "52148 views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "gamers, movie fans",
-   "format": "facts",
-   "hook": "Explore the evolution of the Marvel Cinematic Universe and its impact on gaming.",
-   "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "case-jonben-ramsey",
-   "kind": "faceless",
-   "topic": "JonBenét Ramsey Case",
-   "why": "The ongoing interest in the JonBenét Ramsey case indicates a fascination with true crime stories, which can be linked to gaming narratives.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Killing of JonBenét Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "238596 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Killing of Jacky Jie Cai Liang",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "133012 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Patsy Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "74624 views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 5
-   },
-   "audience": "gamers, true crime fans",
-   "format": "story",
-   "hook": "Uncover the chilling details of the JonBenét Ramsey case that continue to captivate audiences.",
-   "difficulty": 4,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24
-  },
-  {
-   "key": "domain-xxx",
-   "kind": "faceless",
-   "topic": ".xxx Domain",
-   "why": "The .xxx domain's popularity suggests a discussion around digital culture and its implications for gaming.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-15",
-     "metric": "175968 views"
-    }
-   ],
-   "researched": "2026-12-16T17:08:00.340Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
     "items": 1
    },
-   "audience": "gamers, internet culture enthusiasts",
+   "audience": "Privacy advocates and tech users",
    "format": "educational",
-   "hook": "What does the rise of the .xxx domain mean for digital culture and gaming?",
+   "hook": "Learn about the movement to take back control of your devices!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.4,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 32
+  },
+  {
+   "key": "alternatives-open-source",
+   "kind": "faceless",
+   "topic": "Open-source Alternatives",
+   "why": "The rise of open-source alternatives to popular tools is a hot topic, appealing to those interested in technology and innovation.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Opensky – Open-source alternative to OpenAI Skydive",
+     "url": "https://github.com/saadkamal/opensky",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T15:19:06Z",
+     "metric": "410 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Developers and tech enthusiasts",
+   "format": "technology",
+   "hook": "Explore the benefits of open-source alternatives in tech!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 31.4
+  },
+  {
+   "key": "products-ubiquiti",
+   "kind": "faceless",
+   "topic": "Ubiquiti's New Products",
+   "why": "Ubiquiti's introduction of new products is relevant for those interested in networking technology.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+     "url": "https://blog.ui.com/article/introducing-unifi-remote",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T12:02:30Z",
+     "metric": "272 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Networking professionals and tech enthusiasts",
+   "format": "technology",
+   "hook": "What’s new in the world of networking with Ubiquiti?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 31.4
+  },
+  {
+   "key": "sdr32-technology",
+   "kind": "faceless",
+   "topic": "SDR32 Technology",
+   "why": "The introduction of SDR32 as a modern RTL-SDR alternative is relevant for tech enthusiasts.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "SDR32 – A Modern RTL-SDR Alternative",
+     "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T17:54:12Z",
+     "metric": "106 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Radio technology enthusiasts",
+   "format": "technology",
+   "hook": "Discover the capabilities of SDR32 in modern technology!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.38,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 30.8
+  },
+  {
+   "key": "anna-archive",
+   "kind": "faceless",
+   "topic": "Anna's Archive",
+   "why": "The end of Anna's Archive has sparked discussions, highlighting issues around digital archives and access to information.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "The end of Anna's Archive",
+     "url": "https://annas-archive.gl/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T18:58:40Z",
+     "metric": "2031 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Digital archivists and historians",
+   "format": "story",
+   "hook": "What does the end of Anna's Archive mean for digital preservation?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.41,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 30.6
+  },
+  {
+   "key": "apple-micron-partnership",
+   "kind": "faceless",
+   "topic": "Micron and Apple Partnership",
+   "why": "The expansion of this partnership highlights trends in technology manufacturing and innovation.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Micron and Apple expand partnership with American-made memory",
+     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T14:29:14Z",
+     "metric": "400 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Tech industry followers",
+   "format": "explainer",
+   "hook": "What does the Micron and Apple partnership mean for the future of tech?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 29.4
+  },
+  {
+   "key": "dynamic-linker-unix",
+   "kind": "faceless",
+   "topic": "Unix Dynamic Linker",
+   "why": "The decoupling of the Unix Dynamic Linker from the C Library is a significant technical development.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Decoupling the Unix Dynamic Linker from the C Library",
+     "url": "https://arxiv.org/abs/2612.23815",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T14:01:47Z",
+     "metric": "206 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Software developers and tech enthusiasts",
+   "format": "technology",
+   "hook": "What does the decoupling of the Unix Dynamic Linker mean for developers?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 29.4
+  },
+  {
+   "key": "theorems",
+   "kind": "faceless",
+   "topic": "Theorems in AI",
+   "why": "Further theorems in AI research are a hot topic, reflecting ongoing advancements in the field.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T19:15:05Z",
+     "metric": "121 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "AI researchers and enthusiasts",
+   "format": "educational",
+   "hook": "What are the latest advancements in AI theorems?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.38,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28.8
+  },
+  {
+   "key": "insights-morgan",
+   "kind": "faceless",
+   "topic": "J.P. Morgan Insights",
+   "why": "Insights from J.P. Morgan are relevant for those interested in finance and market trends.",
+   "sources": [
+    {
+     "source": "googleTrends",
+     "title": "david muir",
+     "url": "https://www.jpmorgan.com/insights/banking/commercial-banking/red-wing-shoe-company-a-century-of-growth-with-jpmorgan",
+     "publisher": "J.P. Morgan",
+     "date": "Wed, 16 Dec 2026 15:40:00 -0800",
+     "metric": "200+"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "googleTrends"
+    ],
+    "items": 1
+   },
+   "audience": "Finance professionals and investors",
+   "format": "explainer",
+   "hook": "What are J.P. Morgan's latest insights on the market?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.36,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 27.6
+  },
+  {
+   "key": "problem-solving",
+   "kind": "faceless",
+   "topic": "AI and Problem Solving",
+   "why": "The discussion around AI undermining research on effective problem solving is timely and relevant.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "AI undermines decades of research on effective problem solving",
+     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T16:23:17Z",
+     "metric": "340 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Researchers and tech enthusiasts",
+   "format": "educational",
+   "hook": "Can AI really improve problem-solving skills?",
    "difficulty": 3,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.44,
+   "confidence": 0.39,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 19.4
+  },
+  {
+   "key": "cybersecurity",
+   "kind": "faceless",
+   "topic": "AI and Cybersecurity",
+   "why": "The continuous attacks on Allstate by AI tools raise concerns about cybersecurity in the digital age.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Allstate has been attacked almost continuously by AI tools",
+     "url": "https://www.allstate.com/serviceupdate",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T16:22:03Z",
+     "metric": "394 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Cybersecurity professionals and general public",
+   "format": "educational",
+   "hook": "How is AI reshaping the landscape of cybersecurity?",
+   "difficulty": 4,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 17.4
+  },
+  {
+   "key": "breach-redis",
+   "kind": "faceless",
+   "topic": "Redis Breach",
+   "why": "The confirmation of a breach at Redis highlights important issues in data security.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T18:45:47Z",
+     "metric": "221 points"
+    }
+   ],
+   "researched": "2026-12-17T00:00:06.442Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Developers and cybersecurity professionals",
+   "format": "educational",
+   "hook": "What can we learn from the Redis data breach?",
+   "difficulty": 4,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 17.4
   }
  ]
 }
