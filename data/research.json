@@ -1,48 +1,56 @@
 {
- "at": "2026-12-17T12:55:26.282Z",
+ "at": "2026-12-17T21:59:49.717Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 12 opportunities with citations",
+ "analyst": "AI analyst (gpt-4o-mini) wrote 8 opportunities with citations",
  "investigated": 60,
  "opportunities": [
   {
-   "key": "anna-archive",
+   "key": "avengers-doomsday",
    "kind": "faceless",
-   "topic": "Anna's Archive",
-   "why": "Anna's Archive has gained significant attention, being one of the most-read articles on Wikipedia.",
+   "topic": "Avengers Doomsday",
+   "why": "The high interest in the post-credit scene indicates a strong audience engagement with the film.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Anna's Archive",
-     "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "174912 views"
+     "source": "googleTrends",
+     "title": "is there a post credit scene in doomsday",
+     "url": "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
+     "publisher": "BGR",
+     "date": "Thu, 17 Dec 2026 13:20:00 -0800",
+     "metric": "1000+"
     },
     {
-     "source": "hackerNews",
-     "title": "The end of Anna's Archive",
-     "url": "https://annas-archive.gl/",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T18:58:40Z",
-     "metric": "3420 points"
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "1499071 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "163040 views"
     }
    ],
-   "researched": "2026-12-17T12:55:26.282Z",
+   "researched": "2026-12-17T21:59:49.717Z",
    "evidence": {
     "independentSources": 2,
     "sources": [
-     "wikipedia",
-     "hackerNews"
+     "googleTrends",
+     "wikipedia"
     ],
-    "items": 2
+    "items": 3
    },
-   "audience": "GTA fans and general internet users",
-   "format": "facts",
-   "hook": "Discover why Anna's Archive is trending with over 174,000 views!",
+   "audience": "Marvel fans, movie enthusiasts",
+   "format": "reaction",
+   "hook": "What secrets lie in the post-credit scene of Avengers: Doomsday?",
    "difficulty": 2,
    "risks": [
-    "rights"
+    "speculation"
    ],
    "confidence": 0.75,
    "niche": false,
@@ -50,10 +58,10 @@
    "score": 43
   },
   {
-   "key": "film-lists",
+   "key": "cinematic-marvel-universe",
    "kind": "faceless",
-   "topic": "Film Lists",
-   "why": "Lists of popular films are consistently sought after, with high view counts.",
+   "topic": "Marvel Cinematic Universe",
+   "why": "The MCU continues to be a hot topic with fans eager for updates and new releases.",
    "sources": [
     {
      "source": "wikipedia",
@@ -72,7 +80,7 @@
      "metric": "51447 views"
     }
    ],
-   "researched": "2026-12-17T12:55:26.282Z",
+   "researched": "2026-12-17T21:59:49.717Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -80,163 +88,23 @@
     ],
     "items": 2
    },
-   "audience": "movie enthusiasts",
-   "format": "list",
-   "hook": "Check out the most popular Marvel Cinematic Universe films!",
+   "audience": "Marvel fans, film buffs",
+   "format": "facts",
+   "hook": "Discover the latest updates in the Marvel Cinematic Universe!",
    "difficulty": 1,
-   "risks": [],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 40
-  },
-  {
-   "key": "bucky-irving",
-   "kind": "faceless",
-   "topic": "Bucky Irving",
-   "why": "Bucky Irving has gained attention, making it a relevant topic for sports fans.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Bucky Irving",
-     "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "160013 views"
-    }
-   ],
-   "researched": "2026-12-17T12:55:26.282Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "sports enthusiasts",
-   "format": "story",
-   "hook": "Who is Bucky Irving and why is he making headlines?",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "bezos-jeff",
-   "kind": "faceless",
-   "topic": "Jeff Bezos",
-   "why": "Jeff Bezos remains a highly searched figure, indicating ongoing public interest.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Jeff Bezos",
-     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "97143 views"
-    }
-   ],
-   "researched": "2026-12-17T12:55:26.282Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "business and tech enthusiasts",
-   "format": "facts",
-   "hook": "What are the latest developments surrounding Jeff Bezos?",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 33.8
-  },
-  {
-   "key": "downey-robert",
-   "kind": "faceless",
-   "topic": "Robert Downey Jr.",
-   "why": "Robert Downey Jr. continues to be a popular figure in entertainment.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Robert Downey Jr.",
-     "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "83047 views"
-    }
-   ],
-   "researched": "2026-12-17T12:55:26.282Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "movie fans",
-   "format": "story",
-   "hook": "What makes Robert Downey Jr. a beloved figure in Hollywood?",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 33.8
-  },
-  {
-   "key": "cinematic-marvel-universe",
-   "kind": "faceless",
-   "topic": "Marvel Cinematic Universe",
-   "why": "The latest Avengers films are among the most-read topics, indicating high interest in superhero content.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "1499071 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "163040 views"
-    }
-   ],
-   "researched": "2026-12-17T12:55:26.282Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "Marvel fans and moviegoers",
-   "format": "facts",
-   "hook": "What makes the Avengers: Doomsday and Secret Wars so captivating?",
-   "difficulty": 2,
    "risks": [
     "speculation"
    ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
+   "score": 30
   },
   {
-   "key": "dune-film-series",
+   "key": "dune-part-three",
    "kind": "faceless",
-   "topic": "Dune Film Series",
-   "why": "Dune: Part Three is generating buzz with significant viewership on Wikipedia.",
+   "topic": "Dune: Part Three",
+   "why": "The anticipation for the next installment in the Dune series shows a growing fanbase.",
    "sources": [
     {
      "source": "wikipedia",
@@ -255,7 +123,7 @@
      "metric": "44001 views"
     }
    ],
-   "researched": "2026-12-17T12:55:26.282Z",
+   "researched": "2026-12-17T21:59:49.717Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -263,9 +131,9 @@
     ],
     "items": 2
    },
-   "audience": "sci-fi fans",
-   "format": "explainer",
-   "hook": "Uncover the excitement surrounding Dune: Part Three!",
+   "audience": "sci-fi fans, moviegoers",
+   "format": "educational",
+   "hook": "What can we expect from Dune: Part Three?",
    "difficulty": 2,
    "risks": [
     "speculation"
@@ -276,53 +144,10 @@
    "score": 28
   },
   {
-   "key": "film-series-xxx",
+   "key": "case-jonben-ramsey",
    "kind": "faceless",
-   "topic": "XXX Film Series",
-   "why": "The XXX film series has garnered notable attention, indicating interest in adult film discussions.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX (film series)",
-     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "54577 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "XXX (2002 film)",
-     "url": "https://en.wikipedia.org/wiki/XXX_(2002_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "48143 views"
-    }
-   ],
-   "researched": "2026-12-17T12:55:26.282Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "adult film viewers",
-   "format": "facts",
-   "hook": "What makes the XXX film series a topic of interest?",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "cases-high-profile",
-   "kind": "faceless",
-   "topic": "High-Profile Cases",
-   "why": "The killing of JonBenét Ramsey remains a topic of high interest, with significant views on Wikipedia.",
+   "topic": "JonBenét Ramsey Case",
+   "why": "The ongoing intrigue surrounding the case continues to attract significant attention.",
    "sources": [
     {
      "source": "wikipedia",
@@ -349,7 +174,7 @@
      "metric": "66010 views"
     }
    ],
-   "researched": "2026-12-17T12:55:26.282Z",
+   "researched": "2026-12-17T21:59:49.717Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -359,7 +184,7 @@
    },
    "audience": "true crime enthusiasts",
    "format": "story",
-   "hook": "Explore the enduring mystery of JonBenét Ramsey's case.",
+   "hook": "Explore the chilling details of the JonBenét Ramsey case that still captivate the public.",
    "difficulty": 3,
    "risks": [
     "tragedy"
@@ -370,21 +195,21 @@
    "score": 26
   },
   {
-   "key": "domain-xxx",
+   "key": "meng",
    "kind": "faceless",
-   "topic": ".xxx Domain",
-   "why": ".xxx is a trending topic with significant Wikipedia views.",
+   "topic": "Ah Meng",
+   "why": "The significant interest in Ah Meng suggests a compelling story worth exploring.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "title": "Ah Meng",
+     "url": "https://en.wikipedia.org/wiki/Ah_Meng",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-16",
-     "metric": "221697 views"
+     "metric": "383741 views"
     }
    ],
-   "researched": "2026-12-17T12:55:26.282Z",
+   "researched": "2026-12-17T21:59:49.717Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -392,9 +217,44 @@
     ],
     "items": 1
    },
-   "audience": "internet users and domain enthusiasts",
-   "format": "explainer",
-   "hook": "Learn about the significance of the .xxx domain!",
+   "audience": "animal lovers, wildlife enthusiasts",
+   "format": "story",
+   "hook": "Uncover the fascinating life of Ah Meng, the beloved orangutan.",
+   "difficulty": 2,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "anna-archive",
+   "kind": "faceless",
+   "topic": "Anna's Archive",
+   "why": "The growing interest in Anna's Archive indicates a need for information on this topic.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Anna's Archive",
+     "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "174912 views"
+    }
+   ],
+   "researched": "2026-12-17T21:59:49.717Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "information seekers, digital archive enthusiasts",
+   "format": "educational",
+   "hook": "What is Anna's Archive and why is it gaining attention?",
    "difficulty": 2,
    "risks": [
     "speculation"
@@ -405,21 +265,21 @@
    "score": 24.4
   },
   {
-   "key": "domain-xyz",
+   "key": "bucky-irving",
    "kind": "faceless",
-   "topic": ".xyz Domain",
-   "why": ".xyz is a trending topic with significant Wikipedia views.",
+   "topic": "Bucky Irving",
+   "why": "The notable views on Bucky Irving suggest a rising star in sports.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": ".xyz",
-     "url": "https://en.wikipedia.org/wiki/.xyz",
+     "title": "Bucky Irving",
+     "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-16",
-     "metric": "89637 views"
+     "metric": "160013 views"
     }
    ],
-   "researched": "2026-12-17T12:55:26.282Z",
+   "researched": "2026-12-17T21:59:49.717Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -427,52 +287,52 @@
     ],
     "items": 1
    },
-   "audience": "internet users and domain enthusiasts",
+   "audience": "sports fans, football enthusiasts",
    "format": "explainer",
-   "hook": "Discover the importance of the .xyz domain!",
+   "hook": "Who is Bucky Irving and what makes him a player to watch?",
    "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "anderson-anna",
+   "kind": "faceless",
+   "topic": "Anna Anderson",
+   "why": "The interest in Anna Anderson suggests a compelling historical narrative.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Anna Anderson",
+     "url": "https://en.wikipedia.org/wiki/Anna_Anderson",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "61643 views"
+    }
+   ],
+   "researched": "2026-12-17T21:59:49.717Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "history buffs, general public",
+   "format": "story",
+   "hook": "Discover the intriguing story of Anna Anderson and her claims.",
+   "difficulty": 3,
    "risks": [
     "speculation"
    ],
    "confidence": 0.43,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "deaths",
-   "kind": "faceless",
-   "topic": "Deaths in 2026",
-   "why": "The topic of notable deaths in 2026 is currently trending.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Deaths in 2026",
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "140260 views"
-    }
-   ],
-   "researched": "2026-12-17T12:55:26.282Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "general audience",
-   "format": "story",
-   "hook": "Reflect on the notable figures we've lost in 2026.",
-   "difficulty": 3,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 21.8
   }
  ]
 }
