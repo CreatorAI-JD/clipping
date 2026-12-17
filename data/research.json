@@ -1,452 +1,548 @@
 {
- "at": "2026-12-17T00:00:06.442Z",
+ "at": "2026-12-17T05:44:56.077Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 13 opportunities with citations",
- "investigated": 29,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 14 opportunities with citations",
+ "investigated": 59,
  "opportunities": [
-  {
-   "key": "gemini-titanium",
-   "kind": "faceless",
-   "topic": "Gemini Titanium",
-   "why": "The topic has gained significant attention on Hacker News, indicating a growing interest in new technology.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Gemini Titanium",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T16:03:28Z",
-     "metric": "619 points"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Gemini Live 1 and Gemini Live Duplex 1",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T20:07:25Z",
-     "metric": "200 points"
-    }
-   ],
-   "researched": "2026-12-17T00:00:06.442Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 2
-   },
-   "audience": "Tech enthusiasts",
-   "format": "technology",
-   "hook": "Discover the latest advancements with Gemini Titanium!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 33.8
-  },
-  {
-   "key": "initiative-own-phone",
-   "kind": "faceless",
-   "topic": "Own Your Phone Initiative",
-   "why": "This initiative is gaining traction, reflecting a growing concern for privacy and ownership in technology.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Own Your Phone Initiative",
-     "url": "https://www.ownyourphone.org/",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T19:58:25Z",
-     "metric": "554 points"
-    }
-   ],
-   "researched": "2026-12-17T00:00:06.442Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "Privacy advocates and tech users",
-   "format": "educational",
-   "hook": "Learn about the movement to take back control of your devices!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32
-  },
-  {
-   "key": "alternatives-open-source",
-   "kind": "faceless",
-   "topic": "Open-source Alternatives",
-   "why": "The rise of open-source alternatives to popular tools is a hot topic, appealing to those interested in technology and innovation.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Opensky – Open-source alternative to OpenAI Skydive",
-     "url": "https://github.com/saadkamal/opensky",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T15:19:06Z",
-     "metric": "410 points"
-    }
-   ],
-   "researched": "2026-12-17T00:00:06.442Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "Developers and tech enthusiasts",
-   "format": "technology",
-   "hook": "Explore the benefits of open-source alternatives in tech!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 31.4
-  },
-  {
-   "key": "products-ubiquiti",
-   "kind": "faceless",
-   "topic": "Ubiquiti's New Products",
-   "why": "Ubiquiti's introduction of new products is relevant for those interested in networking technology.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-     "url": "https://blog.ui.com/article/introducing-unifi-remote",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T12:02:30Z",
-     "metric": "272 points"
-    }
-   ],
-   "researched": "2026-12-17T00:00:06.442Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "Networking professionals and tech enthusiasts",
-   "format": "technology",
-   "hook": "What’s new in the world of networking with Ubiquiti?",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 31.4
-  },
-  {
-   "key": "sdr32-technology",
-   "kind": "faceless",
-   "topic": "SDR32 Technology",
-   "why": "The introduction of SDR32 as a modern RTL-SDR alternative is relevant for tech enthusiasts.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "SDR32 – A Modern RTL-SDR Alternative",
-     "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T17:54:12Z",
-     "metric": "106 points"
-    }
-   ],
-   "researched": "2026-12-17T00:00:06.442Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "Radio technology enthusiasts",
-   "format": "technology",
-   "hook": "Discover the capabilities of SDR32 in modern technology!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.38,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 30.8
-  },
   {
    "key": "anna-archive",
    "kind": "faceless",
    "topic": "Anna's Archive",
-   "why": "The end of Anna's Archive has sparked discussions, highlighting issues around digital archives and access to information.",
+   "why": "Anna's Archive has gained significant attention, being one of the most-read articles on Wikipedia recently.",
    "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Anna's Archive",
+     "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "174912 views"
+    },
     {
      "source": "hackerNews",
      "title": "The end of Anna's Archive",
      "url": "https://annas-archive.gl/",
      "publisher": "Hacker News",
      "date": "2026-12-16T18:58:40Z",
-     "metric": "2031 points"
+     "metric": "2728 points"
     }
    ],
-   "researched": "2026-12-17T00:00:06.442Z",
+   "researched": "2026-12-17T05:44:56.077Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "wikipedia",
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "GTA fans, internet culture enthusiasts",
+   "format": "explainer",
+   "hook": "Discover why Anna's Archive is trending and what it means for digital archives.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.74,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 42.4
+  },
+  {
+   "key": "film-lists",
+   "kind": "faceless",
+   "topic": "Film Lists",
+   "why": "Lists of films, especially from popular franchises, attract viewers looking for recommendations or insights.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "List of Marvel Cinematic Universe films",
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "85027 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "List of highest-grossing Indian films",
+     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "51447 views"
+    }
+   ],
+   "researched": "2026-12-17T05:44:56.077Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
-    "items": 1
+    "items": 2
    },
-   "audience": "Digital archivists and historians",
+   "audience": "movie lovers, GTA fans",
+   "format": "list",
+   "hook": "Check out the ultimate list of Marvel films and see where your favorites rank!",
+   "difficulty": 1,
+   "risks": [
+    "none"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 30
+  },
+  {
+   "key": "cinematic-marvel-universe",
+   "kind": "faceless",
+   "topic": "Marvel Cinematic Universe",
+   "why": "The popularity of Marvel films continues to surge, as evidenced by high view counts on related Wikipedia pages.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "1499071 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "163040 views"
+    }
+   ],
+   "researched": "2026-12-17T05:44:56.077Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "GTA fans, movie buffs",
+   "format": "facts",
+   "hook": "Uncover the latest buzz in the Marvel Cinematic Universe and its impact on pop culture.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "dune-film-series",
+   "kind": "faceless",
+   "topic": "Dune Film Series",
+   "why": "The Dune films are trending, showing a strong interest in adaptations of popular literature.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Three",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "188172 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Two",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "44001 views"
+    }
+   ],
+   "researched": "2026-12-17T05:44:56.077Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "film enthusiasts, GTA fans",
+   "format": "explainer",
+   "hook": "Dive into the world of Dune and its cinematic adaptations that are captivating audiences.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "cases-high-profile",
+   "kind": "faceless",
+   "topic": "High-Profile Cases",
+   "why": "The killings of JonBenét Ramsey and others are among the most-read topics, indicating a strong public interest in true crime stories.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Killing of JonBenét Ramsey",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "210496 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Killing of Jacky Jie Cai Liang",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "71228 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Killing of Alex Pretti",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "66010 views"
+    }
+   ],
+   "researched": "2026-12-17T05:44:56.077Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 5
+   },
+   "audience": "true crime enthusiasts, GTA fans",
    "format": "story",
-   "hook": "What does the end of Anna's Archive mean for digital preservation?",
+   "hook": "Explore the chilling details behind some of the most infamous cases that captivate audiences.",
    "difficulty": 3,
-   "risks": [],
-   "confidence": 0.41,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 30.6
+   "score": 26
   },
   {
-   "key": "apple-micron-partnership",
+   "key": "domain-xxx",
    "kind": "faceless",
-   "topic": "Micron and Apple Partnership",
-   "why": "The expansion of this partnership highlights trends in technology manufacturing and innovation.",
+   "topic": ".xxx Domain",
+   "why": ".xxx is a trending topic, reflecting ongoing discussions about internet domains and their implications.",
    "sources": [
     {
-     "source": "hackerNews",
-     "title": "Micron and Apple expand partnership with American-made memory",
-     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T14:29:14Z",
-     "metric": "400 points"
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "221697 views"
     }
    ],
-   "researched": "2026-12-17T00:00:06.442Z",
+   "researched": "2026-12-17T05:44:56.077Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
     "items": 1
    },
-   "audience": "Tech industry followers",
+   "audience": "internet culture enthusiasts, GTA fans",
    "format": "explainer",
-   "hook": "What does the Micron and Apple partnership mean for the future of tech?",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.39,
+   "hook": "Learn about the significance of the .xxx domain and its impact on online content.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 29.4
+   "score": 24.4
   },
   {
-   "key": "dynamic-linker-unix",
+   "key": "bucky-irving",
    "kind": "faceless",
-   "topic": "Unix Dynamic Linker",
-   "why": "The decoupling of the Unix Dynamic Linker from the C Library is a significant technical development.",
+   "topic": "Bucky Irving",
+   "why": "Bucky Irving is among the most-read topics, indicating a growing interest in sports figures.",
    "sources": [
     {
-     "source": "hackerNews",
-     "title": "Decoupling the Unix Dynamic Linker from the C Library",
-     "url": "https://arxiv.org/abs/2612.23815",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T14:01:47Z",
-     "metric": "206 points"
+     "source": "wikipedia",
+     "title": "Bucky Irving",
+     "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "160013 views"
     }
    ],
-   "researched": "2026-12-17T00:00:06.442Z",
+   "researched": "2026-12-17T05:44:56.077Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
     "items": 1
    },
-   "audience": "Software developers and tech enthusiasts",
-   "format": "technology",
-   "hook": "What does the decoupling of the Unix Dynamic Linker mean for developers?",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.39,
+   "audience": "sports fans, GTA fans",
+   "format": "story",
+   "hook": "Discover the rise of Bucky Irving and what makes him a standout athlete today.",
+   "difficulty": 2,
+   "risks": [
+    "none"
+   ],
+   "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 29.4
+   "score": 24.4
   },
   {
-   "key": "theorems",
+   "key": "bezos-jeff",
    "kind": "faceless",
-   "topic": "Theorems in AI",
-   "why": "Further theorems in AI research are a hot topic, reflecting ongoing advancements in the field.",
+   "topic": "Jeff Bezos",
+   "why": "Jeff Bezos remains a highly searched figure, indicating ongoing interest in his ventures and influence.",
    "sources": [
     {
-     "source": "hackerNews",
-     "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
-     "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T19:15:05Z",
-     "metric": "121 points"
+     "source": "wikipedia",
+     "title": "Jeff Bezos",
+     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "97143 views"
     }
    ],
-   "researched": "2026-12-17T00:00:06.442Z",
+   "researched": "2026-12-17T05:44:56.077Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
     "items": 1
    },
-   "audience": "AI researchers and enthusiasts",
-   "format": "educational",
-   "hook": "What are the latest advancements in AI theorems?",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.38,
+   "audience": "business enthusiasts, GTA fans",
+   "format": "facts",
+   "hook": "Explore the latest developments in the life of Jeff Bezos and his impact on the tech industry.",
+   "difficulty": 2,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.43,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28.8
+   "score": 23.8
   },
   {
-   "key": "insights-morgan",
+   "key": "downey-robert",
    "kind": "faceless",
-   "topic": "J.P. Morgan Insights",
-   "why": "Insights from J.P. Morgan are relevant for those interested in finance and market trends.",
+   "topic": "Robert Downey Jr.",
+   "why": "Robert Downey Jr. continues to be a popular figure, reflecting interest in his career and personal life.",
    "sources": [
     {
-     "source": "googleTrends",
-     "title": "david muir",
-     "url": "https://www.jpmorgan.com/insights/banking/commercial-banking/red-wing-shoe-company-a-century-of-growth-with-jpmorgan",
-     "publisher": "J.P. Morgan",
-     "date": "Wed, 16 Dec 2026 15:40:00 -0800",
-     "metric": "200+"
+     "source": "wikipedia",
+     "title": "Robert Downey Jr.",
+     "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "83047 views"
     }
    ],
-   "researched": "2026-12-17T00:00:06.442Z",
+   "researched": "2026-12-17T05:44:56.077Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "googleTrends"
+     "wikipedia"
     ],
     "items": 1
    },
-   "audience": "Finance professionals and investors",
+   "audience": "movie fans, GTA fans",
+   "format": "story",
+   "hook": "Uncover the journey of Robert Downey Jr. and his evolution as a Hollywood icon.",
+   "difficulty": 2,
+   "risks": [
+    "none"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "film-king",
+   "kind": "faceless",
+   "topic": "King (2026 Film)",
+   "why": "The upcoming film 'King' is generating buzz, indicating interest in new cinematic releases.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "King (2026 film)",
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "63332 views"
+    }
+   ],
+   "researched": "2026-12-17T05:44:56.077Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "film enthusiasts, GTA fans",
    "format": "explainer",
-   "hook": "What are J.P. Morgan's latest insights on the market?",
+   "hook": "Get the scoop on the highly anticipated film 'King' and what to expect from its release.",
+   "difficulty": 2,
+   "risks": [
+    "none"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "anya-joy-taylor",
+   "kind": "faceless",
+   "topic": "Anya Taylor-Joy",
+   "why": "Anya Taylor-Joy is a trending actress, reflecting ongoing interest in her projects and public persona.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Anya Taylor-Joy",
+     "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "50459 views"
+    }
+   ],
+   "researched": "2026-12-17T05:44:56.077Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "film fans, GTA fans",
+   "format": "story",
+   "hook": "Explore the rise of Anya Taylor-Joy and her influence in the film industry today.",
+   "difficulty": 2,
+   "risks": [
+    "none"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "gollum-hunt-lord-rings",
+   "kind": "faceless",
+   "topic": "The Lord of the Rings: The Hunt for Gollum",
+   "why": "This film is gaining attention, indicating interest in adaptations of classic literature.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "The Lord of the Rings: The Hunt for Gollum",
+     "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Hunt_for_Gollum",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "48350 views"
+    }
+   ],
+   "researched": "2026-12-17T05:44:56.077Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "fantasy fans, GTA fans",
+   "format": "explainer",
+   "hook": "Delve into the world of 'The Lord of the Rings: The Hunt for Gollum' and its connection to the beloved franchise.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "deaths",
+   "kind": "faceless",
+   "topic": "Deaths in 2026",
+   "why": "The topic of notable deaths in 2026 is trending, reflecting public interest in recent events.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Deaths in 2026",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "140260 views"
+    }
+   ],
+   "researched": "2026-12-17T05:44:56.077Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA fans, general public",
+   "format": "story",
+   "hook": "Reflect on the notable figures we've lost in 2026 and their impact on society.",
    "difficulty": 3,
-   "risks": [],
-   "confidence": 0.36,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 27.6
+   "score": 22.4
   },
   {
-   "key": "problem-solving",
+   "key": "g20-summit",
    "kind": "faceless",
-   "topic": "AI and Problem Solving",
-   "why": "The discussion around AI undermining research on effective problem solving is timely and relevant.",
+   "topic": "G20 Summit",
+   "why": "The G20 is a significant global event, attracting attention for its political and economic implications.",
    "sources": [
     {
-     "source": "hackerNews",
-     "title": "AI undermines decades of research on effective problem solving",
-     "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T16:23:17Z",
-     "metric": "340 points"
+     "source": "wikipedia",
+     "title": "G20",
+     "url": "https://en.wikipedia.org/wiki/G20",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-16",
+     "metric": "56430 views"
     }
    ],
-   "researched": "2026-12-17T00:00:06.442Z",
+   "researched": "2026-12-17T05:44:56.077Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
     "items": 1
    },
-   "audience": "Researchers and tech enthusiasts",
-   "format": "educational",
-   "hook": "Can AI really improve problem-solving skills?",
+   "audience": "politics enthusiasts, GTA fans",
+   "format": "explainer",
+   "hook": "Understand the key issues and discussions at the upcoming G20 summit and their global impact.",
    "difficulty": 3,
    "risks": [
-    "speculation"
+    "politics"
    ],
-   "confidence": 0.39,
+   "confidence": 0.43,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.4
-  },
-  {
-   "key": "cybersecurity",
-   "kind": "faceless",
-   "topic": "AI and Cybersecurity",
-   "why": "The continuous attacks on Allstate by AI tools raise concerns about cybersecurity in the digital age.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Allstate has been attacked almost continuously by AI tools",
-     "url": "https://www.allstate.com/serviceupdate",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T16:22:03Z",
-     "metric": "394 points"
-    }
-   ],
-   "researched": "2026-12-17T00:00:06.442Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "Cybersecurity professionals and general public",
-   "format": "educational",
-   "hook": "How is AI reshaping the landscape of cybersecurity?",
-   "difficulty": 4,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 17.4
-  },
-  {
-   "key": "breach-redis",
-   "kind": "faceless",
-   "topic": "Redis Breach",
-   "why": "The confirmation of a breach at Redis highlights important issues in data security.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-     "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-     "publisher": "Hacker News",
-     "date": "2026-12-16T18:45:47Z",
-     "metric": "221 points"
-    }
-   ],
-   "researched": "2026-12-17T00:00:06.442Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "Developers and cybersecurity professionals",
-   "format": "educational",
-   "hook": "What can we learn from the Redis data breach?",
-   "difficulty": 4,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 17.4
+   "score": 21.8
   }
  ]
 }

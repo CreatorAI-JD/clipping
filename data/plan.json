@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T00:00:06.442Z",
+ "at": "2026-12-17T05:44:56.077Z",
  "days": [
   {
    "date": "2026-12-17",
@@ -30,35 +30,6 @@
    "slots": []
   }
  ],
- "replaced": [
-  {
-   "topic": "La_Cukiss (kick, Just Chatting)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "MissBombastic (kick, Grand Theft Auto V (GTA))",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "HERABTV1 (kick, Slots & Casino)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "grafo (kick, League of Legends)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Jlexis (kick, IRL)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Destiny (kick, Just Chatting)",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  },
-  {
-   "topic": "Buddha (kick, Grand Theft Auto V (GTA))",
-   "reason": "evidence went stale or a stronger opportunity replaced it"
-  }
- ],
+ "replaced": [],
  "kept": 0
 }
