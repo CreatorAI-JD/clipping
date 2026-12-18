@@ -1,129 +1,166 @@
 {
- "at": "2026-12-17T21:59:49.717Z",
+ "at": "2026-12-18T05:13:17.990Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
  "analyst": "AI analyst (gpt-4o-mini) wrote 8 opportunities with citations",
- "investigated": 60,
+ "investigated": 59,
  "opportunities": [
   {
-   "key": "avengers-doomsday",
+   "key": "downey-robert",
    "kind": "faceless",
-   "topic": "Avengers Doomsday",
-   "why": "The high interest in the post-credit scene indicates a strong audience engagement with the film.",
+   "topic": "Robert Downey Jr.",
+   "why": "Robert Downey Jr. remains a highly searched figure, indicating ongoing public interest in his career and personal life.",
    "sources": [
     {
      "source": "googleTrends",
-     "title": "is there a post credit scene in doomsday",
-     "url": "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
-     "publisher": "BGR",
-     "date": "Thu, 17 Dec 2026 13:20:00 -0800",
-     "metric": "1000+"
+     "title": "indio falconer downey",
+     "url": "https://www.instyle.com/robert-downey-jr-son-indio-rare-joint-appearance-hollywood-walk-fame-ceremony-12385708",
+     "publisher": "InStyle",
+     "date": "Thu, 17 Dec 2026 20:50:00 -0800",
+     "metric": "200+"
     },
     {
      "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "title": "Robert Downey Jr.",
+     "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "1499071 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "163040 views"
+     "date": "2026-12-17",
+     "metric": "68708 views"
     }
    ],
-   "researched": "2026-12-17T21:59:49.717Z",
+   "researched": "2026-12-18T05:13:17.990Z",
    "evidence": {
     "independentSources": 2,
     "sources": [
      "googleTrends",
      "wikipedia"
     ],
-    "items": 3
-   },
-   "audience": "Marvel fans, movie enthusiasts",
-   "format": "reaction",
-   "hook": "What secrets lie in the post-credit scene of Avengers: Doomsday?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.75,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 43
-  },
-  {
-   "key": "cinematic-marvel-universe",
-   "kind": "faceless",
-   "topic": "Marvel Cinematic Universe",
-   "why": "The MCU continues to be a hot topic with fans eager for updates and new releases.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "List of Marvel Cinematic Universe films",
-     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "85027 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "List of highest-grossing Indian films",
-     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "51447 views"
-    }
-   ],
-   "researched": "2026-12-17T21:59:49.717Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
     "items": 2
    },
-   "audience": "Marvel fans, film buffs",
+   "audience": "film fans",
    "format": "facts",
-   "hook": "Discover the latest updates in the Marvel Cinematic Universe!",
+   "hook": "Why is Robert Downey Jr. still capturing the public's attention?",
    "difficulty": 1,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.5,
+   "confidence": 0.69,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 30
+   "score": 41.4
   },
   {
-   "key": "dune-part-three",
+   "key": "house-lords",
    "kind": "faceless",
-   "topic": "Dune: Part Three",
-   "why": "The anticipation for the next installment in the Dune series shows a growing fanbase.",
+   "topic": "UK House of Lords",
+   "why": "The UK House of Lords is a topic of current interest due to discussions about its potential scrapping in a 10-year plan, sparking public debate.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "House of Lords",
+     "url": "https://en.wikipedia.org/wiki/House_of_Lords",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-17",
+     "metric": "58481 views"
+    },
+    {
+     "source": "hackerNews",
+     "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+     "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+     "publisher": "Hacker News",
+     "date": "2026-12-17T12:12:01Z",
+     "metric": "318 points"
+    }
+   ],
+   "researched": "2026-12-18T05:13:17.990Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "wikipedia",
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "politics enthusiasts",
+   "format": "story",
+   "hook": "What does the future hold for the UK House of Lords?",
+   "difficulty": 2,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.72,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 41.2
+  },
+  {
+   "key": "anya-joy-taylor",
+   "kind": "faceless",
+   "topic": "Anya Taylor-Joy",
+   "why": "Anya Taylor-Joy is trending, reflecting her popularity in the entertainment industry and recent projects.",
+   "sources": [
+    {
+     "source": "googleTrends",
+     "title": "anya taylor-joy",
+     "url": "https://www.wmagazine.com/fashion/anya-taylor-joy-mugler-cutout-dress-dune-part-3",
+     "publisher": "W Magazine",
+     "date": "Thu, 17 Dec 2026 20:50:00 -0800",
+     "metric": "2000+"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Anya Taylor-Joy",
+     "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-17",
+     "metric": "54087 views"
+    }
+   ],
+   "researched": "2026-12-18T05:13:17.990Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "googleTrends",
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "movie buffs",
+   "format": "facts",
+   "hook": "What makes Anya Taylor-Joy a rising star in Hollywood?",
+   "difficulty": 1,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.68,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 40.8
+  },
+  {
+   "key": "dune-film-series",
+   "kind": "faceless",
+   "topic": "Dune Film Series",
+   "why": "The Dune films are generating significant interest, especially with the release of new installments, attracting fans of science fiction.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Dune: Part Three",
      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "188172 views"
+     "date": "2026-12-17",
+     "metric": "199139 views"
     },
     {
      "source": "wikipedia",
      "title": "Dune: Part Two",
      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "44001 views"
+     "date": "2026-12-17",
+     "metric": "48286 views"
     }
    ],
-   "researched": "2026-12-17T21:59:49.717Z",
+   "researched": "2026-12-18T05:13:17.990Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -131,9 +168,9 @@
     ],
     "items": 2
    },
-   "audience": "sci-fi fans, moviegoers",
-   "format": "educational",
-   "hook": "What can we expect from Dune: Part Three?",
+   "audience": "sci-fi fans",
+   "format": "explainer",
+   "hook": "What makes the Dune film series a landmark in science fiction cinema?",
    "difficulty": 2,
    "risks": [
     "speculation"
@@ -144,47 +181,47 @@
    "score": 28
   },
   {
-   "key": "case-jonben-ramsey",
+   "key": "jonben-killing-ramsey",
    "kind": "faceless",
-   "topic": "JonBenét Ramsey Case",
-   "why": "The ongoing intrigue surrounding the case continues to attract significant attention.",
+   "topic": "Killing of JonBenét Ramsey",
+   "why": "The case continues to intrigue the public, as evidenced by its high view count, indicating a sustained interest in true crime stories.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Killing of JonBenét Ramsey",
      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "210496 views"
+     "date": "2026-12-17",
+     "metric": "199747 views"
     },
     {
      "source": "wikipedia",
-     "title": "Killing of Jacky Jie Cai Liang",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang",
+     "title": "Patsy Ramsey",
+     "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "71228 views"
+     "date": "2026-12-17",
+     "metric": "58482 views"
     },
     {
      "source": "wikipedia",
-     "title": "Killing of Alex Pretti",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_Alex_Pretti",
+     "title": "John Bennett Ramsey",
+     "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "66010 views"
+     "date": "2026-12-17",
+     "metric": "55572 views"
     }
    ],
-   "researched": "2026-12-17T21:59:49.717Z",
+   "researched": "2026-12-18T05:13:17.990Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "wikipedia"
     ],
-    "items": 5
+    "items": 3
    },
    "audience": "true crime enthusiasts",
    "format": "story",
-   "hook": "Explore the chilling details of the JonBenét Ramsey case that still captivate the public.",
+   "hook": "What new insights can we uncover about the JonBenét Ramsey case?",
    "difficulty": 3,
    "risks": [
     "tragedy"
@@ -195,144 +232,133 @@
    "score": 26
   },
   {
-   "key": "meng",
+   "key": "genesis-library",
    "kind": "faceless",
-   "topic": "Ah Meng",
-   "why": "The significant interest in Ah Meng suggests a compelling story worth exploring.",
+   "topic": "Library Genesis and Z-Library",
+   "why": "The rise of digital libraries like Library Genesis and Z-Library is a hot topic in discussions about access to information and copyright.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Ah Meng",
-     "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+     "title": "Library Genesis",
+     "url": "https://en.wikipedia.org/wiki/Library_Genesis",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "383741 views"
+     "date": "2026-12-17",
+     "metric": "116417 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Z-Library",
+     "url": "https://en.wikipedia.org/wiki/Z-Library",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-17",
+     "metric": "56264 views"
     }
    ],
-   "researched": "2026-12-17T21:59:49.717Z",
+   "researched": "2026-12-18T05:13:17.990Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "wikipedia"
     ],
-    "items": 1
+    "items": 2
    },
-   "audience": "animal lovers, wildlife enthusiasts",
-   "format": "story",
-   "hook": "Uncover the fascinating life of Ah Meng, the beloved orangutan.",
-   "difficulty": 2,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "anna-archive",
-   "kind": "faceless",
-   "topic": "Anna's Archive",
-   "why": "The growing interest in Anna's Archive indicates a need for information on this topic.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Anna's Archive",
-     "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "174912 views"
-    }
-   ],
-   "researched": "2026-12-17T21:59:49.717Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "information seekers, digital archive enthusiasts",
+   "audience": "students and researchers",
    "format": "educational",
-   "hook": "What is Anna's Archive and why is it gaining attention?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "bucky-irving",
-   "kind": "faceless",
-   "topic": "Bucky Irving",
-   "why": "The notable views on Bucky Irving suggest a rising star in sports.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Bucky Irving",
-     "url": "https://en.wikipedia.org/wiki/Bucky_Irving",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "160013 views"
-    }
-   ],
-   "researched": "2026-12-17T21:59:49.717Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "sports fans, football enthusiasts",
-   "format": "explainer",
-   "hook": "Who is Bucky Irving and what makes him a player to watch?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "anderson-anna",
-   "kind": "faceless",
-   "topic": "Anna Anderson",
-   "why": "The interest in Anna Anderson suggests a compelling historical narrative.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Anna Anderson",
-     "url": "https://en.wikipedia.org/wiki/Anna_Anderson",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-16",
-     "metric": "61643 views"
-    }
-   ],
-   "researched": "2026-12-17T21:59:49.717Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "history buffs, general public",
-   "format": "story",
-   "hook": "Discover the intriguing story of Anna Anderson and her claims.",
+   "hook": "How are digital libraries changing the way we access information?",
    "difficulty": 3,
    "risks": [
-    "speculation"
+    "rights"
    ],
-   "confidence": 0.43,
+   "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
+   "score": 26
+  },
+  {
+   "key": "impeachment-trials",
+   "kind": "faceless",
+   "topic": "Impeachment Trials",
+   "why": "Impeachment trials are often contentious and draw public interest, making them a relevant topic for discussion.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Sara Duterte",
+     "url": "https://en.wikipedia.org/wiki/Sara_Duterte",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-17",
+     "metric": "86664 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Impeachment trial of Sara Duterte",
+     "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-17",
+     "metric": "57299 views"
+    }
+   ],
+   "researched": "2026-12-18T05:13:17.990Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "politics enthusiasts",
+   "format": "story",
+   "hook": "What are the key events surrounding recent impeachment trials?",
+   "difficulty": 3,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 26
+  },
+  {
+   "key": "culture-internet",
+   "kind": "faceless",
+   "topic": "Internet Culture",
+   "why": "The discussion around internet friendships and culture is increasingly relevant in today's digital age, resonating with many online users.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Internet Friends",
+     "url": "https://xkcd.com/3338/",
+     "publisher": "Hacker News",
+     "date": "2026-12-16T18:53:47Z",
+     "metric": "2285 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Reflections on xkcd's “Internet Friends”",
+     "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+     "publisher": "Hacker News",
+     "date": "2026-12-17T05:55:27Z",
+     "metric": "487 points"
+    }
+   ],
+   "researched": "2026-12-18T05:13:17.990Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "internet users",
+   "format": "reaction",
+   "hook": "How do online friendships shape our lives today?",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.45,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 25
   }
  ]
 }
