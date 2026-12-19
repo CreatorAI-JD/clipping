@@ -1,52 +1,513 @@
 {
- "at": "2026-12-19T16:58:23.725Z",
+ "at": "2026-12-19T21:13:12.000Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
- "investigated": 56,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 13 opportunities with citations",
+ "investigated": 63,
  "opportunities": [
   {
-   "key": "gta-performance",
+   "key": "cinematic-marvel-universe",
    "kind": "faceless",
-   "topic": "GTA VI Performance",
-   "why": "GTA VI is now playable on Linux, which is a significant development for gamers and modders.",
+   "topic": "Marvel Cinematic Universe",
+   "why": "The MCU continues to be a hot topic with new releases and fan discussions, as shown by the high view counts.",
    "sources": [
     {
-     "source": "hackerNews",
-     "title": "GTA VI Now Playable at 30 FPS on Linux",
-     "url": "https://portwatch-vi.xyz/",
-     "publisher": "Hacker News",
-     "date": "2026-12-18T21:47:17Z",
-     "metric": "628 points"
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "1372452 views"
     },
     {
-     "source": "hackerNews",
-     "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-     "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-     "publisher": "Hacker News",
-     "date": "2026-12-19T01:31:44Z",
-     "metric": "362 points"
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "262411 views"
     }
    ],
-   "researched": "2026-12-19T16:58:23.725Z",
+   "researched": "2026-12-19T21:13:12.000Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
     "items": 2
    },
-   "audience": "gamers, tech enthusiasts",
-   "format": "technology",
-   "hook": "GTA VI is now playable at 30 FPS on Linux!",
+   "audience": "superhero movie fans",
+   "format": "facts",
+   "hook": "Discover the most-read articles about the latest Marvel films and their impact on pop culture.",
    "difficulty": 2,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.44,
-   "niche": true,
+   "confidence": 0.5,
+   "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 54.4
+   "score": 28
+  },
+  {
+   "key": "dune-film-series",
+   "kind": "faceless",
+   "topic": "Dune Film Series",
+   "why": "Interest in the Dune franchise is growing with new releases, reflected in the view counts.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Three",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "294002 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Two",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "62783 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "sci-fi fans",
+   "format": "explainer",
+   "hook": "Uncover the fascinating details behind the Dune film series and its reception.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "cinematic-films-marvel-universe",
+   "kind": "faceless",
+   "topic": "Marvel Cinematic Universe Films",
+   "why": "The MCU's extensive filmography continues to draw attention, as indicated by the view counts.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "List of Marvel Cinematic Universe films",
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "108447 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Marvel Cinematic Universe: Phase Six",
+     "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "52205 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "movie buffs",
+   "format": "list",
+   "hook": "Check out the most-read articles about Marvel films and their interconnected stories.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "cases-high-profile",
+   "kind": "faceless",
+   "topic": "High-Profile Cases",
+   "why": "These cases are trending and attract significant public interest, as evidenced by their high view counts.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Killing of JonBenét Ramsey",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "182134 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Patsy Ramsey",
+     "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "52461 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Killing of Jacky Liang",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "52085 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "John Bennett Ramsey",
+     "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "50284 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 4
+   },
+   "audience": "true crime enthusiasts",
+   "format": "story",
+   "hook": "Explore the most-read true crime cases that captivated the public's attention.",
+   "difficulty": 3,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 26
+  },
+  {
+   "key": "bezos-jeff",
+   "kind": "faceless",
+   "topic": "Jeff Bezos",
+   "why": "As a prominent figure in business and technology, Bezos continues to attract attention, as shown by the view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Jeff Bezos",
+     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "118402 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "business and tech enthusiasts",
+   "format": "explainer",
+   "hook": "Dive into the life and impact of Jeff Bezos, one of the most influential figures of our time.",
+   "difficulty": 2,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "anya-joy-taylor",
+   "kind": "faceless",
+   "topic": "Anya Taylor-Joy",
+   "why": "As a rising star, her popularity continues to grow, reflected in the view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Anya Taylor-Joy",
+     "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "78060 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "film and television fans",
+   "format": "story",
+   "hook": "Discover the rise of Anya Taylor-Joy and her impact on modern cinema.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "2021-dune-film",
+   "kind": "faceless",
+   "topic": "Dune (2021 Film)",
+   "why": "The film's release has sparked ongoing discussions, as shown by the view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune (2021 film)",
+     "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "76574 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "sci-fi film enthusiasts",
+   "format": "explainer",
+   "hook": "Unpack the themes and reception of the Dune (2021) film that captivated audiences.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "doctor-doom",
+   "kind": "faceless",
+   "topic": "Doctor Doom",
+   "why": "As a popular character in the Marvel universe, interest in Doctor Doom is high, as shown by the view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Doctor Doom",
+     "url": "https://en.wikipedia.org/wiki/Doctor_Doom",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "59316 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "comic book fans",
+   "format": "facts",
+   "hook": "Discover the history and significance of Doctor Doom in the Marvel universe.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "adult-film-industry",
+   "kind": "faceless",
+   "topic": "Adult Film Industry",
+   "why": "The adult film industry remains a topic of interest, as shown by the view count of related articles.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "314966 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "adult industry followers",
+   "format": "facts",
+   "hook": "Learn about the most-read topics in the adult film industry and their cultural significance.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "deaths",
+   "kind": "faceless",
+   "topic": "Deaths in 2026",
+   "why": "Public interest in notable deaths is always high, as evidenced by the view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Deaths in 2026",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "137205 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "general public",
+   "format": "story",
+   "hook": "Reflect on the most significant deaths of 2026 that shaped the year.",
+   "difficulty": 3,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "luigi-mangione",
+   "kind": "faceless",
+   "topic": "Luigi Mangione",
+   "why": "Emerging figures can create interest, as indicated by the view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Luigi Mangione",
+     "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "115920 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "pop culture followers",
+   "format": "story",
+   "hook": "Discover the story behind Luigi Mangione and why he's trending now.",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "tamilrockers",
+   "kind": "faceless",
+   "topic": "TamilRockers",
+   "why": "The topic of piracy and its impact on the film industry remains relevant, as indicated by the view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "TamilRockers",
+     "url": "https://en.wikipedia.org/wiki/TamilRockers",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "98131 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "film industry followers",
+   "format": "facts",
+   "hook": "Learn about TamilRockers and its influence on the film industry and piracy discussions.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "elizabeth-holmes",
+   "kind": "faceless",
+   "topic": "Elizabeth Holmes",
+   "why": "Holmes remains a controversial figure, generating significant public interest, as indicated by the view count.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Elizabeth Holmes",
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-18",
+     "metric": "61919 views"
+    }
+   ],
+   "researched": "2026-12-19T21:13:12.000Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "business and legal drama followers",
+   "format": "story",
+   "hook": "Explore the rise and fall of Elizabeth Holmes and the lessons learned from her story.",
+   "difficulty": 3,
+   "risks": [
+    "tragedy",
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
   }
  ]
 }
