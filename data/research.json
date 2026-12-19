@@ -1,467 +1,50 @@
 {
- "at": "2026-12-18T21:54:36.390Z",
+ "at": "2026-12-19T05:02:41.628Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 11 opportunities with citations",
- "investigated": 60,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
+ "investigated": 58,
  "opportunities": [
   {
-   "key": "anna-archive",
+   "key": "gta-linux-performance",
    "kind": "faceless",
-   "topic": "Anna's Archive",
-   "why": "Anna's Archive is gaining attention with significant views on Wikipedia and discussions on Hacker News, indicating a growing interest in digital archives and access to information.",
+   "topic": "GTA VI Performance on Linux",
+   "why": "GTA VI is now playable at 30 FPS on Linux, which is a significant development for gamers using this operating system.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Anna's Archive",
-     "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "229018 views"
+     "source": "hackerNews",
+     "title": "GTA VI Now Playable at 30 FPS on Linux",
+     "url": "https://portwatch-vi.xyz/",
+     "publisher": "Hacker News",
+     "date": "2026-12-18T21:47:17Z",
+     "metric": "300 points"
     },
     {
      "source": "hackerNews",
-     "title": "Long Live Anna's Archive",
-     "url": "https://murugappan.com/long-live-annas-archive/",
+     "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+     "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
      "publisher": "Hacker News",
-     "date": "2026-12-18T13:33:32Z",
-     "metric": "1057 points"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Anna's Archive Torrent Swarm Triage",
-     "url": "https://project-elyx.github.io/ATor/",
-     "publisher": "Hacker News",
-     "date": "2026-12-18T18:06:01Z",
-     "metric": "627 points"
+     "date": "2026-12-19T01:31:44Z",
+     "metric": "110 points"
     }
    ],
-   "researched": "2026-12-18T21:54:36.390Z",
+   "researched": "2026-12-19T05:02:41.628Z",
    "evidence": {
-    "independentSources": 2,
+    "independentSources": 1,
     "sources": [
-     "wikipedia",
      "hackerNews"
     ],
-    "items": 4
-   },
-   "audience": "general public, researchers, digital archivists",
-   "format": "explainer",
-   "hook": "Discover the fascinating world of Anna's Archive and its impact on information access.",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.75,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 43
-  },
-  {
-   "key": "avengers-movies",
-   "kind": "faceless",
-   "topic": "Avengers Movies",
-   "why": "The Avengers franchise remains a hot topic with significant viewership, reflecting ongoing interest in superhero films and their cultural impact.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "1370914 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "231356 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
     "items": 2
    },
-   "audience": "comic book fans, moviegoers",
-   "format": "list",
-   "hook": "Explore the most popular Avengers movies and their box office success.",
+   "audience": "gamers, tech enthusiasts",
+   "format": "technology",
+   "hook": "Discover how GTA VI performs on Linux systems!",
    "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "dune-film-series",
-   "kind": "faceless",
-   "topic": "Dune Film Series",
-   "why": "With the release of 'Dune: Part Three' and the popularity of the franchise, there's a strong interest in the Dune universe.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Three",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "199139 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Two",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "48286 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "sci-fi fans, film enthusiasts",
-   "format": "explainer",
-   "hook": "Dive into the epic world of Dune and what to expect from its upcoming films.",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "cinematic-marvel-universe",
-   "kind": "faceless",
-   "topic": "Marvel Cinematic Universe",
-   "why": "The Marvel Cinematic Universe continues to captivate audiences, as evidenced by high view counts on related Wikipedia pages.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "List of Marvel Cinematic Universe films",
-     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "101834 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "List of highest-grossing Indian films",
-     "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "51125 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "comic book fans, moviegoers",
-   "format": "list",
-   "hook": "Check out the complete list of Marvel Cinematic Universe films and their impact on pop culture.",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "case-jonben-ramsey",
-   "kind": "faceless",
-   "topic": "JonBenét Ramsey Case",
-   "why": "The ongoing interest in the JonBenét Ramsey case, as shown by its high view count, suggests a continued fascination with true crime stories.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Killing of JonBenét Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "199747 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Patsy Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "58482 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "John Bennett Ramsey",
-     "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "55572 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 3
-   },
-   "audience": "true crime enthusiasts, general public",
-   "format": "story",
-   "hook": "Unravel the mystery behind the most searched true crime case of our time.",
-   "difficulty": 3,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "genesis-library",
-   "kind": "faceless",
-   "topic": "Library Genesis and Z-Library",
-   "why": "The rising views on Library Genesis and Z-Library indicate a growing interest in alternative sources for accessing literature and academic resources.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Library Genesis",
-     "url": "https://en.wikipedia.org/wiki/Library_Genesis",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "116417 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Z-Library",
-     "url": "https://en.wikipedia.org/wiki/Z-Library",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "56264 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "students, researchers, book lovers",
-   "format": "facts",
-   "hook": "Learn about Library Genesis and Z-Library, two platforms changing how we access books.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "duterte-sara",
-   "kind": "faceless",
-   "topic": "Sara Duterte",
-   "why": "Sara Duterte's prominence in the news and Wikipedia views suggests a significant interest in political figures and their influence.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Sara Duterte",
-     "url": "https://en.wikipedia.org/wiki/Sara_Duterte",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "86664 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Impeachment trial of Sara Duterte",
-     "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "57299 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "political enthusiasts, general public",
-   "format": "explainer",
-   "hook": "Discover the rise of Sara Duterte and her role in contemporary politics.",
-   "difficulty": 3,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "film-ramayana",
-   "kind": "faceless",
-   "topic": "Ramayana (2026 Film)",
-   "why": "The upcoming Ramayana film has sparked interest, as seen in its Wikipedia views, suggesting a curiosity about adaptations of classic stories.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Ramayana (2026 film)",
-     "url": "https://en.wikipedia.org/wiki/Ramayana_(2026_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "99511 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "film enthusiasts, cultural audiences",
-   "format": "explainer",
-   "hook": "Explore the anticipated Ramayana film and its cultural significance.",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
+   "risks": [],
    "confidence": 0.43,
-   "niche": false,
+   "niche": true,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "survivor",
-   "kind": "faceless",
-   "topic": "Survivor 51",
-   "why": "The latest season of Survivor is generating buzz, as shown by its Wikipedia views, indicating a strong fanbase for reality TV.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Survivor 51",
-     "url": "https://en.wikipedia.org/wiki/Survivor_51",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "92633 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "reality TV fans, general public",
-   "format": "reaction",
-   "hook": "Join the conversation about Survivor 51 and its most shocking moments.",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "bezos-jeff",
-   "kind": "faceless",
-   "topic": "Jeff Bezos",
-   "why": "Jeff Bezos remains a figure of interest, with high view counts indicating ongoing public fascination with his life and business ventures.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Jeff Bezos",
-     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "94883 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "business enthusiasts, general public",
-   "format": "story",
-   "hook": "Uncover the journey of Jeff Bezos and his impact on modern business.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
-   "key": "film-series-xxx",
-   "kind": "faceless",
-   "topic": "XXX Film Series",
-   "why": "The XXX film series continues to be a topic of interest, as indicated by its view count, reflecting ongoing discussions around adult entertainment.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX (film series)",
-     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-17",
-     "metric": "92911 views"
-    }
-   ],
-   "researched": "2026-12-18T21:54:36.390Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "adult film enthusiasts, general public",
-   "format": "facts",
-   "hook": "Learn about the XXX film series and its place in cinema history.",
-   "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
+   "score": 63.8
   }
  ]
 }
