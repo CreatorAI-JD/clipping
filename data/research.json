@@ -1,15 +1,15 @@
 {
- "at": "2026-12-19T11:56:40.967Z",
+ "at": "2026-12-19T16:58:23.725Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
  "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
- "investigated": 58,
+ "investigated": 56,
  "opportunities": [
   {
-   "key": "gta-linux",
+   "key": "gta-performance",
    "kind": "faceless",
-   "topic": "GTA VI on Linux",
-   "why": "GTA VI is now playable at 30 FPS on Linux, which is a significant development for gamers interested in alternative platforms.",
+   "topic": "GTA VI Performance",
+   "why": "GTA VI is now playable on Linux, which is a significant development for gamers and modders.",
    "sources": [
     {
      "source": "hackerNews",
@@ -17,7 +17,7 @@
      "url": "https://portwatch-vi.xyz/",
      "publisher": "Hacker News",
      "date": "2026-12-18T21:47:17Z",
-     "metric": "486 points"
+     "metric": "628 points"
     },
     {
      "source": "hackerNews",
@@ -25,10 +25,10 @@
      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
      "publisher": "Hacker News",
      "date": "2026-12-19T01:31:44Z",
-     "metric": "277 points"
+     "metric": "362 points"
     }
    ],
-   "researched": "2026-12-19T11:56:40.967Z",
+   "researched": "2026-12-19T16:58:23.725Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -38,13 +38,15 @@
    },
    "audience": "gamers, tech enthusiasts",
    "format": "technology",
-   "hook": "Discover how GTA VI is making waves on Linux!",
+   "hook": "GTA VI is now playable at 30 FPS on Linux!",
    "difficulty": 2,
-   "risks": [],
+   "risks": [
+    "speculation"
+   ],
    "confidence": 0.44,
    "niche": true,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 64.4
+   "score": 54.4
   }
  ]
 }
