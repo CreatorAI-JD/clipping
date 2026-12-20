@@ -1,34 +1,34 @@
 {
- "at": "2026-12-19T21:13:12.000Z",
+ "at": "2026-12-20T04:53:22.943Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 13 opportunities with citations",
- "investigated": 63,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 14 opportunities with citations",
+ "investigated": 60,
  "opportunities": [
   {
    "key": "cinematic-marvel-universe",
    "kind": "faceless",
    "topic": "Marvel Cinematic Universe",
-   "why": "The MCU continues to be a hot topic with new releases and fan discussions, as shown by the high view counts.",
+   "why": "The release of new Marvel films continues to generate interest and discussion.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Avengers: Doomsday",
      "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "1372452 views"
+     "date": "2026-12-19",
+     "metric": "1142950 views"
     },
     {
      "source": "wikipedia",
      "title": "Avengers: Secret Wars",
      "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "262411 views"
+     "date": "2026-12-19",
+     "metric": "215420 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -36,9 +36,9 @@
     ],
     "items": 2
    },
-   "audience": "superhero movie fans",
+   "audience": "Marvel fans",
    "format": "facts",
-   "hook": "Discover the most-read articles about the latest Marvel films and their impact on pop culture.",
+   "hook": "Discover the latest buzz around upcoming Marvel films.",
    "difficulty": 2,
    "risks": [
     "speculation"
@@ -52,26 +52,26 @@
    "key": "dune-film-series",
    "kind": "faceless",
    "topic": "Dune Film Series",
-   "why": "Interest in the Dune franchise is growing with new releases, reflected in the view counts.",
+   "why": "The Dune films have gained a substantial following, especially with recent releases.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Dune: Part Three",
      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "294002 views"
+     "date": "2026-12-19",
+     "metric": "329988 views"
     },
     {
      "source": "wikipedia",
      "title": "Dune: Part Two",
      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "62783 views"
+     "date": "2026-12-19",
+     "metric": "73452 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -81,7 +81,7 @@
    },
    "audience": "sci-fi fans",
    "format": "explainer",
-   "hook": "Uncover the fascinating details behind the Dune film series and its reception.",
+   "hook": "Unpack the world of Dune and its cinematic adaptations.",
    "difficulty": 2,
    "risks": [
     "speculation"
@@ -92,39 +92,47 @@
    "score": 28
   },
   {
-   "key": "cinematic-films-marvel-universe",
+   "key": "reality-trends",
    "kind": "faceless",
-   "topic": "Marvel Cinematic Universe Films",
-   "why": "The MCU's extensive filmography continues to draw attention, as indicated by the view counts.",
+   "topic": "Reality TV Trends",
+   "why": "Reality TV continues to captivate audiences, with shows like Bigg Boss leading the conversation.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "List of Marvel Cinematic Universe films",
-     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+     "title": "Bigg Boss (Tamil TV series) season 10",
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "108447 views"
+     "date": "2026-12-19",
+     "metric": "91555 views"
     },
     {
      "source": "wikipedia",
-     "title": "Marvel Cinematic Universe: Phase Six",
-     "url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+     "title": "XXX (film series)",
+     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "52205 views"
+     "date": "2026-12-19",
+     "metric": "66719 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Bigg Boss (Hindi TV series) season 20",
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "66249 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "wikipedia"
     ],
-    "items": 2
+    "items": 3
    },
-   "audience": "movie buffs",
+   "audience": "reality TV fans",
    "format": "list",
-   "hook": "Check out the most-read articles about Marvel films and their interconnected stories.",
+   "hook": "Check out the most talked-about seasons of Bigg Boss!",
    "difficulty": 2,
    "risks": [
     "speculation"
@@ -138,52 +146,44 @@
    "key": "cases-high-profile",
    "kind": "faceless",
    "topic": "High-Profile Cases",
-   "why": "These cases are trending and attract significant public interest, as evidenced by their high view counts.",
+   "why": "The killing of JonBenét Ramsey remains a highly discussed topic, attracting significant attention.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Killing of JonBenét Ramsey",
      "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "182134 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Patsy Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "52461 views"
+     "date": "2026-12-19",
+     "metric": "172326 views"
     },
     {
      "source": "wikipedia",
      "title": "Killing of Jacky Liang",
      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "52085 views"
+     "date": "2026-12-19",
+     "metric": "67282 views"
     },
     {
      "source": "wikipedia",
-     "title": "John Bennett Ramsey",
-     "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey",
+     "title": "Killing of Brian Thompson",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "50284 views"
+     "date": "2026-12-19",
+     "metric": "61868 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "wikipedia"
     ],
-    "items": 4
+    "items": 3
    },
    "audience": "true crime enthusiasts",
    "format": "story",
-   "hook": "Explore the most-read true crime cases that captivated the public's attention.",
+   "hook": "Explore the enduring mystery of JonBenét Ramsey's case.",
    "difficulty": 3,
    "risks": [
     "tragedy"
@@ -194,21 +194,21 @@
    "score": 26
   },
   {
-   "key": "bezos-jeff",
+   "key": "cinematic-films-marvel-universe",
    "kind": "faceless",
-   "topic": "Jeff Bezos",
-   "why": "As a prominent figure in business and technology, Bezos continues to attract attention, as shown by the view count.",
+   "topic": "Marvel Cinematic Universe Films",
+   "why": "The list of MCU films continues to be a popular topic among fans.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Jeff Bezos",
-     "url": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+     "title": "List of Marvel Cinematic Universe films",
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "118402 views"
+     "date": "2026-12-19",
+     "metric": "99711 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -216,174 +216,34 @@
     ],
     "items": 1
    },
-   "audience": "business and tech enthusiasts",
-   "format": "explainer",
-   "hook": "Dive into the life and impact of Jeff Bezos, one of the most influential figures of our time.",
-   "difficulty": 2,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "anya-joy-taylor",
-   "kind": "faceless",
-   "topic": "Anya Taylor-Joy",
-   "why": "As a rising star, her popularity continues to grow, reflected in the view count.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Anya Taylor-Joy",
-     "url": "https://en.wikipedia.org/wiki/Anya_Taylor-Joy",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "78060 views"
-    }
-   ],
-   "researched": "2026-12-19T21:13:12.000Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "film and television fans",
-   "format": "story",
-   "hook": "Discover the rise of Anya Taylor-Joy and her impact on modern cinema.",
-   "difficulty": 2,
+   "audience": "Marvel fans",
+   "format": "list",
+   "hook": "Check out the complete list of Marvel Cinematic Universe films!",
+   "difficulty": 1,
    "risks": [
     "speculation"
    ],
    "confidence": 0.43,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
+   "score": 25.8
   },
   {
-   "key": "2021-dune-film",
+   "key": "current-events",
    "kind": "faceless",
-   "topic": "Dune (2021 Film)",
-   "why": "The film's release has sparked ongoing discussions, as shown by the view count.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dune (2021 film)",
-     "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "76574 views"
-    }
-   ],
-   "researched": "2026-12-19T21:13:12.000Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "sci-fi film enthusiasts",
-   "format": "explainer",
-   "hook": "Unpack the themes and reception of the Dune (2021) film that captivated audiences.",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "doctor-doom",
-   "kind": "faceless",
-   "topic": "Doctor Doom",
-   "why": "As a popular character in the Marvel universe, interest in Doctor Doom is high, as shown by the view count.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Doctor Doom",
-     "url": "https://en.wikipedia.org/wiki/Doctor_Doom",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "59316 views"
-    }
-   ],
-   "researched": "2026-12-19T21:13:12.000Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "comic book fans",
-   "format": "facts",
-   "hook": "Discover the history and significance of Doctor Doom in the Marvel universe.",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "adult-film-industry",
-   "kind": "faceless",
-   "topic": "Adult Film Industry",
-   "why": "The adult film industry remains a topic of interest, as shown by the view count of related articles.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "314966 views"
-    }
-   ],
-   "researched": "2026-12-19T21:13:12.000Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "adult industry followers",
-   "format": "facts",
-   "hook": "Learn about the most-read topics in the adult film industry and their cultural significance.",
-   "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "deaths",
-   "kind": "faceless",
-   "topic": "Deaths in 2026",
-   "why": "Public interest in notable deaths is always high, as evidenced by the view count.",
+   "topic": "Current Events",
+   "why": "The topic of deaths in 2026 is timely and relevant, reflecting ongoing societal discussions.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Deaths in 2026",
      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "137205 views"
+     "date": "2026-12-19",
+     "metric": "131531 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -391,12 +251,117 @@
     ],
     "items": 1
    },
-   "audience": "general public",
-   "format": "story",
-   "hook": "Reflect on the most significant deaths of 2026 that shaped the year.",
-   "difficulty": 3,
+   "audience": "news followers",
+   "format": "facts",
+   "hook": "Stay informed about significant events of 2026.",
+   "difficulty": 2,
    "risks": [
     "tragedy"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "beverage-trends",
+   "kind": "faceless",
+   "topic": "Beverage Trends",
+   "why": "The XXXX beer has gained attention, reflecting trends in the beverage industry.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXXX (beer)",
+     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "109111 views"
+    }
+   ],
+   "researched": "2026-12-20T04:53:22.943Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "beer enthusiasts",
+   "format": "facts",
+   "hook": "Uncover the story behind XXXX beer and its popularity.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "history-photography",
+   "kind": "faceless",
+   "topic": "Photography History",
+   "why": "Ansel Adams remains a significant figure in photography, attracting ongoing interest.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Ansel Adams",
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "106699 views"
+    }
+   ],
+   "researched": "2026-12-20T04:53:22.943Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "photography enthusiasts",
+   "format": "educational",
+   "hook": "Learn about the legacy of Ansel Adams in photography.",
+   "difficulty": 2,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "cultural-phenomena",
+   "kind": "faceless",
+   "topic": "Cultural Phenomena",
+   "why": "The topic of 'Going Postal' has garnered attention, indicating a cultural relevance.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Going postal",
+     "url": "https://en.wikipedia.org/wiki/Going_postal",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "249437 views"
+    }
+   ],
+   "researched": "2026-12-20T04:53:22.943Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "cultural commentators",
+   "format": "story",
+   "hook": "Delve into the cultural implications of the term 'Going Postal.'",
+   "difficulty": 3,
+   "risks": [
+    "politics"
    ],
    "confidence": 0.44,
    "niche": false,
@@ -404,21 +369,56 @@
    "score": 22.4
   },
   {
-   "key": "luigi-mangione",
+   "key": "domain-xxx",
    "kind": "faceless",
-   "topic": "Luigi Mangione",
-   "why": "Emerging figures can create interest, as indicated by the view count.",
+   "topic": ".xxx Domain",
+   "why": "The .xxx domain has been a topic of interest, reflecting ongoing discussions about internet regulation.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "172127 views"
+    }
+   ],
+   "researched": "2026-12-20T04:53:22.943Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "internet users",
+   "format": "educational",
+   "hook": "Learn about the implications of the .xxx domain on the internet.",
+   "difficulty": 3,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "figures-notable",
+   "kind": "faceless",
+   "topic": "Notable Figures",
+   "why": "Luigi Mangione's story has captured public interest, indicating a potential for deeper exploration.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Luigi Mangione",
      "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "115920 views"
+     "date": "2026-12-19",
+     "metric": "146952 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -426,34 +426,34 @@
     ],
     "items": 1
    },
-   "audience": "pop culture followers",
+   "audience": "biography enthusiasts",
    "format": "story",
-   "hook": "Discover the story behind Luigi Mangione and why he's trending now.",
+   "hook": "Discover the life and impact of Luigi Mangione.",
    "difficulty": 3,
    "risks": [
-    "speculation"
+    "rights"
    ],
-   "confidence": 0.43,
+   "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
+   "score": 22.4
   },
   {
-   "key": "tamilrockers",
+   "key": "figures-public",
    "kind": "faceless",
-   "topic": "TamilRockers",
-   "why": "The topic of piracy and its impact on the film industry remains relevant, as indicated by the view count.",
+   "topic": "Public Figures",
+   "why": "Tabby Stoecker's rise in popularity indicates a growing interest in her story.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "TamilRockers",
-     "url": "https://en.wikipedia.org/wiki/TamilRockers",
+     "title": "Tabby Stoecker",
+     "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "98131 views"
+     "date": "2026-12-19",
+     "metric": "114911 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -461,9 +461,9 @@
     ],
     "items": 1
    },
-   "audience": "film industry followers",
-   "format": "facts",
-   "hook": "Learn about TamilRockers and its influence on the film industry and piracy discussions.",
+   "audience": "celebrity followers",
+   "format": "story",
+   "hook": "Explore the journey of rising star Tabby Stoecker.",
    "difficulty": 3,
    "risks": [
     "rights"
@@ -474,21 +474,21 @@
    "score": 21.8
   },
   {
-   "key": "elizabeth-holmes",
+   "key": "industry-music",
    "kind": "faceless",
-   "topic": "Elizabeth Holmes",
-   "why": "Holmes remains a controversial figure, generating significant public interest, as indicated by the view count.",
+   "topic": "Music Industry",
+   "why": "Delta Goodrem's continued relevance highlights ongoing interest in her career.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Elizabeth Holmes",
-     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+     "title": "Delta Goodrem",
+     "url": "https://en.wikipedia.org/wiki/Delta_Goodrem",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-18",
-     "metric": "61919 views"
+     "date": "2026-12-19",
+     "metric": "108393 views"
     }
    ],
-   "researched": "2026-12-19T21:13:12.000Z",
+   "researched": "2026-12-20T04:53:22.943Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -496,13 +496,47 @@
     ],
     "items": 1
    },
-   "audience": "business and legal drama followers",
+   "audience": "music fans",
    "format": "story",
-   "hook": "Explore the rise and fall of Elizabeth Holmes and the lessons learned from her story.",
+   "hook": "Dive into the career of Delta Goodrem and her impact on music.",
    "difficulty": 3,
    "risks": [
-    "tragedy",
-    "speculation"
+    "rights"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "crime-stories-true",
+   "kind": "faceless",
+   "topic": "True Crime Stories",
+   "why": "Bear Bachmeier's case has drawn significant public interest, making it a compelling topic.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Bear Bachmeier",
+     "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "96619 views"
+    }
+   ],
+   "researched": "2026-12-20T04:53:22.943Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "true crime enthusiasts",
+   "format": "story",
+   "hook": "Explore the controversial case of Bear Bachmeier.",
+   "difficulty": 3,
+   "risks": [
+    "tragedy"
    ],
    "confidence": 0.43,
    "niche": false,
