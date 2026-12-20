@@ -1,109 +1,15 @@
 {
- "at": "2026-12-20T17:16:34.177Z",
+ "at": "2026-12-20T21:31:22.640Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 14 opportunities with citations",
- "investigated": 63,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 15 opportunities with citations",
+ "investigated": 62,
  "opportunities": [
   {
-   "key": "popularity-reality",
+   "key": "killings-notable",
    "kind": "faceless",
-   "topic": "Reality TV Popularity",
-   "why": "Reality TV shows like Bigg Boss are gaining attention, which could be linked to the entertainment aspects of GTA.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Bigg Boss (Tamil TV series) season 10",
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "91555 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "XXX (film series)",
-     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "66719 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Bigg Boss (Hindi TV series) season 20",
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "66249 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 3
-   },
-   "audience": "reality TV fans, gamers",
-   "format": "list",
-   "hook": "Discover the most popular reality TV seasons and their unexpected parallels with GTA's chaotic world.",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "cinematic-marvel-universe",
-   "kind": "faceless",
-   "topic": "Marvel Cinematic Universe",
-   "why": "The MCU is a cultural phenomenon, and its connections to gaming can be explored, especially with the anticipation of new releases.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "1142950 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "215420 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "MCU fans, gamers",
-   "format": "explainer",
-   "hook": "Uncover the latest MCU films and how they influence gaming narratives like those in GTA.",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "cases-high-profile",
-   "kind": "faceless",
-   "topic": "High-Profile Cases",
-   "why": "These cases are currently trending and attract significant public interest, making them relevant for discussions or comparisons with in-game scenarios.",
+   "topic": "Notable Killings",
+   "why": "These events have garnered significant public interest, as seen in their high view counts on Wikipedia.",
    "sources": [
     {
      "source": "wikipedia",
@@ -130,7 +36,7 @@
      "metric": "61868 views"
     }
    ],
-   "researched": "2026-12-20T17:16:34.177Z",
+   "researched": "2026-12-20T21:31:22.640Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -138,12 +44,106 @@
     ],
     "items": 3
    },
-   "audience": "true crime enthusiasts, gamers",
-   "format": "story",
-   "hook": "Explore the most-read true crime cases of the year and their connections to gaming narratives.",
-   "difficulty": 3,
+   "audience": "general public",
+   "format": "facts",
+   "hook": "Discover the most talked-about killings that captured public attention.",
+   "difficulty": 2,
    "risks": [
     "tragedy"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "popular-series",
+   "kind": "faceless",
+   "topic": "Popular TV Series",
+   "why": "Reality shows like Bigg Boss continue to attract large audiences, indicating a strong interest in entertainment content.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Bigg Boss (Tamil TV series) season 10",
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "91555 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "XXX (film series)",
+     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "66719 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Bigg Boss (Hindi TV series) season 20",
+     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "66249 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 3
+   },
+   "audience": "TV show fans",
+   "format": "list",
+   "hook": "Explore the most popular seasons of Bigg Boss that viewers can't stop talking about!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "marvel-movies-upcoming",
+   "kind": "faceless",
+   "topic": "Upcoming Marvel Movies",
+   "why": "The anticipation for Marvel films is high, as evidenced by their view counts, making them a hot topic.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "1142950 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "215420 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "Marvel fans",
+   "format": "explainer",
+   "hook": "Get the latest scoop on the most anticipated Marvel movies coming soon!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
    ],
    "confidence": 0.5,
    "niche": false,
@@ -151,10 +151,10 @@
    "score": 26
   },
   {
-   "key": "dune-franchise",
+   "key": "dune-film-series",
    "kind": "faceless",
-   "topic": "Dune Franchise",
-   "why": "The Dune films are gaining traction and can be compared to the expansive worlds in GTA.",
+   "topic": "Dune Film Series",
+   "why": "The Dune films have sparked considerable interest, reflected in their Wikipedia view counts.",
    "sources": [
     {
      "source": "wikipedia",
@@ -173,7 +173,7 @@
      "metric": "73452 views"
     }
    ],
-   "researched": "2026-12-20T17:16:34.177Z",
+   "researched": "2026-12-20T21:31:22.640Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -181,9 +181,9 @@
     ],
     "items": 2
    },
-   "audience": "sci-fi fans, gamers",
-   "format": "explainer",
-   "hook": "Dive into the Dune universe and its parallels with the immersive worlds of GTA.",
+   "audience": "sci-fi enthusiasts",
+   "format": "story",
+   "hook": "Dive into the fascinating world of Dune and its cinematic journey!",
    "difficulty": 3,
    "risks": [
     "speculation"
@@ -194,45 +194,10 @@
    "score": 26
   },
   {
-   "key": "beverage-trends",
+   "key": "cultural-phenomena",
    "kind": "faceless",
-   "topic": "Beverage Trends",
-   "why": "The XXXX beer's popularity can be tied to social aspects of gaming culture, especially in multiplayer settings.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXXX (beer)",
-     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "109111 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, beverage enthusiasts",
-   "format": "list",
-   "hook": "Check out the most popular beverages among gamers and their role in gaming culture.",
-   "difficulty": 1,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 25.8
-  },
-  {
-   "key": "cultural-references",
-   "kind": "faceless",
-   "topic": "Cultural References",
-   "why": "The concept of 'going postal' is a cultural reference that can be linked to themes in GTA.",
+   "topic": "Cultural Phenomena",
+   "why": "The topic of 'Going Postal' has intrigued many, as shown by its view count.",
    "sources": [
     {
      "source": "wikipedia",
@@ -243,7 +208,7 @@
      "metric": "249437 views"
     }
    ],
-   "researched": "2026-12-20T17:16:34.177Z",
+   "researched": "2026-12-20T21:31:22.640Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -251,9 +216,9 @@
     ],
     "items": 1
    },
-   "audience": "cultural critics, gamers",
-   "format": "story",
-   "hook": "Explore the origins of the phrase 'going postal' and its relevance in gaming culture.",
+   "audience": "general public",
+   "format": "facts",
+   "hook": "Uncover the cultural significance behind the term 'Going Postal'.",
    "difficulty": 2,
    "risks": [
     "tragedy"
@@ -264,115 +229,10 @@
    "score": 24.4
   },
   {
-   "key": "internet-phenomena",
+   "key": "domain-xxx",
    "kind": "faceless",
-   "topic": "Internet Phenomena",
-   "why": "Tabby Stoecker's rise in popularity can be linked to the influence of social media on gaming culture.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Tabby Stoecker",
-     "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "114911 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "social media users, gamers",
-   "format": "explainer",
-   "hook": "Explore the rise of internet personalities and their impact on gaming communities.",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "celebrity-culture",
-   "kind": "faceless",
-   "topic": "Celebrity Culture",
-   "why": "Delta Goodrem's popularity can be explored in relation to celebrity appearances in games like GTA.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Delta Goodrem",
-     "url": "https://en.wikipedia.org/wiki/Delta_Goodrem",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "108393 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "celebrity followers, gamers",
-   "format": "story",
-   "hook": "Discover how celebrities like Delta Goodrem influence gaming culture and narratives.",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "film-industry-trends",
-   "kind": "faceless",
-   "topic": "Film Industry Trends",
-   "why": "The list of Marvel films can be tied to the cinematic storytelling in games like GTA.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "List of Marvel Cinematic Universe films",
-     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "99711 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "film buffs, gamers",
-   "format": "list",
-   "hook": "Discover the latest Marvel films and their impact on storytelling in video games.",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "adult-entertainment-industry",
-   "kind": "faceless",
-   "topic": "Adult Entertainment Industry",
-   "why": "The .xxx domain and its implications can be discussed in relation to the adult themes present in GTA.",
+   "topic": ".xxx Domain",
+   "why": "The .xxx domain has been a topic of interest, as indicated by its Wikipedia views.",
    "sources": [
     {
      "source": "wikipedia",
@@ -383,7 +243,7 @@
      "metric": "172127 views"
     }
    ],
-   "researched": "2026-12-20T17:16:34.177Z",
+   "researched": "2026-12-20T21:31:22.640Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -391,128 +251,23 @@
     ],
     "items": 1
    },
-   "audience": "adult industry observers, gamers",
-   "format": "explainer",
-   "hook": "Learn about the .xxx domain and its connections to adult themes in video games like GTA.",
-   "difficulty": 3,
+   "audience": "internet users",
+   "format": "educational",
+   "hook": "Learn about the controversial .xxx domain and its impact on the web!",
+   "difficulty": 2,
    "risks": [
-    "rights"
+    "politics"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 24.4
   },
   {
-   "key": "figures-notable",
+   "key": "deaths",
    "kind": "faceless",
-   "topic": "Notable Figures",
-   "why": "Luigi Mangione's story could be tied to themes of crime and notoriety in GTA.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Luigi Mangione",
-     "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "146952 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "true crime enthusiasts, gamers",
-   "format": "story",
-   "hook": "Discover the life of Luigi Mangione and its connections to the criminal underworld in gaming.",
-   "difficulty": 3,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "art-photography",
-   "kind": "faceless",
-   "topic": "Photography and Art",
-   "why": "Ansel Adams' legacy can be discussed in relation to the visual artistry in gaming.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Ansel Adams",
-     "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "106699 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "art enthusiasts, gamers",
-   "format": "explainer",
-   "hook": "Explore the artistic influences of Ansel Adams and their parallels in video game design.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
-   "key": "crime-stories-true",
-   "kind": "faceless",
-   "topic": "True Crime Stories",
-   "why": "Bear Bachmeier's story can be linked to themes of justice and morality in gaming.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Bear Bachmeier",
-     "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "96619 views"
-    }
-   ],
-   "researched": "2026-12-20T17:16:34.177Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "true crime enthusiasts, gamers",
-   "format": "story",
-   "hook": "Uncover the true crime story of Bear Bachmeier and its connections to gaming morality.",
-   "difficulty": 3,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
-   "key": "current-events",
-   "kind": "faceless",
-   "topic": "Current Events",
-   "why": "The deaths in 2026 can be a sensitive topic but can be tied to the consequences of crime in GTA.",
+   "topic": "Deaths in 2026",
+   "why": "The topic of notable deaths is always of public interest, as shown by its high view count.",
    "sources": [
     {
      "source": "wikipedia",
@@ -523,7 +278,7 @@
      "metric": "131531 views"
     }
    ],
-   "researched": "2026-12-20T17:16:34.177Z",
+   "researched": "2026-12-20T21:31:22.640Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -531,17 +286,297 @@
     ],
     "items": 1
    },
-   "audience": "news followers, gamers",
-   "format": "story",
-   "hook": "Reflect on the significant deaths of 2026 and their impact on gaming narratives.",
-   "difficulty": 4,
+   "audience": "general public",
+   "format": "facts",
+   "hook": "Reflect on the notable figures we've lost in 2026 and their legacies.",
+   "difficulty": 2,
    "risks": [
     "tragedy"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20.4
+   "score": 24.4
+  },
+  {
+   "key": "beer-xxxx",
+   "kind": "faceless",
+   "topic": "XXXX Beer",
+   "why": "The interest in XXXX beer suggests a cultural or historical angle worth exploring.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXXX (beer)",
+     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "109111 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "beer enthusiasts",
+   "format": "educational",
+   "hook": "Explore the history and popularity of XXXX beer in the beverage world!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "cinematic-marvel-universe",
+   "kind": "faceless",
+   "topic": "Marvel Cinematic Universe",
+   "why": "The list of MCU films is a popular topic, reflecting ongoing interest in the franchise.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "List of Marvel Cinematic Universe films",
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "99711 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Marvel fans",
+   "format": "list",
+   "hook": "Check out the complete list of Marvel Cinematic Universe films and their impact!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "luigi-mangione",
+   "kind": "faceless",
+   "topic": "Luigi Mangione",
+   "why": "The interest in Luigi Mangione suggests a compelling story or fact set.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Luigi Mangione",
+     "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "146952 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "general public",
+   "format": "story",
+   "hook": "Discover the intriguing life of Luigi Mangione and why he's trending!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "stoecker-tabby",
+   "kind": "faceless",
+   "topic": "Tabby Stoecker",
+   "why": "The rising interest in Tabby Stoecker indicates a story worth exploring.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Tabby Stoecker",
+     "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "114911 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "general public",
+   "format": "story",
+   "hook": "Unravel the story behind Tabby Stoecker and her rise to fame!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "delta-goodrem",
+   "kind": "faceless",
+   "topic": "Delta Goodrem",
+   "why": "Delta Goodrem's popularity is reflected in her Wikipedia views, indicating a strong following.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Delta Goodrem",
+     "url": "https://en.wikipedia.org/wiki/Delta_Goodrem",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "108393 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "music fans",
+   "format": "story",
+   "hook": "Discover the journey of Delta Goodrem and her impact on the music industry!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "adams-ansel",
+   "kind": "faceless",
+   "topic": "Ansel Adams",
+   "why": "The enduring interest in Ansel Adams highlights his significance in photography.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Ansel Adams",
+     "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "106699 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "photography enthusiasts",
+   "format": "educational",
+   "hook": "Learn about the life and legacy of legendary photographer Ansel Adams!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "bachmeier-bear",
+   "kind": "faceless",
+   "topic": "Bear Bachmeier",
+   "why": "The story of Bear Bachmeier has captured public interest, indicating a compelling narrative.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Bear Bachmeier",
+     "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "96619 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "general public",
+   "format": "story",
+   "hook": "Explore the gripping story of Bear Bachmeier and the events that shaped his life!",
+   "difficulty": 3,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "cannon-nick",
+   "kind": "faceless",
+   "topic": "Nick Cannon",
+   "why": "Nick Cannon's prominence in entertainment makes him a relevant topic for audiences.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Nick Cannon",
+     "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-19",
+     "metric": "93551 views"
+    }
+   ],
+   "researched": "2026-12-20T21:31:22.640Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "entertainment fans",
+   "format": "story",
+   "hook": "Discover the multifaceted career of Nick Cannon and his contributions to entertainment!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
   }
  ]
 }
