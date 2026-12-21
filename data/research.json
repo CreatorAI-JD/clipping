@@ -1,582 +1,429 @@
 {
- "at": "2026-12-20T21:31:22.640Z",
+ "at": "2026-12-21T05:28:43.441Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 15 opportunities with citations",
- "investigated": 62,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 12 opportunities with citations",
+ "investigated": 28,
  "opportunities": [
   {
-   "key": "killings-notable",
+   "key": "2099-lode-runner",
    "kind": "faceless",
-   "topic": "Notable Killings",
-   "why": "These events have garnered significant public interest, as seen in their high view counts on Wikipedia.",
+   "topic": "Lode Runner 2099",
+   "why": "The game features online vs/coop play, which is a trending topic in gaming.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Killing of JonBenét Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "172326 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Killing of Jacky Liang",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Liang",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "67282 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Killing of Brian Thompson",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_Brian_Thompson",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "61868 views"
+     "source": "hackerNews",
+     "title": "Lode Runner 2099 (now with online vs/coop play)",
+     "url": "https://loderunner2099.techpique.com",
+     "publisher": "Hacker News",
+     "date": "2026-12-20T17:41:43Z",
+     "metric": "87 points"
     }
    ],
-   "researched": "2026-12-20T21:31:22.640Z",
+   "researched": "2026-12-21T05:28:43.441Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
-    "items": 3
+    "items": 1
    },
-   "audience": "general public",
-   "format": "facts",
-   "hook": "Discover the most talked-about killings that captured public attention.",
-   "difficulty": 2,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "popular-series",
-   "kind": "faceless",
-   "topic": "Popular TV Series",
-   "why": "Reality shows like Bigg Boss continue to attract large audiences, indicating a strong interest in entertainment content.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Bigg Boss (Tamil TV series) season 10",
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Tamil_TV_series)_season_10",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "91555 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "XXX (film series)",
-     "url": "https://en.wikipedia.org/wiki/XXX_(film_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "66719 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Bigg Boss (Hindi TV series) season 20",
-     "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "66249 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 3
-   },
-   "audience": "TV show fans",
-   "format": "list",
-   "hook": "Explore the most popular seasons of Bigg Boss that viewers can't stop talking about!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "marvel-movies-upcoming",
-   "kind": "faceless",
-   "topic": "Upcoming Marvel Movies",
-   "why": "The anticipation for Marvel films is high, as evidenced by their view counts, making them a hot topic.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "1142950 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "215420 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "Marvel fans",
-   "format": "explainer",
-   "hook": "Get the latest scoop on the most anticipated Marvel movies coming soon!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "dune-film-series",
-   "kind": "faceless",
-   "topic": "Dune Film Series",
-   "why": "The Dune films have sparked considerable interest, reflected in their Wikipedia view counts.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Three",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "329988 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Two",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "73452 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "sci-fi enthusiasts",
+   "audience": "gamers",
    "format": "story",
-   "hook": "Dive into the fascinating world of Dune and its cinematic journey!",
+   "hook": "Discover the new features of Lode Runner 2099 that are changing the way we play!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.38,
+   "niche": true,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 60.8
+  },
+  {
+   "key": "40c3-schedule",
+   "kind": "faceless",
+   "topic": "40C3 Schedule",
+   "why": "Events like 40C3 can influence gaming communities and trends, relevant for GTA Online.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "40C3 – Schedule Calendar",
+     "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+     "publisher": "Hacker News",
+     "date": "2026-12-20T10:20:00Z",
+     "metric": "235 points"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, event attendees",
+   "format": "list",
+   "hook": "What can we expect from the upcoming 40C3 event in the gaming world?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 31.4
+  },
+  {
+   "key": "feeds-gaming",
+   "kind": "faceless",
+   "topic": "Live Feeds and Gaming",
+   "why": "Live feeds can enhance gaming experiences, relevant for streamers and GTA Online.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "I got a live feed of everyone's Gemini chat titles",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+     "publisher": "Hacker News",
+     "date": "2026-12-20T19:52:05Z",
+     "metric": "594 points"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "streamers, gamers",
+   "format": "technology",
+   "hook": "Explore how live feeds are changing the gaming landscape!",
    "difficulty": 3,
+   "risks": [],
+   "confidence": 0.4,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 30
+  },
+  {
+   "key": "gaming-topics-trending",
+   "kind": "faceless",
+   "topic": "Trending Topics in Gaming",
+   "why": "Understanding trending topics can help predict what gamers are interested in, including GTA 6.",
+   "sources": [
+    {
+     "source": "googleTrends",
+     "title": "pike",
+     "url": "https://www.newsnationnow.com/crime/christa-pike-sister-injuries-botched-execution-nerve-damage/",
+     "publisher": "NewsNation",
+     "date": "Sun, 20 Dec 2026 21:10:00 -0800",
+     "metric": "200+"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "googleTrends"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, content creators",
+   "format": "facts",
+   "hook": "What are the hottest topics in gaming right now?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.36,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 29.6
+  },
+  {
+   "key": "nfl-odds-playoff",
+   "kind": "faceless",
+   "topic": "NFL Playoff Odds",
+   "why": "The intersection of sports and gaming, especially with sports-themed games, is a popular topic.",
+   "sources": [
+    {
+     "source": "googleTrends",
+     "title": "nfl playoff odds",
+     "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+     "publisher": "ESPN",
+     "date": "Sun, 20 Dec 2026 20:50:00 -0800",
+     "metric": "10000+"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "googleTrends"
+    ],
+    "items": 1
+   },
+   "audience": "sports gamers",
+   "format": "reaction",
+   "hook": "How do NFL playoff odds influence sports gaming?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.36,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 29.6
+  },
+  {
+   "key": "gaming-outages-power",
+   "kind": "faceless",
+   "topic": "Power Outages and Gaming",
+   "why": "Understanding external factors like power outages can affect gaming experiences, especially online.",
+   "sources": [
+    {
+     "source": "googleTrends",
+     "title": "pge power outage",
+     "url": "https://www.nbcbayarea.com/news/local/power-outage-san-francisco-pge/4193824/",
+     "publisher": "NBC Bay Area",
+     "date": "Sun, 20 Dec 2026 21:10:00 -0800",
+     "metric": "200+"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "googleTrends"
+    ],
+    "items": 1
+   },
+   "audience": "gamers",
+   "format": "facts",
+   "hook": "How do power outages impact online gaming experiences?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.36,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 29.6
+  },
+  {
+   "key": "predictions",
+   "kind": "faceless",
+   "topic": "Predictions for 2027",
+   "why": "Engaging with community predictions can spark discussions about future gaming trends, including GTA 6.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Ask HN: What are your predictions for 2027?",
+     "url": "https://news.ycombinator.com/item?id=50977627",
+     "publisher": "Hacker News",
+     "date": "2026-12-20T15:06:01Z",
+     "metric": "451 points"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, futurists",
+   "format": "list",
+   "hook": "What do gamers think will happen in 2027?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 29.4
+  },
+  {
+   "key": "architecture-mistral",
+   "kind": "faceless",
+   "topic": "Mistral 5 Architecture",
+   "why": "New architectures can influence game development and performance, relevant for future GTA titles.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Mistral 5 Architecture Notes",
+     "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+     "publisher": "Hacker News",
+     "date": "2026-12-18T14:51:24Z",
+     "metric": "393 points"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "developers, gamers",
+   "format": "technology",
+   "hook": "What is the Mistral 5 architecture and how could it impact gaming?",
+   "difficulty": 4,
+   "risks": [],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 27.4
+  },
+  {
+   "key": "anthropic-trends",
+   "kind": "faceless",
+   "topic": "Anthropic and AI Trends",
+   "why": "The ongoing discussions about AI and its implications can relate to gaming AI developments.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Block Anthropic traffic from your websites",
+     "url": "https://github.com/LEXUGE/robotic",
+     "publisher": "Hacker News",
+     "date": "2026-12-20T12:37:23Z",
+     "metric": "1485 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Goodbye, Anthropic",
+     "url": "https://verne.sh/goodbye-anthropic/",
+     "publisher": "Hacker News",
+     "date": "2026-12-20T23:50:36Z",
+     "metric": "805 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Anthropic to block Claude from being used to pretrain new AI models",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+     "publisher": "Hacker News",
+     "date": "2026-12-21T01:30:52Z",
+     "metric": "278 points"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 3
+   },
+   "audience": "tech enthusiasts, gamers",
+   "format": "explainer",
+   "hook": "How AI developments are influencing the future of gaming.",
+   "difficulty": 4,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.5,
+   "confidence": 0.49,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
+   "score": 23.4
   },
   {
-   "key": "cultural-phenomena",
+   "key": "hacks-increase",
    "kind": "faceless",
-   "topic": "Cultural Phenomena",
-   "why": "The topic of 'Going Postal' has intrigued many, as shown by its view count.",
+   "topic": "Increase in Hacks",
+   "why": "The exponential rise in hacks could impact online gaming security, relevant for GTA Online.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Going postal",
-     "url": "https://en.wikipedia.org/wiki/Going_postal",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "249437 views"
+     "source": "hackerNews",
+     "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+     "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+     "publisher": "Hacker News",
+     "date": "2026-12-20T23:18:37Z",
+     "metric": "158 points"
     }
    ],
-   "researched": "2026-12-20T21:31:22.640Z",
+   "researched": "2026-12-21T05:28:43.441Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
     "items": 1
    },
-   "audience": "general public",
-   "format": "facts",
-   "hook": "Uncover the cultural significance behind the term 'Going Postal'.",
-   "difficulty": 2,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "domain-xxx",
-   "kind": "faceless",
-   "topic": ".xxx Domain",
-   "why": "The .xxx domain has been a topic of interest, as indicated by its Wikipedia views.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "172127 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "internet users",
+   "audience": "gamers, security experts",
    "format": "educational",
-   "hook": "Learn about the controversial .xxx domain and its impact on the web!",
-   "difficulty": 2,
+   "hook": "Learn about the alarming rise in hacks and what it means for online gaming.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.39,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 19.4
+  },
+  {
+   "key": "backlash-developer",
+   "kind": "faceless",
+   "topic": "Developer Backlash",
+   "why": "Understanding developer sentiments can provide insights into the gaming industry, including GTA.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Anthropic's developer backlash has officially broken a GitHub record",
+     "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+     "publisher": "Hacker News",
+     "date": "2026-12-21T00:50:08Z",
+     "metric": "355 points"
+    }
+   ],
+   "researched": "2026-12-21T05:28:43.441Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, developers",
+   "format": "story",
+   "hook": "What does the developer backlash mean for the future of gaming?",
+   "difficulty": 3,
    "risks": [
     "politics"
    ],
-   "confidence": 0.44,
+   "confidence": 0.39,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
+   "score": 19.4
   },
   {
-   "key": "deaths",
+   "key": "gaming-guardrails",
    "kind": "faceless",
-   "topic": "Deaths in 2026",
-   "why": "The topic of notable deaths is always of public interest, as shown by its high view count.",
+   "topic": "AI Guardrails in Gaming",
+   "why": "The discussion around AI in gaming is crucial as it relates to game design and player interactions.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Deaths in 2026",
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "131531 views"
+     "source": "hackerNews",
+     "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+     "publisher": "Hacker News",
+     "date": "2026-12-21T00:41:17Z",
+     "metric": "386 points"
     }
    ],
-   "researched": "2026-12-20T21:31:22.640Z",
+   "researched": "2026-12-21T05:28:43.441Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
     "items": 1
    },
-   "audience": "general public",
-   "format": "facts",
-   "hook": "Reflect on the notable figures we've lost in 2026 and their legacies.",
-   "difficulty": 2,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "beer-xxxx",
-   "kind": "faceless",
-   "topic": "XXXX Beer",
-   "why": "The interest in XXXX beer suggests a cultural or historical angle worth exploring.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXXX (beer)",
-     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "109111 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "beer enthusiasts",
-   "format": "educational",
-   "hook": "Explore the history and popularity of XXXX beer in the beverage world!",
-   "difficulty": 2,
+   "audience": "gamers, developers",
+   "format": "explainer",
+   "hook": "How are AI guardrails shaping the future of gaming?",
+   "difficulty": 4,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.43,
+   "confidence": 0.39,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "cinematic-marvel-universe",
-   "kind": "faceless",
-   "topic": "Marvel Cinematic Universe",
-   "why": "The list of MCU films is a popular topic, reflecting ongoing interest in the franchise.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "List of Marvel Cinematic Universe films",
-     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "99711 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Marvel fans",
-   "format": "list",
-   "hook": "Check out the complete list of Marvel Cinematic Universe films and their impact!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "luigi-mangione",
-   "kind": "faceless",
-   "topic": "Luigi Mangione",
-   "why": "The interest in Luigi Mangione suggests a compelling story or fact set.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Luigi Mangione",
-     "url": "https://en.wikipedia.org/wiki/Luigi_Mangione",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "146952 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "general public",
-   "format": "story",
-   "hook": "Discover the intriguing life of Luigi Mangione and why he's trending!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "stoecker-tabby",
-   "kind": "faceless",
-   "topic": "Tabby Stoecker",
-   "why": "The rising interest in Tabby Stoecker indicates a story worth exploring.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Tabby Stoecker",
-     "url": "https://en.wikipedia.org/wiki/Tabby_Stoecker",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "114911 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "general public",
-   "format": "story",
-   "hook": "Unravel the story behind Tabby Stoecker and her rise to fame!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
-   "key": "delta-goodrem",
-   "kind": "faceless",
-   "topic": "Delta Goodrem",
-   "why": "Delta Goodrem's popularity is reflected in her Wikipedia views, indicating a strong following.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Delta Goodrem",
-     "url": "https://en.wikipedia.org/wiki/Delta_Goodrem",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "108393 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "music fans",
-   "format": "story",
-   "hook": "Discover the journey of Delta Goodrem and her impact on the music industry!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
-   "key": "adams-ansel",
-   "kind": "faceless",
-   "topic": "Ansel Adams",
-   "why": "The enduring interest in Ansel Adams highlights his significance in photography.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Ansel Adams",
-     "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "106699 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "photography enthusiasts",
-   "format": "educational",
-   "hook": "Learn about the life and legacy of legendary photographer Ansel Adams!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
-   "key": "bachmeier-bear",
-   "kind": "faceless",
-   "topic": "Bear Bachmeier",
-   "why": "The story of Bear Bachmeier has captured public interest, indicating a compelling narrative.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Bear Bachmeier",
-     "url": "https://en.wikipedia.org/wiki/Bear_Bachmeier",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "96619 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "general public",
-   "format": "story",
-   "hook": "Explore the gripping story of Bear Bachmeier and the events that shaped his life!",
-   "difficulty": 3,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
-   "key": "cannon-nick",
-   "kind": "faceless",
-   "topic": "Nick Cannon",
-   "why": "Nick Cannon's prominence in entertainment makes him a relevant topic for audiences.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Nick Cannon",
-     "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-19",
-     "metric": "93551 views"
-    }
-   ],
-   "researched": "2026-12-20T21:31:22.640Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "entertainment fans",
-   "format": "story",
-   "hook": "Discover the multifaceted career of Nick Cannon and his contributions to entertainment!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
+   "score": 17.4
   }
  ]
 }
