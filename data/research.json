@@ -1,15 +1,99 @@
 {
- "at": "2026-12-23T13:39:32.395Z",
+ "at": "2026-12-23T22:52:37.483Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 14 opportunities with citations",
+ "analyst": "AI analyst (gpt-4o-mini) wrote 12 opportunities with citations",
  "investigated": 66,
  "opportunities": [
   {
-   "key": "avengers-doomsday",
+   "key": "gta-online",
    "kind": "faceless",
-   "topic": "Avengers: Doomsday",
-   "why": "This topic is trending with high views, indicating strong public interest.",
+   "topic": "GTA Online",
+   "why": "GTA Online continues to engage players, making it relevant for discussions and content.",
+   "sources": [
+    {
+     "source": "googleTrends",
+     "title": "liberty football",
+     "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/23/frisco-bowl-location-new-mexico-liberty-football-ford-center-at-the-star/93353585007/",
+     "publisher": "USA Today",
+     "date": "Wed, 23 Dec 2026 14:20:00 -0800",
+     "metric": "200+"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Tommy DeVito (American football)",
+     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "241253 views"
+    }
+   ],
+   "researched": "2026-12-23T22:52:37.483Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "googleTrends",
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "GTA Online players, streamers",
+   "format": "reaction",
+   "hook": "Join the conversation about the latest trends in GTA Online!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.69,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 49.4
+  },
+  {
+   "key": "gta",
+   "kind": "faceless",
+   "topic": "GTA 6",
+   "why": "The anticipation for GTA 6 is high, as evidenced by the popularity of related content.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Anna's Archive",
+     "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "51456 views"
+    },
+    {
+     "source": "hackerNews",
+     "title": "The UK Web Archive: continuing our work behind the scenes",
+     "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+     "publisher": "Hacker News",
+     "date": "2026-12-23T12:33:51Z",
+     "metric": "113 points"
+    }
+   ],
+   "researched": "2026-12-23T22:52:37.483Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "wikipedia",
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "GTA fans, gamers",
+   "format": "explainer",
+   "hook": "Discover what makes GTA 6 one of the most anticipated games!",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.71,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 48.6
+  },
+  {
+   "key": "gta-streamers",
+   "kind": "faceless",
+   "topic": "GTA Streamers",
+   "why": "Streamers are a significant part of the GTA community, influencing gameplay and trends.",
    "sources": [
     {
      "source": "wikipedia",
@@ -28,7 +112,7 @@
      "metric": "121020 views"
     }
    ],
-   "researched": "2026-12-23T13:39:32.395Z",
+   "researched": "2026-12-23T22:52:37.483Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -36,23 +120,87 @@
     ],
     "items": 2
    },
-   "audience": "Marvel fans, gamers, and movie enthusiasts",
-   "format": "reaction",
-   "hook": "Explore the buzz around Avengers: Doomsday and its impact on pop culture!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
+   "audience": "GTA fans, streaming community",
+   "format": "story",
+   "hook": "Explore how streamers are shaping the future of GTA gameplay!",
+   "difficulty": 3,
+   "risks": [],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
+   "score": 36
   },
   {
-   "key": "dune-part-three",
+   "key": "gta-online-updates",
    "kind": "faceless",
-   "topic": "Dune: Part Three",
-   "why": "The sequel's anticipation is generating significant interest, as shown by its view count.",
+   "topic": "GTA Online Updates",
+   "why": "Regular updates keep the game fresh and players engaged.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "The Legend of Zelda (film)",
+     "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "183252 views"
+    }
+   ],
+   "researched": "2026-12-23T22:52:37.483Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA Online players",
+   "format": "list",
+   "hook": "Check out the latest updates in GTA Online!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "date-gta-release",
+   "kind": "faceless",
+   "topic": "GTA 6 Release Date",
+   "why": "The release date is a hot topic among fans eagerly awaiting the game.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXX: Return of Xander Cage",
+     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "138081 views"
+    }
+   ],
+   "researched": "2026-12-23T22:52:37.483Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA enthusiasts",
+   "format": "facts",
+   "hook": "When can we expect GTA 6 to hit the shelves?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "features-gta",
+   "kind": "faceless",
+   "topic": "GTA 6 Features",
+   "why": "As new features are revealed, fans are eager to learn more about what to expect.",
    "sources": [
     {
      "source": "wikipedia",
@@ -71,7 +219,7 @@
      "metric": "56139 views"
     }
    ],
-   "researched": "2026-12-23T13:39:32.395Z",
+   "researched": "2026-12-23T22:52:37.483Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -79,34 +227,32 @@
     ],
     "items": 2
    },
-   "audience": "Sci-fi fans and moviegoers",
-   "format": "story",
-   "hook": "Dive into the excitement surrounding Dune: Part Three and what it means for the franchise!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
+   "audience": "GTA enthusiasts, gamers",
+   "format": "facts",
+   "hook": "Uncover the exciting features coming to GTA 6!",
+   "difficulty": 4,
+   "risks": [],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
+   "score": 34
   },
   {
-   "key": "american-devito-football-tommy",
+   "key": "community-gta-online",
    "kind": "faceless",
-   "topic": "Tommy DeVito (American football)",
-   "why": "High view count suggests a growing interest in sports personalities.",
+   "topic": "GTA Online Community",
+   "why": "The community aspect of GTA Online is vital for player engagement.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Tommy DeVito (American football)",
-     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+     "title": "Rav Wilding",
+     "url": "https://en.wikipedia.org/wiki/Rav_Wilding",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-22",
-     "metric": "241253 views"
+     "metric": "121790 views"
     }
    ],
-   "researched": "2026-12-23T13:39:32.395Z",
+   "researched": "2026-12-23T22:52:37.483Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -114,268 +260,21 @@
     ],
     "items": 1
    },
-   "audience": "Sports fans",
-   "format": "educational",
-   "hook": "Uncover the life and career of Tommy DeVito, a rising star in American football!",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "frankie-valli",
-   "kind": "faceless",
-   "topic": "Frankie Valli",
-   "why": "The interest in this music icon suggests a resurgence in classic music appreciation.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Frankie Valli",
-     "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "186284 views"
-    }
-   ],
-   "researched": "2026-12-23T13:39:32.395Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Music lovers and nostalgia seekers",
+   "audience": "GTA Online players",
    "format": "story",
-   "hook": "Discover the timeless appeal of Frankie Valli and his music legacy!",
+   "hook": "Discover the vibrant community behind GTA Online!",
    "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "portnow-richard",
-   "kind": "faceless",
-   "topic": "Richard Portnow",
-   "why": "The rising interest in this actor suggests a potential for deeper exploration of his work.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Richard Portnow",
-     "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "158334 views"
-    }
-   ],
-   "researched": "2026-12-23T13:39:32.395Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Film and television enthusiasts",
-   "format": "educational",
-   "hook": "Learn about Richard Portnow's contributions to film and television!",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "cage-return-xander-xxx",
-   "kind": "faceless",
-   "topic": "XXX: Return of Xander Cage",
-   "why": "The film's popularity suggests a continued interest in action franchises.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: Return of Xander Cage",
-     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "138081 views"
-    }
-   ],
-   "researched": "2026-12-23T13:39:32.395Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Action movie fans",
-   "format": "reaction",
-   "hook": "What makes XXX: Return of Xander Cage a standout in action cinema?",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "beer-xxxx",
-   "kind": "faceless",
-   "topic": "XXXX (beer)",
-   "why": "The topic's view count indicates a curiosity about craft beers and brewing.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXXX (beer)",
-     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "121973 views"
-    }
-   ],
-   "researched": "2026-12-23T13:39:32.395Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Beer enthusiasts and casual drinkers",
-   "format": "explainer",
-   "hook": "Discover the story behind XXXX beer and its place in brewing history!",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
+   "risks": [],
    "confidence": 0.43,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
+   "score": 33.8
   },
   {
-   "key": "cannon-nick",
+   "key": "gta-lore",
    "kind": "faceless",
-   "topic": "Nick Cannon",
-   "why": "The rising interest in Nick Cannon suggests a potential for exploring his multifaceted career.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Killing of JonBenét Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "108367 views"
-    }
-   ],
-   "researched": "2026-12-23T13:39:32.395Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Entertainment fans",
-   "format": "educational",
-   "hook": "Uncover the diverse career of Nick Cannon and his influence in entertainment!",
-   "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "state-union-xxx",
-   "kind": "faceless",
-   "topic": "XXX: State of the Union",
-   "why": "The film's popularity suggests a continued interest in political action films.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "PMSF",
-     "url": "https://en.wikipedia.org/wiki/PMSF",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "98887 views"
-    }
-   ],
-   "researched": "2026-12-23T13:39:32.395Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Action movie fans",
-   "format": "reaction",
-   "hook": "What makes XXX: State of the Union relevant in today's political landscape?",
-   "difficulty": 2,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "championship-darts-pdc-world",
-   "kind": "faceless",
-   "topic": "2027 PDC World Darts Championship",
-   "why": "The upcoming event is generating buzz among sports fans.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: State of the Union",
-     "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "96493 views"
-    }
-   ],
-   "researched": "2026-12-23T13:39:32.395Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Sports enthusiasts",
-   "format": "list",
-   "hook": "Get ready for the 2027 PDC World Darts Championship and what to expect!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "xxx",
-   "kind": "faceless",
-   "topic": ".xxx",
-   "why": "The topic has garnered significant attention, indicating a curiosity about its implications.",
+   "topic": "GTA Lore",
+   "why": "The rich lore of the GTA universe keeps fans engaged and curious.",
    "sources": [
     {
      "source": "wikipedia",
@@ -386,7 +285,7 @@
      "metric": "203577 views"
     }
    ],
-   "researched": "2026-12-23T13:39:32.395Z",
+   "researched": "2026-12-23T22:52:37.483Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -394,34 +293,32 @@
     ],
     "items": 1
    },
-   "audience": "General audience, internet culture enthusiasts",
-   "format": "explainer",
-   "hook": "What does .xxx mean for the internet? Let's break it down!",
+   "audience": "GTA lore enthusiasts, gamers",
+   "format": "history",
+   "hook": "Dive into the captivating lore of the GTA universe!",
    "difficulty": 3,
-   "risks": [
-    "politics"
-   ],
+   "risks": [],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 32.4
   },
   {
-   "key": "film-legend-zelda",
+   "key": "characters-gta",
    "kind": "faceless",
-   "topic": "The Legend of Zelda (film)",
-   "why": "The film's view count indicates a growing interest in video game adaptations.",
+   "topic": "GTA 6 Characters",
+   "why": "Fans are eager to learn about new and returning characters in the upcoming game.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "The Legend of Zelda (film)",
-     "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+     "title": "Richard Portnow",
+     "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-22",
-     "metric": "183252 views"
+     "metric": "158334 views"
     }
    ],
-   "researched": "2026-12-23T13:39:32.395Z",
+   "researched": "2026-12-23T22:52:37.483Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -429,23 +326,54 @@
     ],
     "items": 1
    },
-   "audience": "Gamers and movie fans",
-   "format": "reaction",
-   "hook": "What can we expect from The Legend of Zelda film? Let's discuss the possibilities!",
+   "audience": "GTA fans, character enthusiasts",
+   "format": "story",
+   "hook": "Meet the characters that will shape the story of GTA 6!",
    "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
+   "risks": [],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 32.4
   },
   {
-   "key": "deaths",
+   "key": "gameplay-gta-mechanics",
    "kind": "faceless",
-   "topic": "Deaths in 2026",
-   "why": "The topic is trending, indicating a public interest in significant events of the year.",
+   "topic": "GTA 6 Gameplay Mechanics",
+   "why": "New gameplay mechanics are a significant draw for players.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXXX (beer)",
+     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "121973 views"
+    }
+   ],
+   "researched": "2026-12-23T22:52:37.483Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA gamers",
+   "format": "educational",
+   "hook": "Learn about the innovative gameplay mechanics coming in GTA 6!",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 31.8
+  },
+  {
+   "key": "gta-map",
+   "kind": "faceless",
+   "topic": "GTA 6 Map",
+   "why": "The map design is a crucial aspect that fans are excited to explore.",
    "sources": [
     {
      "source": "wikipedia",
@@ -456,7 +384,7 @@
      "metric": "146975 views"
     }
    ],
-   "researched": "2026-12-23T13:39:32.395Z",
+   "researched": "2026-12-23T22:52:37.483Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -464,52 +392,50 @@
     ],
     "items": 1
    },
-   "audience": "General audience",
-   "format": "list",
-   "hook": "A look back at the notable deaths of 2026 and their impact on culture!",
-   "difficulty": 3,
+   "audience": "GTA fans, gamers",
+   "format": "explainer",
+   "hook": "What can we expect from the new map in GTA 6?",
+   "difficulty": 4,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 30.4
+  },
+  {
+   "key": "gta-speculations",
+   "kind": "faceless",
+   "topic": "GTA 6 Speculations",
+   "why": "Speculations about the game are rampant, creating a buzz in the community.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Frankie Valli",
+     "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "186284 views"
+    }
+   ],
+   "researched": "2026-12-23T22:52:37.483Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA fans, speculative content consumers",
+   "format": "explainer",
+   "hook": "What do the latest rumors say about GTA 6?",
+   "difficulty": 2,
    "risks": [
-    "tragedy"
+    "speculation"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "pmsf",
-   "kind": "faceless",
-   "topic": "PMSF",
-   "why": "The topic's view count indicates a growing curiosity about this subject.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Nick Cannon",
-     "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "99390 views"
-    }
-   ],
-   "researched": "2026-12-23T13:39:32.395Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "General audience",
-   "format": "explainer",
-   "hook": "What is PMSF and why is it gaining attention? Let's find out!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
+   "score": 24.4
   }
  ]
 }
