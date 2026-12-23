@@ -1,59 +1,15 @@
 {
- "at": "2026-12-23T05:54:19.500Z",
+ "at": "2026-12-23T13:39:32.395Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 12 opportunities with citations",
- "investigated": 65,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 14 opportunities with citations",
+ "investigated": 66,
  "opportunities": [
-  {
-   "key": "eggers-robert",
-   "kind": "faceless",
-   "topic": "Robert Eggers",
-   "why": "Robert Eggers is trending with significant interest, as indicated by Google Trends.",
-   "sources": [
-    {
-     "source": "googleTrends",
-     "title": "robert eggers",
-     "url": "https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/",
-     "publisher": "The Hollywood Reporter",
-     "date": "Tue, 22 Dec 2026 21:20:00 -0800",
-     "metric": "200+"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Robert Downey Jr.",
-     "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "51269 views"
-    }
-   ],
-   "researched": "2026-12-23T05:54:19.500Z",
-   "evidence": {
-    "independentSources": 2,
-    "sources": [
-     "googleTrends",
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "GTA fans and movie enthusiasts",
-   "format": "reaction",
-   "hook": "Discover why Robert Eggers is capturing attention in the entertainment world!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.68,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 38.8
-  },
   {
    "key": "avengers-doomsday",
    "kind": "faceless",
    "topic": "Avengers: Doomsday",
-   "why": "The high view count indicates a strong interest in upcoming Marvel content, which often intersects with gaming culture.",
+   "why": "This topic is trending with high views, indicating strong public interest.",
    "sources": [
     {
      "source": "wikipedia",
@@ -72,7 +28,7 @@
      "metric": "121020 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -80,23 +36,23 @@
     ],
     "items": 2
    },
-   "audience": "GTA fans and Marvel followers",
-   "format": "facts",
-   "hook": "What makes 'Avengers: Doomsday' a must-know for gamers?",
-   "difficulty": 3,
+   "audience": "Marvel fans, gamers, and movie enthusiasts",
+   "format": "reaction",
+   "hook": "Explore the buzz around Avengers: Doomsday and its impact on pop culture!",
+   "difficulty": 2,
    "risks": [
-    "rights"
+    "speculation"
    ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
+   "score": 28
   },
   {
    "key": "dune-part-three",
    "kind": "faceless",
    "topic": "Dune: Part Three",
-   "why": "The anticipation for 'Dune: Part Three' reflects a growing interest in cinematic adaptations, which can relate to gaming narratives.",
+   "why": "The sequel's anticipation is generating significant interest, as shown by its view count.",
    "sources": [
     {
      "source": "wikipedia",
@@ -115,7 +71,7 @@
      "metric": "56139 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -123,9 +79,9 @@
     ],
     "items": 2
    },
-   "audience": "GTA fans and sci-fi lovers",
+   "audience": "Sci-fi fans and moviegoers",
    "format": "story",
-   "hook": "Explore the connections between 'Dune' and the gaming universe!",
+   "hook": "Dive into the excitement surrounding Dune: Part Three and what it means for the franchise!",
    "difficulty": 3,
    "risks": [
     "speculation"
@@ -139,7 +95,7 @@
    "key": "american-devito-football-tommy",
    "kind": "faceless",
    "topic": "Tommy DeVito (American football)",
-   "why": "Tommy DeVito's rising profile could attract sports fans who also enjoy gaming.",
+   "why": "High view count suggests a growing interest in sports personalities.",
    "sources": [
     {
      "source": "wikipedia",
@@ -150,7 +106,7 @@
      "metric": "241253 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -158,12 +114,12 @@
     ],
     "items": 1
    },
-   "audience": "sports fans and gamers",
-   "format": "explainer",
-   "hook": "Who is Tommy DeVito and why should gamers care?",
+   "audience": "Sports fans",
+   "format": "educational",
+   "hook": "Uncover the life and career of Tommy DeVito, a rising star in American football!",
    "difficulty": 2,
    "risks": [
-    "speculation"
+    "rights"
    ],
    "confidence": 0.44,
    "niche": false,
@@ -174,7 +130,7 @@
    "key": "frankie-valli",
    "kind": "faceless",
    "topic": "Frankie Valli",
-   "why": "Frankie Valli's popularity may connect with retro gaming themes and nostalgia.",
+   "why": "The interest in this music icon suggests a resurgence in classic music appreciation.",
    "sources": [
     {
      "source": "wikipedia",
@@ -185,7 +141,7 @@
      "metric": "186284 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -193,12 +149,12 @@
     ],
     "items": 1
    },
-   "audience": "nostalgia-driven gamers",
+   "audience": "Music lovers and nostalgia seekers",
    "format": "story",
-   "hook": "Uncover the retro connections between Frankie Valli and gaming!",
+   "hook": "Discover the timeless appeal of Frankie Valli and his music legacy!",
    "difficulty": 2,
    "risks": [
-    "speculation"
+    "rights"
    ],
    "confidence": 0.44,
    "niche": false,
@@ -206,21 +162,21 @@
    "score": 24.4
   },
   {
-   "key": "cinematic-films-list-marvel-universe",
+   "key": "portnow-richard",
    "kind": "faceless",
-   "topic": "List of Marvel Cinematic Universe films",
-   "why": "The MCU's extensive filmography is relevant to gamers who enjoy superhero-themed games.",
+   "topic": "Richard Portnow",
+   "why": "The rising interest in this actor suggests a potential for deeper exploration of his work.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "List of Marvel Cinematic Universe films",
-     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+     "title": "Richard Portnow",
+     "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-22",
-     "metric": "78080 views"
+     "metric": "158334 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -228,9 +184,79 @@
     ],
     "items": 1
    },
-   "audience": "gamers and MCU fans",
-   "format": "list",
-   "hook": "Explore the Marvel films that shaped gaming culture!",
+   "audience": "Film and television enthusiasts",
+   "format": "educational",
+   "hook": "Learn about Richard Portnow's contributions to film and television!",
+   "difficulty": 2,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "cage-return-xander-xxx",
+   "kind": "faceless",
+   "topic": "XXX: Return of Xander Cage",
+   "why": "The film's popularity suggests a continued interest in action franchises.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXX: Return of Xander Cage",
+     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "138081 views"
+    }
+   ],
+   "researched": "2026-12-23T13:39:32.395Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Action movie fans",
+   "format": "reaction",
+   "hook": "What makes XXX: Return of Xander Cage a standout in action cinema?",
+   "difficulty": 2,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "beer-xxxx",
+   "kind": "faceless",
+   "topic": "XXXX (beer)",
+   "why": "The topic's view count indicates a curiosity about craft beers and brewing.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXXX (beer)",
+     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "121973 views"
+    }
+   ],
+   "researched": "2026-12-23T13:39:32.395Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Beer enthusiasts and casual drinkers",
+   "format": "explainer",
+   "hook": "Discover the story behind XXXX beer and its place in brewing history!",
    "difficulty": 2,
    "risks": [
     "rights"
@@ -241,21 +267,21 @@
    "score": 23.8
   },
   {
-   "key": "neill-sam",
+   "key": "cannon-nick",
    "kind": "faceless",
-   "topic": "Sam Neill",
-   "why": "Sam Neill's popularity may connect with fans of gaming adaptations of his works.",
+   "topic": "Nick Cannon",
+   "why": "The rising interest in Nick Cannon suggests a potential for exploring his multifaceted career.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Sam Neill",
-     "url": "https://en.wikipedia.org/wiki/Sam_Neill",
+     "title": "Killing of JonBenét Ramsey",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-22",
-     "metric": "84979 views"
+     "metric": "108367 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -263,9 +289,79 @@
     ],
     "items": 1
    },
-   "audience": "gamers and film enthusiasts",
-   "format": "explainer",
-   "hook": "What role does Sam Neill play in the gaming world?",
+   "audience": "Entertainment fans",
+   "format": "educational",
+   "hook": "Uncover the diverse career of Nick Cannon and his influence in entertainment!",
+   "difficulty": 2,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "state-union-xxx",
+   "kind": "faceless",
+   "topic": "XXX: State of the Union",
+   "why": "The film's popularity suggests a continued interest in political action films.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "PMSF",
+     "url": "https://en.wikipedia.org/wiki/PMSF",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "98887 views"
+    }
+   ],
+   "researched": "2026-12-23T13:39:32.395Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Action movie fans",
+   "format": "reaction",
+   "hook": "What makes XXX: State of the Union relevant in today's political landscape?",
+   "difficulty": 2,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "championship-darts-pdc-world",
+   "kind": "faceless",
+   "topic": "2027 PDC World Darts Championship",
+   "why": "The upcoming event is generating buzz among sports fans.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXX: State of the Union",
+     "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "96493 views"
+    }
+   ],
+   "researched": "2026-12-23T13:39:32.395Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Sports enthusiasts",
+   "format": "list",
+   "hook": "Get ready for the 2027 PDC World Darts Championship and what to expect!",
    "difficulty": 2,
    "risks": [
     "speculation"
@@ -279,7 +375,7 @@
    "key": "xxx",
    "kind": "faceless",
    "topic": ".xxx",
-   "why": "The interest in '.xxx' could lead to discussions about gaming culture and its intersections with adult content.",
+   "why": "The topic has garnered significant attention, indicating a curiosity about its implications.",
    "sources": [
     {
      "source": "wikipedia",
@@ -290,7 +386,7 @@
      "metric": "203577 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -298,13 +394,12 @@
     ],
     "items": 1
    },
-   "audience": "adult gamers and curious viewers",
-   "format": "facts",
-   "hook": "What does '.xxx' mean for the gaming community?",
+   "audience": "General audience, internet culture enthusiasts",
+   "format": "explainer",
+   "hook": "What does .xxx mean for the internet? Let's break it down!",
    "difficulty": 3,
    "risks": [
-    "politics",
-    "rights"
+    "politics"
    ],
    "confidence": 0.44,
    "niche": false,
@@ -315,7 +410,7 @@
    "key": "film-legend-zelda",
    "kind": "faceless",
    "topic": "The Legend of Zelda (film)",
-   "why": "The interest in 'The Legend of Zelda' film highlights the crossover between gaming and cinema.",
+   "why": "The film's view count indicates a growing interest in video game adaptations.",
    "sources": [
     {
      "source": "wikipedia",
@@ -326,7 +421,7 @@
      "metric": "183252 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -334,12 +429,12 @@
     ],
     "items": 1
    },
-   "audience": "gamers and movie fans",
+   "audience": "Gamers and movie fans",
    "format": "reaction",
-   "hook": "What does the buzz around 'The Legend of Zelda' film mean for gamers?",
+   "hook": "What can we expect from The Legend of Zelda film? Let's discuss the possibilities!",
    "difficulty": 3,
    "risks": [
-    "rights"
+    "speculation"
    ],
    "confidence": 0.44,
    "niche": false,
@@ -347,45 +442,10 @@
    "score": 22.4
   },
   {
-   "key": "2021-dune-film",
-   "kind": "faceless",
-   "topic": "Dune (2021 film)",
-   "why": "The success of 'Dune' can be linked to the narrative depth that resonates with gamers.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dune (2021 film)",
-     "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "67964 views"
-    }
-   ],
-   "researched": "2026-12-23T05:54:19.500Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers and sci-fi fans",
-   "format": "story",
-   "hook": "Discover the gaming elements in the 'Dune' universe!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
-  },
-  {
    "key": "deaths",
    "kind": "faceless",
    "topic": "Deaths in 2026",
-   "why": "The topic of notable deaths can resonate with gamers who follow celebrity culture.",
+   "why": "The topic is trending, indicating a public interest in significant events of the year.",
    "sources": [
     {
      "source": "wikipedia",
@@ -396,7 +456,7 @@
      "metric": "146975 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -404,34 +464,34 @@
     ],
     "items": 1
    },
-   "audience": "gamers and pop culture enthusiasts",
+   "audience": "General audience",
    "format": "list",
-   "hook": "Remembering the influential figures we've lost in 2026!",
-   "difficulty": 4,
+   "hook": "A look back at the notable deaths of 2026 and their impact on culture!",
+   "difficulty": 3,
    "risks": [
     "tragedy"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20.4
+   "score": 22.4
   },
   {
-   "key": "jonben-killing-ramsey",
+   "key": "pmsf",
    "kind": "faceless",
-   "topic": "Killing of JonBenét Ramsey",
-   "why": "This case continues to capture public interest, which can be tied to narrative-driven games.",
+   "topic": "PMSF",
+   "why": "The topic's view count indicates a growing curiosity about this subject.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Killing of JonBenét Ramsey",
-     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
+     "title": "Nick Cannon",
+     "url": "https://en.wikipedia.org/wiki/Nick_Cannon",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-22",
-     "metric": "108367 views"
+     "metric": "99390 views"
     }
    ],
-   "researched": "2026-12-23T05:54:19.500Z",
+   "researched": "2026-12-23T13:39:32.395Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -439,18 +499,17 @@
     ],
     "items": 1
    },
-   "audience": "true crime and gaming fans",
-   "format": "story",
-   "hook": "How does the JonBenét Ramsey case influence gaming narratives?",
-   "difficulty": 4,
+   "audience": "General audience",
+   "format": "explainer",
+   "hook": "What is PMSF and why is it gaining attention? Let's find out!",
+   "difficulty": 3,
    "risks": [
-    "tragedy",
     "speculation"
    ],
    "confidence": 0.43,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 19.8
+   "score": 21.8
   }
  ]
 }
