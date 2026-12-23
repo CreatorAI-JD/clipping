@@ -1,44 +1,456 @@
 {
- "at": "2026-12-22T22:59:41.781Z",
+ "at": "2026-12-23T05:54:19.500Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
- "investigated": 64,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 12 opportunities with citations",
+ "investigated": 65,
  "opportunities": [
   {
-   "key": "expansion-gta-rumors-story",
+   "key": "eggers-robert",
    "kind": "faceless",
-   "topic": "GTA 6 Story Expansion Rumors",
-   "why": "There is significant interest in GTA 6 story expansion rumors, as indicated by high search trends.",
+   "topic": "Robert Eggers",
+   "why": "Robert Eggers is trending with significant interest, as indicated by Google Trends.",
    "sources": [
     {
      "source": "googleTrends",
-     "title": "gta 6 story expansion rumors",
-     "url": "https://www.cnet.com/tech/gaming/gta-6-story-expansion/",
-     "publisher": "CNET",
-     "date": "Tue, 22 Dec 2026 14:20:00 -0800",
-     "metric": "1000+"
+     "title": "robert eggers",
+     "url": "https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/",
+     "publisher": "The Hollywood Reporter",
+     "date": "Tue, 22 Dec 2026 21:20:00 -0800",
+     "metric": "200+"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Robert Downey Jr.",
+     "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "51269 views"
     }
    ],
-   "researched": "2026-12-22T22:59:41.781Z",
+   "researched": "2026-12-23T05:54:19.500Z",
    "evidence": {
-    "independentSources": 1,
+    "independentSources": 2,
     "sources": [
-     "googleTrends"
+     "googleTrends",
+     "wikipedia"
     ],
-    "items": 1
+    "items": 2
    },
-   "audience": "GTA fans, gamers",
-   "format": "explainer",
-   "hook": "Discover the latest rumors surrounding the story expansion of GTA 6!",
+   "audience": "GTA fans and movie enthusiasts",
+   "format": "reaction",
+   "hook": "Discover why Robert Eggers is capturing attention in the entertainment world!",
    "difficulty": 2,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.36,
-   "niche": true,
+   "confidence": 0.68,
+   "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 49.6
+   "score": 38.8
+  },
+  {
+   "key": "avengers-doomsday",
+   "kind": "faceless",
+   "topic": "Avengers: Doomsday",
+   "why": "The high view count indicates a strong interest in upcoming Marvel content, which often intersects with gaming culture.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "723906 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "121020 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "GTA fans and Marvel followers",
+   "format": "facts",
+   "hook": "What makes 'Avengers: Doomsday' a must-know for gamers?",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 26
+  },
+  {
+   "key": "dune-part-three",
+   "kind": "faceless",
+   "topic": "Dune: Part Three",
+   "why": "The anticipation for 'Dune: Part Three' reflects a growing interest in cinematic adaptations, which can relate to gaming narratives.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Three",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "230553 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Two",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "56139 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "GTA fans and sci-fi lovers",
+   "format": "story",
+   "hook": "Explore the connections between 'Dune' and the gaming universe!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 26
+  },
+  {
+   "key": "american-devito-football-tommy",
+   "kind": "faceless",
+   "topic": "Tommy DeVito (American football)",
+   "why": "Tommy DeVito's rising profile could attract sports fans who also enjoy gaming.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Tommy DeVito (American football)",
+     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "241253 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "sports fans and gamers",
+   "format": "explainer",
+   "hook": "Who is Tommy DeVito and why should gamers care?",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "frankie-valli",
+   "kind": "faceless",
+   "topic": "Frankie Valli",
+   "why": "Frankie Valli's popularity may connect with retro gaming themes and nostalgia.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Frankie Valli",
+     "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "186284 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "nostalgia-driven gamers",
+   "format": "story",
+   "hook": "Uncover the retro connections between Frankie Valli and gaming!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "cinematic-films-list-marvel-universe",
+   "kind": "faceless",
+   "topic": "List of Marvel Cinematic Universe films",
+   "why": "The MCU's extensive filmography is relevant to gamers who enjoy superhero-themed games.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "List of Marvel Cinematic Universe films",
+     "url": "https://en.wikipedia.org/wiki/List_of_Marvel_Cinematic_Universe_films",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "78080 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers and MCU fans",
+   "format": "list",
+   "hook": "Explore the Marvel films that shaped gaming culture!",
+   "difficulty": 2,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "neill-sam",
+   "kind": "faceless",
+   "topic": "Sam Neill",
+   "why": "Sam Neill's popularity may connect with fans of gaming adaptations of his works.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Sam Neill",
+     "url": "https://en.wikipedia.org/wiki/Sam_Neill",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "84979 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers and film enthusiasts",
+   "format": "explainer",
+   "hook": "What role does Sam Neill play in the gaming world?",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "xxx",
+   "kind": "faceless",
+   "topic": ".xxx",
+   "why": "The interest in '.xxx' could lead to discussions about gaming culture and its intersections with adult content.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "203577 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "adult gamers and curious viewers",
+   "format": "facts",
+   "hook": "What does '.xxx' mean for the gaming community?",
+   "difficulty": 3,
+   "risks": [
+    "politics",
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "film-legend-zelda",
+   "kind": "faceless",
+   "topic": "The Legend of Zelda (film)",
+   "why": "The interest in 'The Legend of Zelda' film highlights the crossover between gaming and cinema.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "The Legend of Zelda (film)",
+     "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "183252 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers and movie fans",
+   "format": "reaction",
+   "hook": "What does the buzz around 'The Legend of Zelda' film mean for gamers?",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "2021-dune-film",
+   "kind": "faceless",
+   "topic": "Dune (2021 film)",
+   "why": "The success of 'Dune' can be linked to the narrative depth that resonates with gamers.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune (2021 film)",
+     "url": "https://en.wikipedia.org/wiki/Dune_(2021_film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "67964 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers and sci-fi fans",
+   "format": "story",
+   "hook": "Discover the gaming elements in the 'Dune' universe!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "deaths",
+   "kind": "faceless",
+   "topic": "Deaths in 2026",
+   "why": "The topic of notable deaths can resonate with gamers who follow celebrity culture.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Deaths in 2026",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "146975 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers and pop culture enthusiasts",
+   "format": "list",
+   "hook": "Remembering the influential figures we've lost in 2026!",
+   "difficulty": 4,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 20.4
+  },
+  {
+   "key": "jonben-killing-ramsey",
+   "kind": "faceless",
+   "topic": "Killing of JonBenét Ramsey",
+   "why": "This case continues to capture public interest, which can be tied to narrative-driven games.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Killing of JonBenét Ramsey",
+     "url": "https://en.wikipedia.org/wiki/Killing_of_JonBenét_Ramsey",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-22",
+     "metric": "108367 views"
+    }
+   ],
+   "researched": "2026-12-23T05:54:19.500Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "true crime and gaming fans",
+   "format": "story",
+   "hook": "How does the JonBenét Ramsey case influence gaming narratives?",
+   "difficulty": 4,
+   "risks": [
+    "tragedy",
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 19.8
   }
  ]
 }
