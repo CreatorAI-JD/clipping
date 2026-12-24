@@ -1,15 +1,15 @@
 {
- "at": "2026-12-24T05:57:48.991Z",
+ "at": "2026-12-24T13:45:00.534Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 7 opportunities with citations",
- "investigated": 61,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 10 opportunities with citations",
+ "investigated": 57,
  "opportunities": [
   {
-   "key": "clint-eastwood-impact",
+   "key": "clint-eastwood",
    "kind": "faceless",
-   "topic": "Clint Eastwood's Impact",
-   "why": "Clint Eastwood remains a highly searched figure, indicating ongoing interest in his career and legacy.",
+   "topic": "Clint Eastwood",
+   "why": "Clint Eastwood remains a highly searched figure, indicating ongoing interest in his life and work.",
    "sources": [
     {
      "source": "wikipedia",
@@ -36,7 +36,7 @@
      "metric": "350912 views"
     }
    ],
-   "researched": "2026-12-24T05:57:48.991Z",
+   "researched": "2026-12-24T13:45:00.534Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -44,23 +44,21 @@
     ],
     "items": 8
    },
-   "audience": "film enthusiasts, pop culture fans",
-   "format": "story",
-   "hook": "Explore the enduring legacy of Clint Eastwood in cinema.",
+   "audience": "Film enthusiasts, Clint Eastwood fans",
+   "format": "facts",
+   "hook": "Discover the most intriguing facts about Clint Eastwood's life and career.",
    "difficulty": 2,
-   "risks": [
-    "rights"
-   ],
+   "risks": [],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
+   "score": 38
   },
   {
-   "key": "avengers-franchise-updates",
+   "key": "avengers-films",
    "kind": "faceless",
-   "topic": "Avengers Franchise Updates",
-   "why": "The Avengers franchise continues to generate significant interest, particularly with upcoming projects.",
+   "topic": "Avengers Films",
+   "why": "The Avengers franchise continues to capture attention, with recent films being highly searched.",
    "sources": [
     {
      "source": "wikipedia",
@@ -79,7 +77,7 @@
      "metric": "104632 views"
     }
    ],
-   "researched": "2026-12-24T05:57:48.991Z",
+   "researched": "2026-12-24T13:45:00.534Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -87,34 +85,32 @@
     ],
     "items": 2
    },
-   "audience": "comic book fans, moviegoers",
+   "audience": "Marvel fans, moviegoers",
    "format": "explainer",
-   "hook": "Get the latest on the future of the Avengers universe!",
+   "hook": "Uncover the latest developments in the Avengers universe.",
    "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
+   "risks": [],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
+   "score": 38
   },
   {
-   "key": "dune-insights-part-three",
+   "key": "domain-xxx",
    "kind": "faceless",
-   "topic": "Dune: Part Three Insights",
-   "why": "With 'Dune: Part Three' generating buzz, there's a growing interest in its development and storyline.",
+   "topic": ".xxx Domain",
+   "why": ".xxx remains a topic of interest, reflecting ongoing discussions about internet domains.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Dune: Part Three",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-23",
-     "metric": "201305 views"
+     "metric": "399988 views"
     }
    ],
-   "researched": "2026-12-24T05:57:48.991Z",
+   "researched": "2026-12-24T13:45:00.534Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -122,58 +118,21 @@
     ],
     "items": 1
    },
-   "audience": "sci-fi fans, moviegoers",
-   "format": "explainer",
-   "hook": "What can we expect from the highly anticipated 'Dune: Part Three'?",
+   "audience": "Internet users, domain investors",
+   "format": "facts",
+   "hook": "Learn about the history and significance of the .xxx domain.",
    "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
+   "risks": [],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
+   "score": 34.4
   },
   {
-   "key": "deaths",
+   "key": "locke-sondra",
    "kind": "faceless",
-   "topic": "Deaths in 2026",
-   "why": "The topic of notable deaths in 2026 is timely and relevant, reflecting on significant figures lost.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Deaths in 2026",
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-23",
-     "metric": "199252 views"
-    }
-   ],
-   "researched": "2026-12-24T05:57:48.991Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "general public, news followers",
-   "format": "list",
-   "hook": "Remembering the notable figures we lost in 2026.",
-   "difficulty": 2,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "career-locke-sondra",
-   "kind": "faceless",
-   "topic": "Sondra Locke's Career",
-   "why": "Sondra Locke's filmography is a topic of interest, reflecting her contributions to cinema.",
+   "topic": "Sondra Locke",
+   "why": "Sondra Locke's life and career continue to attract attention, indicating public interest.",
    "sources": [
     {
      "source": "wikipedia",
@@ -184,7 +143,7 @@
      "metric": "349810 views"
     }
    ],
-   "researched": "2026-12-24T05:57:48.991Z",
+   "researched": "2026-12-24T13:45:00.534Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -192,34 +151,32 @@
     ],
     "items": 1
    },
-   "audience": "film history buffs",
-   "format": "history",
-   "hook": "Discover the remarkable career of Sondra Locke.",
-   "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
+   "audience": "Film history enthusiasts, Clint Eastwood fans",
+   "format": "story",
+   "hook": "Delve into the fascinating life of actress Sondra Locke.",
+   "difficulty": 2,
+   "risks": [],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 34.4
   },
   {
-   "key": "fisher-frances-roles",
+   "key": "dune-part-three",
    "kind": "faceless",
-   "topic": "Frances Fisher's Roles",
-   "why": "Frances Fisher's work in film continues to attract attention, showcasing her versatility as an actress.",
+   "topic": "Dune: Part Three",
+   "why": "The anticipation for Dune: Part Three is high, as it is a continuation of a popular franchise.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Frances Fisher",
-     "url": "https://en.wikipedia.org/wiki/Frances_Fisher",
+     "title": "Dune: Part Three",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-23",
-     "metric": "225857 views"
+     "metric": "201305 views"
     }
    ],
-   "researched": "2026-12-24T05:57:48.991Z",
+   "researched": "2026-12-24T13:45:00.534Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -227,23 +184,21 @@
     ],
     "items": 1
    },
-   "audience": "film enthusiasts",
-   "format": "story",
-   "hook": "Uncover the diverse roles of Frances Fisher in Hollywood.",
-   "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
+   "audience": "Sci-fi fans, moviegoers",
+   "format": "explainer",
+   "hook": "Get the latest updates on Dune: Part Three and what to expect.",
+   "difficulty": 2,
+   "risks": [],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 34.4
   },
   {
    "key": "film-series-xxx",
    "kind": "faceless",
    "topic": "XXX Film Series",
-   "why": "The XXX film series has a cult following, making it a relevant topic for discussion and analysis.",
+   "why": "The XXX film series continues to be a topic of interest, indicating ongoing cultural relevance.",
    "sources": [
     {
      "source": "wikipedia",
@@ -254,7 +209,7 @@
      "metric": "190545 views"
     }
    ],
-   "researched": "2026-12-24T05:57:48.991Z",
+   "researched": "2026-12-24T13:45:00.534Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -262,13 +217,163 @@
     ],
     "items": 1
    },
-   "audience": "film enthusiasts, adult film history fans",
+   "audience": "Film enthusiasts, action movie fans",
+   "format": "facts",
+   "hook": "Explore the legacy of the XXX film series and its impact on action cinema.",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "http-protocol",
+   "kind": "faceless",
+   "topic": "HTTP Protocol",
+   "why": "The HTTP protocol is fundamental to the internet, making it a relevant topic for tech discussions.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXX: State of the Union",
+     "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "188332 views"
+    }
+   ],
+   "researched": "2026-12-24T13:45:00.534Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Tech enthusiasts, web developers",
+   "format": "explainer",
+   "hook": "Understand the importance of the HTTP protocol in today's internet.",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "film-legend-zelda",
+   "kind": "faceless",
+   "topic": "The Legend of Zelda Film",
+   "why": "The upcoming Legend of Zelda film is generating buzz among fans of the franchise.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Carmel-by-the-Sea, California",
+     "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "152361 views"
+    }
+   ],
+   "researched": "2026-12-24T13:45:00.534Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Video game fans, moviegoers",
+   "format": "explainer",
+   "hook": "Get the latest news on the highly anticipated Legend of Zelda film.",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "ban-glasses-meta",
+   "kind": "faceless",
+   "topic": "Meta Glasses Ban",
+   "why": "Recent legal actions against Meta's smart glasses have sparked significant discussion.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+     "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+     "publisher": "Hacker News",
+     "date": "2026-12-24T11:35:41Z",
+     "metric": "398 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Meta Glasses Banned in the Netherlands",
+     "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+     "publisher": "Hacker News",
+     "date": "2026-12-24T11:45:46Z",
+     "metric": "249 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+     "publisher": "Hacker News",
+     "date": "2026-12-24T11:23:22Z",
+     "metric": "151 points"
+    }
+   ],
+   "researched": "2026-12-24T13:45:00.534Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 3
+   },
+   "audience": "Tech enthusiasts, legal analysts",
    "format": "story",
-   "hook": "Dive into the controversial world of the XXX film series.",
+   "hook": "Explore the implications of the recent ban on Meta's smart glasses in the Netherlands.",
    "difficulty": 3,
    "risks": [
-    "rights",
-    "speculation"
+    "politics",
+    "rights"
+   ],
+   "confidence": 0.47,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.2
+  },
+  {
+   "key": "deaths",
+   "kind": "faceless",
+   "topic": "Deaths in 2026",
+   "why": "The topic of notable deaths in 2026 is timely and relevant, reflecting public interest in recent events.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Deaths in 2026",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "199252 views"
+    }
+   ],
+   "researched": "2026-12-24T13:45:00.534Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "General public, news followers",
+   "format": "list",
+   "hook": "Remember the notable figures we lost in 2026.",
+   "difficulty": 3,
+   "risks": [
+    "tragedy"
    ],
    "confidence": 0.44,
    "niche": false,
