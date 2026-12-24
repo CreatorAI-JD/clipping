@@ -1,15 +1,59 @@
 {
- "at": "2026-12-24T13:45:00.534Z",
+ "at": "2026-12-24T22:49:23.796Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 10 opportunities with citations",
- "investigated": 57,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 9 opportunities with citations",
+ "investigated": 60,
  "opportunities": [
   {
-   "key": "clint-eastwood",
+   "key": "gta-trends",
    "kind": "faceless",
-   "topic": "Clint Eastwood",
-   "why": "Clint Eastwood remains a highly searched figure, indicating ongoing interest in his life and work.",
+   "topic": "GTA 6 Trends",
+   "why": "Interest in GTA 6 is likely high as it is a highly anticipated game.",
+   "sources": [
+    {
+     "source": "googleTrends",
+     "title": "new tesla models 2027",
+     "url": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+     "publisher": "Engadget",
+     "date": "Thu, 24 Dec 2026 14:30:00 -0800",
+     "metric": "200+"
+    },
+    {
+     "source": "hackerNews",
+     "title": "Getting Started with Open Models",
+     "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+     "publisher": "Hacker News",
+     "date": "2026-12-21T14:59:51Z",
+     "metric": "432 points"
+    }
+   ],
+   "researched": "2026-12-24T22:49:23.796Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "googleTrends",
+     "hackerNews"
+    ],
+    "items": 2
+   },
+   "audience": "gamers",
+   "format": "explainer",
+   "hook": "Explore the latest trends surrounding GTA 6 and what fans are buzzing about!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.65,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 37
+  },
+  {
+   "key": "gta-online-popularity",
+   "kind": "faceless",
+   "topic": "GTA Online Popularity",
+   "why": "Understanding the popularity of GTA Online can provide insights into player engagement.",
    "sources": [
     {
      "source": "wikipedia",
@@ -36,7 +80,7 @@
      "metric": "350912 views"
     }
    ],
-   "researched": "2026-12-24T13:45:00.534Z",
+   "researched": "2026-12-24T22:49:23.796Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -44,21 +88,23 @@
     ],
     "items": 8
    },
-   "audience": "Film enthusiasts, Clint Eastwood fans",
+   "audience": "gamers",
    "format": "facts",
-   "hook": "Discover the most intriguing facts about Clint Eastwood's life and career.",
+   "hook": "Discover the most-read articles related to GTA Online and its impact on the gaming community!",
    "difficulty": 2,
-   "risks": [],
+   "risks": [
+    "speculation"
+   ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 38
+   "score": 28
   },
   {
-   "key": "avengers-films",
+   "key": "culture-gta-pop",
    "kind": "faceless",
-   "topic": "Avengers Films",
-   "why": "The Avengers franchise continues to capture attention, with recent films being highly searched.",
+   "topic": "GTA and Pop Culture",
+   "why": "GTA's influence on pop culture is significant, making it a relevant topic for discussion.",
    "sources": [
     {
      "source": "wikipedia",
@@ -77,7 +123,7 @@
      "metric": "104632 views"
     }
    ],
-   "researched": "2026-12-24T13:45:00.534Z",
+   "researched": "2026-12-24T22:49:23.796Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -85,54 +131,23 @@
     ],
     "items": 2
    },
-   "audience": "Marvel fans, moviegoers",
-   "format": "explainer",
-   "hook": "Uncover the latest developments in the Avengers universe.",
-   "difficulty": 2,
-   "risks": [],
+   "audience": "gamers and pop culture enthusiasts",
+   "format": "story",
+   "hook": "Uncover how GTA has shaped pop culture and what it means for future games!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 38
+   "score": 26
   },
   {
-   "key": "domain-xxx",
+   "key": "characters-gta",
    "kind": "faceless",
-   "topic": ".xxx Domain",
-   "why": ".xxx remains a topic of interest, reflecting ongoing discussions about internet domains.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-23",
-     "metric": "399988 views"
-    }
-   ],
-   "researched": "2026-12-24T13:45:00.534Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Internet users, domain investors",
-   "format": "facts",
-   "hook": "Learn about the history and significance of the .xxx domain.",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "locke-sondra",
-   "kind": "faceless",
-   "topic": "Sondra Locke",
-   "why": "Sondra Locke's life and career continue to attract attention, indicating public interest.",
+   "topic": "GTA Characters",
+   "why": "Characters in GTA are iconic and exploring them can engage fans.",
    "sources": [
     {
      "source": "wikipedia",
@@ -143,7 +158,7 @@
      "metric": "349810 views"
     }
    ],
-   "researched": "2026-12-24T13:45:00.534Z",
+   "researched": "2026-12-24T22:49:23.796Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -151,205 +166,58 @@
     ],
     "items": 1
    },
-   "audience": "Film history enthusiasts, Clint Eastwood fans",
-   "format": "story",
-   "hook": "Delve into the fascinating life of actress Sondra Locke.",
+   "audience": "gamers",
+   "format": "list",
+   "hook": "Meet the most iconic characters from the GTA series and their stories!",
    "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "dune-part-three",
-   "kind": "faceless",
-   "topic": "Dune: Part Three",
-   "why": "The anticipation for Dune: Part Three is high, as it is a continuation of a popular franchise.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Three",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-23",
-     "metric": "201305 views"
-    }
-   ],
-   "researched": "2026-12-24T13:45:00.534Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Sci-fi fans, moviegoers",
-   "format": "explainer",
-   "hook": "Get the latest updates on Dune: Part Three and what to expect.",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "film-series-xxx",
-   "kind": "faceless",
-   "topic": "XXX Film Series",
-   "why": "The XXX film series continues to be a topic of interest, indicating ongoing cultural relevance.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: Return of Xander Cage",
-     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-23",
-     "metric": "190545 views"
-    }
-   ],
-   "researched": "2026-12-24T13:45:00.534Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Film enthusiasts, action movie fans",
-   "format": "facts",
-   "hook": "Explore the legacy of the XXX film series and its impact on action cinema.",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "http-protocol",
-   "kind": "faceless",
-   "topic": "HTTP Protocol",
-   "why": "The HTTP protocol is fundamental to the internet, making it a relevant topic for tech discussions.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: State of the Union",
-     "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-23",
-     "metric": "188332 views"
-    }
-   ],
-   "researched": "2026-12-24T13:45:00.534Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Tech enthusiasts, web developers",
-   "format": "explainer",
-   "hook": "Understand the importance of the HTTP protocol in today's internet.",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "film-legend-zelda",
-   "kind": "faceless",
-   "topic": "The Legend of Zelda Film",
-   "why": "The upcoming Legend of Zelda film is generating buzz among fans of the franchise.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Carmel-by-the-Sea, California",
-     "url": "https://en.wikipedia.org/wiki/Carmel-by-the-Sea,_California",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-23",
-     "metric": "152361 views"
-    }
-   ],
-   "researched": "2026-12-24T13:45:00.534Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Video game fans, moviegoers",
-   "format": "explainer",
-   "hook": "Get the latest news on the highly anticipated Legend of Zelda film.",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "ban-glasses-meta",
-   "kind": "faceless",
-   "topic": "Meta Glasses Ban",
-   "why": "Recent legal actions against Meta's smart glasses have sparked significant discussion.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-     "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-     "publisher": "Hacker News",
-     "date": "2026-12-24T11:35:41Z",
-     "metric": "398 points"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Meta Glasses Banned in the Netherlands",
-     "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-     "publisher": "Hacker News",
-     "date": "2026-12-24T11:45:46Z",
-     "metric": "249 points"
-    },
-    {
-     "source": "hackerNews",
-     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-     "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-     "publisher": "Hacker News",
-     "date": "2026-12-24T11:23:22Z",
-     "metric": "151 points"
-    }
-   ],
-   "researched": "2026-12-24T13:45:00.534Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 3
-   },
-   "audience": "Tech enthusiasts, legal analysts",
-   "format": "story",
-   "hook": "Explore the implications of the recent ban on Meta's smart glasses in the Netherlands.",
-   "difficulty": 3,
    "risks": [
-    "politics",
-    "rights"
+    "speculation"
    ],
-   "confidence": 0.47,
+   "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.2
+   "score": 24.4
   },
   {
-   "key": "deaths",
+   "key": "gta-online-updates",
    "kind": "faceless",
-   "topic": "Deaths in 2026",
-   "why": "The topic of notable deaths in 2026 is timely and relevant, reflecting public interest in recent events.",
+   "topic": "GTA Online Updates",
+   "why": "Regular updates in GTA Online keep the community engaged and informed.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Frances Fisher",
+     "url": "https://en.wikipedia.org/wiki/Frances_Fisher",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "225857 views"
+    }
+   ],
+   "researched": "2026-12-24T22:49:23.796Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers",
+   "format": "facts",
+   "hook": "Stay updated on the latest changes and features in GTA Online!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "gta-streamers",
+   "kind": "faceless",
+   "topic": "GTA Streamers",
+   "why": "Streamers play a significant role in the popularity of GTA games.",
    "sources": [
     {
      "source": "wikipedia",
@@ -360,7 +228,7 @@
      "metric": "199252 views"
     }
    ],
-   "researched": "2026-12-24T13:45:00.534Z",
+   "researched": "2026-12-24T22:49:23.796Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -368,12 +236,117 @@
     ],
     "items": 1
    },
-   "audience": "General public, news followers",
-   "format": "list",
-   "hook": "Remember the notable figures we lost in 2026.",
+   "audience": "gamers and streaming fans",
+   "format": "reaction",
+   "hook": "Check out how streamers are shaping the GTA gaming experience!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "gta-soundtrack",
+   "kind": "faceless",
+   "topic": "GTA Soundtrack",
+   "why": "The soundtrack is a crucial part of the GTA experience, appealing to music lovers.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXX: Return of Xander Cage",
+     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "190545 views"
+    }
+   ],
+   "researched": "2026-12-24T22:49:23.796Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers and music fans",
+   "format": "story",
+   "hook": "Explore the unforgettable soundtracks that have defined the GTA series!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "game-gta-mechanics",
+   "kind": "faceless",
+   "topic": "GTA Game Mechanics",
+   "why": "Exploring game mechanics can attract gamers looking for deeper insights into gameplay.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "399988 views"
+    }
+   ],
+   "researched": "2026-12-24T22:49:23.796Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers",
+   "format": "educational",
+   "hook": "Learn about the unique game mechanics that define the GTA series!",
    "difficulty": 3,
    "risks": [
-    "tragedy"
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "fan-gta-theories",
+   "kind": "faceless",
+   "topic": "GTA Fan Theories",
+   "why": "Fan theories can spark interest and discussion among the community.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Three",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "201305 views"
+    }
+   ],
+   "researched": "2026-12-24T22:49:23.796Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers",
+   "format": "story",
+   "hook": "Dive into the most intriguing fan theories surrounding the GTA universe!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
    ],
    "confidence": 0.44,
    "niche": false,
