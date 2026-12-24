@@ -1,118 +1,85 @@
 {
- "at": "2026-12-23T22:52:37.483Z",
+ "at": "2026-12-24T05:57:48.991Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 12 opportunities with citations",
- "investigated": 66,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 7 opportunities with citations",
+ "investigated": 61,
  "opportunities": [
   {
-   "key": "gta-online",
+   "key": "clint-eastwood-impact",
    "kind": "faceless",
-   "topic": "GTA Online",
-   "why": "GTA Online continues to engage players, making it relevant for discussions and content.",
+   "topic": "Clint Eastwood's Impact",
+   "why": "Clint Eastwood remains a highly searched figure, indicating ongoing interest in his career and legacy.",
    "sources": [
     {
-     "source": "googleTrends",
-     "title": "liberty football",
-     "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/23/frisco-bowl-location-new-mexico-liberty-football-ford-center-at-the-star/93353585007/",
-     "publisher": "USA Today",
-     "date": "Wed, 23 Dec 2026 14:20:00 -0800",
-     "metric": "200+"
+     "source": "wikipedia",
+     "title": "Clint Eastwood",
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "4144898 views"
     },
     {
      "source": "wikipedia",
-     "title": "Tommy DeVito (American football)",
-     "url": "https://en.wikipedia.org/wiki/Tommy_DeVito_(American_football)",
+     "title": "Clint Eastwood filmography",
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "241253 views"
+     "date": "2026-12-23",
+     "metric": "643320 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Scott Eastwood",
+     "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "350912 views"
     }
    ],
-   "researched": "2026-12-23T22:52:37.483Z",
+   "researched": "2026-12-24T05:57:48.991Z",
    "evidence": {
-    "independentSources": 2,
+    "independentSources": 1,
     "sources": [
-     "googleTrends",
      "wikipedia"
     ],
-    "items": 2
+    "items": 8
    },
-   "audience": "GTA Online players, streamers",
-   "format": "reaction",
-   "hook": "Join the conversation about the latest trends in GTA Online!",
+   "audience": "film enthusiasts, pop culture fans",
+   "format": "story",
+   "hook": "Explore the enduring legacy of Clint Eastwood in cinema.",
    "difficulty": 2,
-   "risks": [],
-   "confidence": 0.69,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 49.4
-  },
-  {
-   "key": "gta",
-   "kind": "faceless",
-   "topic": "GTA 6",
-   "why": "The anticipation for GTA 6 is high, as evidenced by the popularity of related content.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Anna's Archive",
-     "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "51456 views"
-    },
-    {
-     "source": "hackerNews",
-     "title": "The UK Web Archive: continuing our work behind the scenes",
-     "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
-     "publisher": "Hacker News",
-     "date": "2026-12-23T12:33:51Z",
-     "metric": "113 points"
-    }
+   "risks": [
+    "rights"
    ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 2,
-    "sources": [
-     "wikipedia",
-     "hackerNews"
-    ],
-    "items": 2
-   },
-   "audience": "GTA fans, gamers",
-   "format": "explainer",
-   "hook": "Discover what makes GTA 6 one of the most anticipated games!",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.71,
+   "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 48.6
+   "score": 28
   },
   {
-   "key": "gta-streamers",
+   "key": "avengers-franchise-updates",
    "kind": "faceless",
-   "topic": "GTA Streamers",
-   "why": "Streamers are a significant part of the GTA community, influencing gameplay and trends.",
+   "topic": "Avengers Franchise Updates",
+   "why": "The Avengers franchise continues to generate significant interest, particularly with upcoming projects.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Avengers: Doomsday",
      "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "723906 views"
+     "date": "2026-12-23",
+     "metric": "597796 views"
     },
     {
      "source": "wikipedia",
      "title": "Avengers: Secret Wars",
      "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "121020 views"
+     "date": "2026-12-23",
+     "metric": "104632 views"
     }
    ],
-   "researched": "2026-12-23T22:52:37.483Z",
+   "researched": "2026-12-24T05:57:48.991Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -120,139 +87,34 @@
     ],
     "items": 2
    },
-   "audience": "GTA fans, streaming community",
-   "format": "story",
-   "hook": "Explore how streamers are shaping the future of GTA gameplay!",
-   "difficulty": 3,
-   "risks": [],
+   "audience": "comic book fans, moviegoers",
+   "format": "explainer",
+   "hook": "Get the latest on the future of the Avengers universe!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 36
+   "score": 28
   },
   {
-   "key": "gta-online-updates",
+   "key": "dune-insights-part-three",
    "kind": "faceless",
-   "topic": "GTA Online Updates",
-   "why": "Regular updates keep the game fresh and players engaged.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "The Legend of Zelda (film)",
-     "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "183252 views"
-    }
-   ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA Online players",
-   "format": "list",
-   "hook": "Check out the latest updates in GTA Online!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "date-gta-release",
-   "kind": "faceless",
-   "topic": "GTA 6 Release Date",
-   "why": "The release date is a hot topic among fans eagerly awaiting the game.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: Return of Xander Cage",
-     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "138081 views"
-    }
-   ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA enthusiasts",
-   "format": "facts",
-   "hook": "When can we expect GTA 6 to hit the shelves?",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "features-gta",
-   "kind": "faceless",
-   "topic": "GTA 6 Features",
-   "why": "As new features are revealed, fans are eager to learn more about what to expect.",
+   "topic": "Dune: Part Three Insights",
+   "why": "With 'Dune: Part Three' generating buzz, there's a growing interest in its development and storyline.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Dune: Part Three",
      "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "230553 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Two",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Two",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "56139 views"
+     "date": "2026-12-23",
+     "metric": "201305 views"
     }
    ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "GTA enthusiasts, gamers",
-   "format": "facts",
-   "hook": "Uncover the exciting features coming to GTA 6!",
-   "difficulty": 4,
-   "risks": [],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34
-  },
-  {
-   "key": "community-gta-online",
-   "kind": "faceless",
-   "topic": "GTA Online Community",
-   "why": "The community aspect of GTA Online is vital for player engagement.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Rav Wilding",
-     "url": "https://en.wikipedia.org/wiki/Rav_Wilding",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "121790 views"
-    }
-   ],
-   "researched": "2026-12-23T22:52:37.483Z",
+   "researched": "2026-12-24T05:57:48.991Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -260,174 +122,9 @@
     ],
     "items": 1
    },
-   "audience": "GTA Online players",
-   "format": "story",
-   "hook": "Discover the vibrant community behind GTA Online!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 33.8
-  },
-  {
-   "key": "gta-lore",
-   "kind": "faceless",
-   "topic": "GTA Lore",
-   "why": "The rich lore of the GTA universe keeps fans engaged and curious.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "203577 views"
-    }
-   ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA lore enthusiasts, gamers",
-   "format": "history",
-   "hook": "Dive into the captivating lore of the GTA universe!",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
-  },
-  {
-   "key": "characters-gta",
-   "kind": "faceless",
-   "topic": "GTA 6 Characters",
-   "why": "Fans are eager to learn about new and returning characters in the upcoming game.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Richard Portnow",
-     "url": "https://en.wikipedia.org/wiki/Richard_Portnow",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "158334 views"
-    }
-   ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, character enthusiasts",
-   "format": "story",
-   "hook": "Meet the characters that will shape the story of GTA 6!",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
-  },
-  {
-   "key": "gameplay-gta-mechanics",
-   "kind": "faceless",
-   "topic": "GTA 6 Gameplay Mechanics",
-   "why": "New gameplay mechanics are a significant draw for players.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXXX (beer)",
-     "url": "https://en.wikipedia.org/wiki/XXXX_(beer)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "121973 views"
-    }
-   ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA gamers",
-   "format": "educational",
-   "hook": "Learn about the innovative gameplay mechanics coming in GTA 6!",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 31.8
-  },
-  {
-   "key": "gta-map",
-   "kind": "faceless",
-   "topic": "GTA 6 Map",
-   "why": "The map design is a crucial aspect that fans are excited to explore.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Deaths in 2026",
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "146975 views"
-    }
-   ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, gamers",
+   "audience": "sci-fi fans, moviegoers",
    "format": "explainer",
-   "hook": "What can we expect from the new map in GTA 6?",
-   "difficulty": 4,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 30.4
-  },
-  {
-   "key": "gta-speculations",
-   "kind": "faceless",
-   "topic": "GTA 6 Speculations",
-   "why": "Speculations about the game are rampant, creating a buzz in the community.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Frankie Valli",
-     "url": "https://en.wikipedia.org/wiki/Frankie_Valli",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-22",
-     "metric": "186284 views"
-    }
-   ],
-   "researched": "2026-12-23T22:52:37.483Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, speculative content consumers",
-   "format": "explainer",
-   "hook": "What do the latest rumors say about GTA 6?",
+   "hook": "What can we expect from the highly anticipated 'Dune: Part Three'?",
    "difficulty": 2,
    "risks": [
     "speculation"
@@ -436,6 +133,147 @@
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
    "score": 24.4
+  },
+  {
+   "key": "deaths",
+   "kind": "faceless",
+   "topic": "Deaths in 2026",
+   "why": "The topic of notable deaths in 2026 is timely and relevant, reflecting on significant figures lost.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Deaths in 2026",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "199252 views"
+    }
+   ],
+   "researched": "2026-12-24T05:57:48.991Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "general public, news followers",
+   "format": "list",
+   "hook": "Remembering the notable figures we lost in 2026.",
+   "difficulty": 2,
+   "risks": [
+    "tragedy"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "career-locke-sondra",
+   "kind": "faceless",
+   "topic": "Sondra Locke's Career",
+   "why": "Sondra Locke's filmography is a topic of interest, reflecting her contributions to cinema.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Sondra Locke",
+     "url": "https://en.wikipedia.org/wiki/Sondra_Locke",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "349810 views"
+    }
+   ],
+   "researched": "2026-12-24T05:57:48.991Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "film history buffs",
+   "format": "history",
+   "hook": "Discover the remarkable career of Sondra Locke.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "fisher-frances-roles",
+   "kind": "faceless",
+   "topic": "Frances Fisher's Roles",
+   "why": "Frances Fisher's work in film continues to attract attention, showcasing her versatility as an actress.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Frances Fisher",
+     "url": "https://en.wikipedia.org/wiki/Frances_Fisher",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "225857 views"
+    }
+   ],
+   "researched": "2026-12-24T05:57:48.991Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "film enthusiasts",
+   "format": "story",
+   "hook": "Uncover the diverse roles of Frances Fisher in Hollywood.",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "film-series-xxx",
+   "kind": "faceless",
+   "topic": "XXX Film Series",
+   "why": "The XXX film series has a cult following, making it a relevant topic for discussion and analysis.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXX: Return of Xander Cage",
+     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-23",
+     "metric": "190545 views"
+    }
+   ],
+   "researched": "2026-12-24T05:57:48.991Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "film enthusiasts, adult film history fans",
+   "format": "story",
+   "hook": "Dive into the controversial world of the XXX film series.",
+   "difficulty": 3,
+   "risks": [
+    "rights",
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
   }
  ]
 }
