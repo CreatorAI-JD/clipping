@@ -1,15 +1,15 @@
 {
- "at": "2026-12-25T05:53:27.725Z",
+ "at": "2026-12-25T13:38:37.211Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 8 opportunities with citations",
- "investigated": 61,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 10 opportunities with citations",
+ "investigated": 59,
  "opportunities": [
   {
    "key": "articles-read-wikipedia",
    "kind": "faceless",
    "topic": "Most-Read Wikipedia Articles",
-   "why": "The most-read articles on Wikipedia can indicate trending topics and public interest.",
+   "why": "The most-read articles can indicate trending topics and interests among the public.",
    "sources": [
     {
      "source": "wikipedia",
@@ -25,10 +25,10 @@
      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
      "publisher": "Hacker News",
      "date": "2026-12-24T17:05:01Z",
-     "metric": "229 points"
+     "metric": "274 points"
     }
    ],
-   "researched": "2026-12-25T05:53:27.725Z",
+   "researched": "2026-12-25T13:38:37.211Z",
    "evidence": {
     "independentSources": 2,
     "sources": [
@@ -37,9 +37,9 @@
     ],
     "items": 2
    },
-   "audience": "GTA fans, gamers, general public",
-   "format": "facts",
-   "hook": "Discover which topics are capturing the world's attention right now!",
+   "audience": "general audience",
+   "format": "list",
+   "hook": "Discover the most-read articles on Wikipedia right now!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.72,
@@ -51,15 +51,23 @@
    "key": "christmas-trends",
    "kind": "faceless",
    "topic": "Christmas Trends",
-   "why": "The countdown to Christmas is a significant cultural event that garners attention.",
+   "why": "Christmas-related searches and discussions are trending during the holiday season.",
    "sources": [
     {
      "source": "googleTrends",
-     "title": "countdown to christmas",
-     "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-     "publisher": "The Verge",
-     "date": "Thu, 24 Dec 2026 20:50:00 -0800",
-     "metric": "500+"
+     "title": "is price chopper open on christmas day",
+     "url": "https://www.desmoinesregister.com/story/grocery/stores/2026/12/25/grocery-stores-open-on-christmas-day-in-des-moines-iowa-hyvee-walmart/93374343007/",
+     "publisher": "The Des Moines Register",
+     "date": "Fri, 25 Dec 2026 05:20:00 -0800",
+     "metric": "100+"
+    },
+    {
+     "source": "googleTrends",
+     "title": "merry christmas song",
+     "url": "https://people.com/the-carpenters-merry-christmas-darling-choir-teacher-12385855",
+     "publisher": "People.com",
+     "date": "Fri, 25 Dec 2026 05:10:00 -0800",
+     "metric": "200+"
     },
     {
      "source": "hackerNews",
@@ -67,33 +75,33 @@
      "url": "https://news.ycombinator.com/item?id=51039205",
      "publisher": "Hacker News",
      "date": "2026-12-24T15:58:26Z",
-     "metric": "1129 points"
+     "metric": "1465 points"
     }
    ],
-   "researched": "2026-12-25T05:53:27.725Z",
+   "researched": "2026-12-25T13:38:37.211Z",
    "evidence": {
     "independentSources": 2,
     "sources": [
      "googleTrends",
      "hackerNews"
     ],
-    "items": 2
+    "items": 3
    },
-   "audience": "GTA fans, gamers, general public",
-   "format": "explainer",
-   "hook": "What are people searching for as Christmas approaches?",
-   "difficulty": 2,
+   "audience": "general audience",
+   "format": "facts",
+   "hook": "What are people searching for this Christmas?",
+   "difficulty": 1,
    "risks": [],
    "confidence": 0.66,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 47.6
+   "score": 49.6
   },
   {
-   "key": "avengers-popularity",
+   "key": "avengers-movies",
    "kind": "faceless",
-   "topic": "Avengers Popularity",
-   "why": "The Avengers franchise continues to be a hot topic with significant viewership.",
+   "topic": "Avengers Movies",
+   "why": "The Avengers franchise continues to be a popular topic, especially with new releases and discussions.",
    "sources": [
     {
      "source": "wikipedia",
@@ -112,7 +120,7 @@
      "metric": "83683 views"
     }
    ],
-   "researched": "2026-12-25T05:53:27.725Z",
+   "researched": "2026-12-25T13:38:37.211Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -120,9 +128,9 @@
     ],
     "items": 2
    },
-   "audience": "GTA fans, superhero movie enthusiasts",
-   "format": "facts",
-   "hook": "Find out which Avengers stories are trending right now!",
+   "audience": "comic book fans",
+   "format": "explainer",
+   "hook": "What makes the Avengers movies so captivating?",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.5,
@@ -134,7 +142,7 @@
    "key": "clint-eastwood-popularity",
    "kind": "faceless",
    "topic": "Clint Eastwood's Popularity",
-   "why": "Clint Eastwood remains a significant figure in pop culture, with high view counts on Wikipedia.",
+   "why": "Clint Eastwood remains a significant cultural figure with high interest in his work and life.",
    "sources": [
     {
      "source": "wikipedia",
@@ -161,7 +169,7 @@
      "metric": "129984 views"
     }
    ],
-   "researched": "2026-12-25T05:53:27.725Z",
+   "researched": "2026-12-25T13:38:37.211Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -169,9 +177,9 @@
     ],
     "items": 7
    },
-   "audience": "GTA fans, movie buffs",
+   "audience": "film enthusiasts",
    "format": "story",
-   "hook": "Explore the enduring legacy of Clint Eastwood in cinema!",
+   "hook": "Explore the life and legacy of Clint Eastwood, a Hollywood icon!",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.5,
@@ -180,43 +188,10 @@
    "score": 36
   },
   {
-   "key": "cage-return-xander-xxx",
-   "kind": "faceless",
-   "topic": "XXX: Return of Xander Cage",
-   "why": "This film has garnered significant views, indicating ongoing interest in action films.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: Return of Xander Cage",
-     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "190144 views"
-    }
-   ],
-   "researched": "2026-12-25T05:53:27.725Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, action movie lovers",
-   "format": "facts",
-   "hook": "What makes 'XXX: Return of Xander Cage' a must-watch?",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
    "key": "film-king",
    "kind": "faceless",
    "topic": "King (2026 Film)",
-   "why": "The film 'King' has received considerable attention, indicating public interest in its themes.",
+   "why": "The film 'King' is trending, indicating public interest in its themes or cast.",
    "sources": [
     {
      "source": "wikipedia",
@@ -227,7 +202,7 @@
      "metric": "536651 views"
     }
    ],
-   "researched": "2026-12-25T05:53:27.725Z",
+   "researched": "2026-12-25T13:38:37.211Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -235,9 +210,108 @@
     ],
     "items": 1
    },
-   "audience": "GTA fans, movie enthusiasts",
+   "audience": "moviegoers",
+   "format": "facts",
+   "hook": "What is the buzz around the new film 'King'?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.45,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 35
+  },
+  {
+   "key": "cage-return-xander-xxx",
+   "kind": "faceless",
+   "topic": "XXX: Return of Xander Cage",
+   "why": "This film remains a point of interest, likely due to its action genre appeal.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "XXX: Return of Xander Cage",
+     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-24",
+     "metric": "190144 views"
+    }
+   ],
+   "researched": "2026-12-25T13:38:37.211Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "action movie fans",
+   "format": "explainer",
+   "hook": "What makes 'XXX: Return of Xander Cage' a standout in action cinema?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "comeback-culkin-macaulay",
+   "kind": "faceless",
+   "topic": "Macaulay Culkin's Comeback",
+   "why": "Macaulay Culkin's recent activities have reignited public interest in his career.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Elizabeth Debicki",
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-24",
+     "metric": "98230 views"
+    }
+   ],
+   "researched": "2026-12-25T13:38:37.211Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "general audience",
    "format": "story",
-   "hook": "Uncover the buzz surrounding the film 'King'!",
+   "hook": "What has Macaulay Culkin been up to lately?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 33.8
+  },
+  {
+   "key": "domain-popularity-xxx",
+   "kind": "faceless",
+   "topic": ".xxx Domain Popularity",
+   "why": ".xxx domains have garnered significant attention, reflecting changing internet trends.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-24",
+     "metric": "545218 views"
+    }
+   ],
+   "researched": "2026-12-25T13:38:37.211Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "internet users",
+   "format": "educational",
+   "hook": "What does the .xxx domain signify in today's internet landscape?",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.45,
@@ -249,7 +323,7 @@
    "key": "adventures-booth-cliff-mis",
    "kind": "faceless",
    "topic": "Cliff Booth's Mis-Adventures",
-   "why": "The character Cliff Booth has become a topic of interest, reflecting on pop culture narratives.",
+   "why": "The character Cliff Booth has become a topic of interest, possibly due to recent media discussions.",
    "sources": [
     {
      "source": "wikipedia",
@@ -260,7 +334,7 @@
      "metric": "207045 views"
     }
    ],
-   "researched": "2026-12-25T05:53:27.725Z",
+   "researched": "2026-12-25T13:38:37.211Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -268,9 +342,9 @@
     ],
     "items": 1
    },
-   "audience": "GTA fans, movie buffs",
+   "audience": "film fans",
    "format": "story",
-   "hook": "Dive into the mis-adventures of Cliff Booth!",
+   "hook": "Dive into the mis-adventures of Cliff Booth from 'Once Upon a Time in Hollywood'!",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.44,
@@ -279,21 +353,21 @@
    "score": 32.4
   },
   {
-   "key": "domain-popularity-xxx",
+   "key": "film-werwulf",
    "kind": "faceless",
-   "topic": ".xxx Domain Popularity",
-   "why": ".xxx domains have garnered significant attention, indicating interest in adult content.",
+   "topic": "Werwulf Film",
+   "why": "The Werwulf film is gaining attention, indicating a resurgence of interest in horror or fantasy genres.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "title": "Werwulf",
+     "url": "https://en.wikipedia.org/wiki/Werwulf",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-24",
-     "metric": "545218 views"
+     "metric": "179375 views"
     }
    ],
-   "researched": "2026-12-25T05:53:27.725Z",
+   "researched": "2026-12-25T13:38:37.211Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -301,18 +375,15 @@
     ],
     "items": 1
    },
-   "audience": "GTA fans, internet culture enthusiasts",
-   "format": "explainer",
-   "hook": "What makes the .xxx domain so intriguing?",
+   "audience": "horror/fantasy fans",
+   "format": "story",
+   "hook": "Uncover the story behind the Werwulf film and its impact on the genre!",
    "difficulty": 3,
-   "risks": [
-    "politics",
-    "rights"
-   ],
-   "confidence": 0.45,
+   "risks": [],
+   "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23
+   "score": 32.4
   }
  ]
 }
