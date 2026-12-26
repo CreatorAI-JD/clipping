@@ -1,164 +1,117 @@
 {
- "at": "2026-12-25T22:49:05.704Z",
+ "at": "2026-12-26T05:45:44.957Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 11 opportunities with citations",
- "investigated": 61,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 10 opportunities with citations",
+ "investigated": 67,
  "opportunities": [
   {
-   "key": "gta-trends",
+   "key": "christmas-culture-popular",
    "kind": "faceless",
-   "topic": "GTA 6 Trends",
-   "why": "Interest in upcoming games like GTA 6 is high, as indicated by Google Trends data.",
+   "topic": "Christmas and Popular Culture",
+   "why": "Christmas-themed content is trending with high viewership on platforms like Wikipedia.",
    "sources": [
     {
-     "source": "googleTrends",
-     "title": "avengers darth vader comic 2027",
-     "url": "https://collider.com/star-wars-marvel-hope-assembles-comic-crossover-release-date/",
-     "publisher": "Collider",
-     "date": "Fri, 25 Dec 2026 14:20:00 -0800",
-     "metric": "200+"
+     "source": "wikipedia",
+     "title": "A Christmas Story",
+     "url": "https://en.wikipedia.org/wiki/A_Christmas_Story",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "108175 views"
     },
     {
      "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "title": "Christmas",
+     "url": "https://en.wikipedia.org/wiki/Christmas",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "501149 views"
+     "date": "2026-12-25",
+     "metric": "107493 views"
     },
     {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "83683 views"
+     "source": "hackerNews",
+     "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+     "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+     "publisher": "Hacker News",
+     "date": "2026-12-25T18:32:19Z",
+     "metric": "151 points"
     }
    ],
-   "researched": "2026-12-25T22:49:05.704Z",
+   "researched": "2026-12-26T05:45:44.957Z",
    "evidence": {
     "independentSources": 2,
     "sources": [
-     "googleTrends",
-     "wikipedia"
+     "wikipedia",
+     "hackerNews"
     ],
     "items": 3
    },
-   "audience": "gamers, fans of GTA",
-   "format": "explainer",
-   "hook": "Discover what the latest trends reveal about the anticipation for GTA 6!",
+   "audience": "GTA fans and general gamers",
+   "format": "list",
+   "hook": "Discover the most-read Christmas stories and their impact on gaming culture!",
    "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
+   "risks": [],
    "confidence": 0.75,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 43
+   "score": 53
   },
   {
    "key": "clint-eastwood-influence",
    "kind": "faceless",
    "topic": "Clint Eastwood's Influence",
-   "why": "Clint Eastwood remains a popular figure, with significant Wikipedia views indicating ongoing interest.",
+   "why": "Clint Eastwood remains a popular figure, drawing significant attention.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Clint Eastwood",
      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "892220 views"
+     "date": "2026-12-25",
+     "metric": "386300 views"
     },
     {
      "source": "wikipedia",
      "title": "Clint Eastwood filmography",
      "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "188140 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Scott Eastwood",
-     "url": "https://en.wikipedia.org/wiki/Scott_Eastwood",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "129984 views"
+     "date": "2026-12-25",
+     "metric": "96354 views"
     }
    ],
-   "researched": "2026-12-25T22:49:05.704Z",
+   "researched": "2026-12-26T05:45:44.957Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
      "wikipedia"
     ],
-    "items": 7
+    "items": 2
    },
-   "audience": "film enthusiasts, fans of Clint Eastwood",
+   "audience": "Film enthusiasts and gamers interested in cinematic influences in games",
    "format": "story",
-   "hook": "Explore the enduring legacy of Clint Eastwood in cinema!",
+   "hook": "Explore how Clint Eastwood's films have shaped narratives in gaming!",
    "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
+   "risks": [],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
+   "score": 36
   },
   {
-   "key": "domain-popularity-xxx",
+   "key": "film-king",
    "kind": "faceless",
-   "topic": ".xxx Domain Popularity",
-   "why": ".xxx domains have garnered significant attention, as shown by Wikipedia views.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "545218 views"
-    }
-   ],
-   "researched": "2026-12-25T22:49:05.704Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "internet users, digital culture enthusiasts",
-   "format": "facts",
-   "hook": "What does the popularity of .xxx domains tell us about online culture?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.45,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 25
-  },
-  {
-   "key": "film-insights-king",
-   "kind": "faceless",
-   "topic": "King (2026 Film) Insights",
-   "why": "The film 'King' has attracted a large audience, indicating its relevance in current pop culture.",
+   "topic": "King (2026 Film)",
+   "why": "The film 'King' is currently trending with high viewership.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "King (2026 film)",
      "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "536651 views"
+     "date": "2026-12-25",
+     "metric": "617898 views"
     }
    ],
-   "researched": "2026-12-25T22:49:05.704Z",
+   "researched": "2026-12-26T05:45:44.957Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -166,34 +119,131 @@
     ],
     "items": 1
    },
-   "audience": "moviegoers, film critics",
+   "audience": "Film buffs and gamers interested in cinematic adaptations",
    "format": "explainer",
-   "hook": "Uncover the buzz surrounding the upcoming film 'King'!",
+   "hook": "What makes 'King' a must-watch for gamers and movie lovers alike?",
    "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
+   "risks": [],
    "confidence": 0.45,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 25
+   "score": 35
   },
   {
-   "key": "film-insights-werwulf",
+   "key": "harry-potter-series",
    "kind": "faceless",
-   "topic": "Werwulf Film Insights",
-   "why": "The film 'Werwulf' has gained a notable amount of views, indicating audience interest.",
+   "topic": "Harry Potter TV Series",
+   "why": "The Harry Potter series continues to capture audience interest.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Harry Potter (TV series)",
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "446017 views"
+    }
+   ],
+   "researched": "2026-12-26T05:45:44.957Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Fans of fantasy and gaming narratives",
+   "format": "facts",
+   "hook": "Uncover the connections between Harry Potter and the gaming world!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "gaming-night-saturday-specials",
+   "kind": "faceless",
+   "topic": "Saturday Night Specials in Gaming",
+   "why": "The concept of Saturday night specials is gaining traction.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Saturday night special",
+     "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "345976 views"
+    }
+   ],
+   "researched": "2026-12-26T05:45:44.957Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Gamers looking for weekend entertainment",
+   "format": "list",
+   "hook": "Top Saturday night specials that every gamer should experience!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "competitive-doumb-dric-gaming",
+   "kind": "faceless",
+   "topic": "Cédric Doumbé and Competitive Gaming",
+   "why": "Cédric Doumbé is gaining attention, relevant to competitive gaming.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Cédric Doumbé",
+     "url": "https://en.wikipedia.org/wiki/Cédric_Doumbé",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "308034 views"
+    }
+   ],
+   "researched": "2026-12-26T05:45:44.957Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Esports enthusiasts and gamers",
+   "format": "explainer",
+   "hook": "How does Cédric Doumbé's career inspire competitive gaming?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "gaming-lore-werwulf",
+   "kind": "faceless",
+   "topic": "Werwulf and Gaming Lore",
+   "why": "Werwulf is a trending topic that can connect to gaming lore.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Werwulf",
      "url": "https://en.wikipedia.org/wiki/Werwulf",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "179375 views"
+     "date": "2026-12-25",
+     "metric": "333235 views"
     }
    ],
-   "researched": "2026-12-25T22:49:05.704Z",
+   "researched": "2026-12-26T05:45:44.957Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -201,174 +251,100 @@
     ],
     "items": 1
    },
-   "audience": "horror film fans, movie enthusiasts",
-   "format": "explainer",
-   "hook": "What makes 'Werwulf' a must-watch in the horror genre?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "dune-expectations-part-three",
-   "kind": "faceless",
-   "topic": "Dune: Part Three Expectations",
-   "why": "With significant views on Wikipedia, 'Dune: Part Three' is a hot topic among film fans.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Three",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "166360 views"
-    }
-   ],
-   "researched": "2026-12-25T22:49:05.704Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "sci-fi fans, Dune enthusiasts",
-   "format": "explainer",
-   "hook": "Get ready for the epic conclusion in 'Dune: Part Three'!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "doumb-dric-rise",
-   "kind": "faceless",
-   "topic": "Cédric Doumbé's Rise",
-   "why": "Cédric Doumbé has gained significant attention, indicating a growing interest in his career.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: State of the Union",
-     "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "130950 views"
-    }
-   ],
-   "researched": "2026-12-25T22:49:05.704Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "sports fans, MMA enthusiasts",
+   "audience": "Fantasy and horror game fans",
    "format": "story",
-   "hook": "Discover the journey of MMA star Cédric Doumbé!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "adventures-booth-cliff-mis",
-   "kind": "faceless",
-   "topic": "Cliff Booth's Mis-Adventures",
-   "why": "The interest in 'The Further Mis-Adventures of Cliff Booth' suggests a strong audience for related content.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "The Further Mis-Adventures of Cliff Booth",
-     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "207045 views"
-    }
-   ],
-   "researched": "2026-12-25T22:49:05.704Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "film fans, Quentin Tarantino enthusiasts",
-   "format": "story",
-   "hook": "Dive into the intriguing world of Cliff Booth's adventures!",
+   "hook": "Delve into the lore of Werwulf and its influence on gaming!",
    "difficulty": 3,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 32.4
+  },
+  {
+   "key": "gaming-jake-paul",
+   "kind": "faceless",
+   "topic": "Jake Paul and Gaming",
+   "why": "Jake Paul continues to be a popular figure, intersecting with gaming culture.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Jake Paul",
+     "url": "https://en.wikipedia.org/wiki/Jake_Paul",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "152434 views"
+    }
+   ],
+   "researched": "2026-12-26T05:45:44.957Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Younger gamers and social media followers",
+   "format": "reaction",
+   "hook": "What role does Jake Paul play in the gaming community today?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 32.4
+  },
+  {
+   "key": "culture-gaming-xxx",
+   "kind": "faceless",
+   "topic": ".xxx and Gaming Culture",
+   "why": ".xxx is trending, indicating a curiosity about adult themes in gaming.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "387504 views"
+    }
+   ],
+   "researched": "2026-12-26T05:45:44.957Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Mature gamers and cultural analysts",
+   "format": "explainer",
+   "hook": "What does the .xxx domain reveal about adult content in gaming?",
+   "difficulty": 4,
    "risks": [
     "rights"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 20.4
   },
   {
-   "key": "film-series-xxx",
+   "key": "deaths-gaming-impact",
    "kind": "faceless",
-   "topic": "XXX Film Series",
-   "why": "The XXX film series continues to attract attention, as evidenced by its Wikipedia views.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: Return of Xander Cage",
-     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "190144 views"
-    }
-   ],
-   "researched": "2026-12-25T22:49:05.704Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "adult film viewers, pop culture fans",
-   "format": "facts",
-   "hook": "Explore the impact of the XXX film series on pop culture!",
-   "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "deaths",
-   "kind": "faceless",
-   "topic": "Deaths in 2026",
-   "why": "The topic of notable deaths in 2026 has garnered significant interest, reflecting public curiosity.",
+   "topic": "Deaths in 2026 and Gaming Impact",
+   "why": "The topic of notable deaths can resonate with gaming narratives.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Deaths in 2026",
      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "149494 views"
+     "date": "2026-12-25",
+     "metric": "147522 views"
     }
    ],
-   "researched": "2026-12-25T22:49:05.704Z",
+   "researched": "2026-12-26T05:45:44.957Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -376,52 +352,17 @@
     ],
     "items": 1
    },
-   "audience": "general public, news followers",
-   "format": "list",
-   "hook": "Remembering the notable figures we lost in 2026.",
-   "difficulty": 3,
+   "audience": "Gamers interested in the impact of real-world events on gaming",
+   "format": "story",
+   "hook": "How do real-world events shape the narratives in games?",
+   "difficulty": 4,
    "risks": [
     "tragedy"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "legacy-locke-sondra",
-   "kind": "faceless",
-   "topic": "Sondra Locke's Legacy",
-   "why": "Sondra Locke's life and career continue to attract attention, as shown by Wikipedia views.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Sondra Locke",
-     "url": "https://en.wikipedia.org/wiki/Sondra_Locke",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-24",
-     "metric": "144904 views"
-    }
-   ],
-   "researched": "2026-12-25T22:49:05.704Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "film history enthusiasts, fans of Sondra Locke",
-   "format": "story",
-   "hook": "Explore the impactful career of Sondra Locke in Hollywood!",
-   "difficulty": 3,
-   "risks": [
-    "rights"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 20.4
   }
  ]
 }
