@@ -1,15 +1,15 @@
 {
- "at": "2026-12-26T05:45:44.957Z",
+ "at": "2026-12-26T12:55:11.094Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 10 opportunities with citations",
+ "analyst": "AI analyst (gpt-4o-mini) wrote 14 opportunities with citations",
  "investigated": 67,
  "opportunities": [
   {
-   "key": "christmas-culture-popular",
+   "key": "christmas-space",
    "kind": "faceless",
-   "topic": "Christmas and Popular Culture",
-   "why": "Christmas-themed content is trending with high viewership on platforms like Wikipedia.",
+   "topic": "Christmas in Space",
+   "why": "The interest in Christmas-themed events, such as astronauts conducting a spacewalk on Christmas Eve, highlights a unique intersection of holiday celebrations and space exploration.",
    "sources": [
     {
      "source": "wikipedia",
@@ -33,10 +33,10 @@
      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
      "publisher": "Hacker News",
      "date": "2026-12-25T18:32:19Z",
-     "metric": "151 points"
+     "metric": "190 points"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 2,
     "sources": [
@@ -45,9 +45,9 @@
     ],
     "items": 3
    },
-   "audience": "GTA fans and general gamers",
-   "format": "list",
-   "hook": "Discover the most-read Christmas stories and their impact on gaming culture!",
+   "audience": "space enthusiasts, holiday fans",
+   "format": "story",
+   "hook": "Discover how astronauts celebrate Christmas in space!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.75,
@@ -56,10 +56,10 @@
    "score": 53
   },
   {
-   "key": "clint-eastwood-influence",
+   "key": "clint-eastwood-legacy",
    "kind": "faceless",
-   "topic": "Clint Eastwood's Influence",
-   "why": "Clint Eastwood remains a popular figure, drawing significant attention.",
+   "topic": "Clint Eastwood's Legacy",
+   "why": "Clint Eastwood remains a highly searched figure, indicating ongoing interest in his films and career.",
    "sources": [
     {
      "source": "wikipedia",
@@ -78,7 +78,7 @@
      "metric": "96354 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -86,9 +86,9 @@
     ],
     "items": 2
    },
-   "audience": "Film enthusiasts and gamers interested in cinematic influences in games",
-   "format": "story",
-   "hook": "Explore how Clint Eastwood's films have shaped narratives in gaming!",
+   "audience": "film buffs, Clint Eastwood fans",
+   "format": "history",
+   "hook": "Explore the remarkable career of Clint Eastwood!",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.5,
@@ -100,7 +100,7 @@
    "key": "film-king",
    "kind": "faceless",
    "topic": "King (2026 Film)",
-   "why": "The film 'King' is currently trending with high viewership.",
+   "why": "The film 'King' has garnered significant attention, suggesting a strong interest in its plot and production.",
    "sources": [
     {
      "source": "wikipedia",
@@ -111,7 +111,7 @@
      "metric": "617898 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -119,9 +119,9 @@
     ],
     "items": 1
    },
-   "audience": "Film buffs and gamers interested in cinematic adaptations",
+   "audience": "moviegoers, film critics",
    "format": "explainer",
-   "hook": "What makes 'King' a must-watch for gamers and movie lovers alike?",
+   "hook": "What makes 'King' the most talked-about film this Christmas?",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.45,
@@ -133,7 +133,7 @@
    "key": "harry-potter-series",
    "kind": "faceless",
    "topic": "Harry Potter TV Series",
-   "why": "The Harry Potter series continues to capture audience interest.",
+   "why": "The Harry Potter franchise continues to captivate audiences, especially with new adaptations like the TV series.",
    "sources": [
     {
      "source": "wikipedia",
@@ -144,7 +144,7 @@
      "metric": "446017 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -152,9 +152,9 @@
     ],
     "items": 1
    },
-   "audience": "Fans of fantasy and gaming narratives",
+   "audience": "Harry Potter fans, TV series viewers",
    "format": "facts",
-   "hook": "Uncover the connections between Harry Potter and the gaming world!",
+   "hook": "Uncover the latest developments in the Harry Potter TV series!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.44,
@@ -163,10 +163,10 @@
    "score": 34.4
   },
   {
-   "key": "gaming-night-saturday-specials",
+   "key": "night-saturday-specials",
    "kind": "faceless",
-   "topic": "Saturday Night Specials in Gaming",
-   "why": "The concept of Saturday night specials is gaining traction.",
+   "topic": "Saturday Night Specials",
+   "why": "The concept of Saturday night specials is intriguing, especially in the context of entertainment and cultural events.",
    "sources": [
     {
      "source": "wikipedia",
@@ -177,7 +177,7 @@
      "metric": "345976 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -185,9 +185,9 @@
     ],
     "items": 1
    },
-   "audience": "Gamers looking for weekend entertainment",
-   "format": "list",
-   "hook": "Top Saturday night specials that every gamer should experience!",
+   "audience": "entertainment seekers, cultural enthusiasts",
+   "format": "story",
+   "hook": "What makes Saturday night specials a cultural phenomenon?",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.44,
@@ -196,10 +196,10 @@
    "score": 34.4
   },
   {
-   "key": "competitive-doumb-dric-gaming",
+   "key": "doumb-dric",
    "kind": "faceless",
-   "topic": "Cédric Doumbé and Competitive Gaming",
-   "why": "Cédric Doumbé is gaining attention, relevant to competitive gaming.",
+   "topic": "Cédric Doumbé",
+   "why": "Cédric Doumbé's rising popularity indicates a growing interest in combat sports and MMA.",
    "sources": [
     {
      "source": "wikipedia",
@@ -210,7 +210,7 @@
      "metric": "308034 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -218,9 +218,9 @@
     ],
     "items": 1
    },
-   "audience": "Esports enthusiasts and gamers",
+   "audience": "MMA fans, sports enthusiasts",
    "format": "explainer",
-   "hook": "How does Cédric Doumbé's career inspire competitive gaming?",
+   "hook": "Who is Cédric Doumbé and why is he making headlines?",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.44,
@@ -229,21 +229,21 @@
    "score": 34.4
   },
   {
-   "key": "gaming-lore-werwulf",
+   "key": "life-wonderful",
    "kind": "faceless",
-   "topic": "Werwulf and Gaming Lore",
-   "why": "Werwulf is a trending topic that can connect to gaming lore.",
+   "topic": "It's a Wonderful Life",
+   "why": "This classic film remains a holiday favorite, generating interest during the Christmas season.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Werwulf",
-     "url": "https://en.wikipedia.org/wiki/Werwulf",
+     "title": "It's a Wonderful Life",
+     "url": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-25",
-     "metric": "333235 views"
+     "metric": "146777 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -251,32 +251,32 @@
     ],
     "items": 1
    },
-   "audience": "Fantasy and horror game fans",
+   "audience": "holiday movie fans, classic film lovers",
    "format": "story",
-   "hook": "Delve into the lore of Werwulf and its influence on gaming!",
-   "difficulty": 3,
+   "hook": "Why is 'It's a Wonderful Life' a timeless holiday classic?",
+   "difficulty": 2,
    "risks": [],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
+   "score": 34.4
   },
   {
-   "key": "gaming-jake-paul",
+   "key": "corporation-india-national-payments",
    "kind": "faceless",
-   "topic": "Jake Paul and Gaming",
-   "why": "Jake Paul continues to be a popular figure, intersecting with gaming culture.",
+   "topic": "National Payments Corporation of India",
+   "why": "The National Payments Corporation of India is relevant in discussions about digital payments and technology.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Jake Paul",
-     "url": "https://en.wikipedia.org/wiki/Jake_Paul",
+     "title": "National Payments Corporation of India",
+     "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-25",
-     "metric": "152434 views"
+     "metric": "117177 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -284,9 +284,75 @@
     ],
     "items": 1
    },
-   "audience": "Younger gamers and social media followers",
-   "format": "reaction",
-   "hook": "What role does Jake Paul play in the gaming community today?",
+   "audience": "tech enthusiasts, finance professionals",
+   "format": "facts",
+   "hook": "What role does the National Payments Corporation of India play in digital finance?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 33.8
+  },
+  {
+   "key": "alone-home",
+   "kind": "faceless",
+   "topic": "Home Alone",
+   "why": "The film 'Home Alone' remains a holiday staple, generating interest during the festive season.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Home Alone",
+     "url": "https://en.wikipedia.org/wiki/Home_Alone",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "101667 views"
+    }
+   ],
+   "researched": "2026-12-26T12:55:11.094Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "family audiences, holiday movie fans",
+   "format": "story",
+   "hook": "What makes 'Home Alone' a beloved holiday classic?",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 33.8
+  },
+  {
+   "key": "avengers-doomsday",
+   "kind": "faceless",
+   "topic": "Avengers: Doomsday",
+   "why": "The Avengers franchise remains a hot topic, with 'Doomsday' attracting significant views.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "432678 views"
+    }
+   ],
+   "researched": "2026-12-26T12:55:11.094Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "Marvel fans, comic book enthusiasts",
+   "format": "explainer",
+   "hook": "What can we expect from 'Avengers: Doomsday'?",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.44,
@@ -295,10 +361,43 @@
    "score": 32.4
   },
   {
-   "key": "culture-gaming-xxx",
+   "key": "dune-part-three",
    "kind": "faceless",
-   "topic": ".xxx and Gaming Culture",
-   "why": ".xxx is trending, indicating a curiosity about adult themes in gaming.",
+   "topic": "Dune: Part Three",
+   "why": "The anticipation for 'Dune: Part Three' reflects ongoing interest in the franchise.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Three",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "143608 views"
+    }
+   ],
+   "researched": "2026-12-26T12:55:11.094Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "sci-fi fans, moviegoers",
+   "format": "explainer",
+   "hook": "What can we expect from the upcoming 'Dune: Part Three'?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 32.4
+  },
+  {
+   "key": "domain-xxx",
+   "kind": "faceless",
+   "topic": ".xxx Domain",
+   "why": "The .xxx domain has seen a resurgence in interest, possibly due to discussions around internet domains and their implications.",
    "sources": [
     {
      "source": "wikipedia",
@@ -309,7 +408,7 @@
      "metric": "387504 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -317,23 +416,58 @@
     ],
     "items": 1
    },
-   "audience": "Mature gamers and cultural analysts",
-   "format": "explainer",
-   "hook": "What does the .xxx domain reveal about adult content in gaming?",
-   "difficulty": 4,
+   "audience": "internet users, tech enthusiasts",
+   "format": "facts",
+   "hook": "What does the .xxx domain mean for the internet?",
+   "difficulty": 2,
    "risks": [
-    "rights"
+    "politics"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20.4
+   "score": 24.4
   },
   {
-   "key": "deaths-gaming-impact",
+   "key": "jake-paul",
    "kind": "faceless",
-   "topic": "Deaths in 2026 and Gaming Impact",
-   "why": "The topic of notable deaths can resonate with gaming narratives.",
+   "topic": "Jake Paul",
+   "why": "Jake Paul continues to be a controversial figure, attracting attention across various platforms.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Jake Paul",
+     "url": "https://en.wikipedia.org/wiki/Jake_Paul",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-25",
+     "metric": "152434 views"
+    }
+   ],
+   "researched": "2026-12-26T12:55:11.094Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "YouTube viewers, boxing fans",
+   "format": "reaction",
+   "hook": "What’s the latest buzz around Jake Paul?",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "deaths",
+   "kind": "faceless",
+   "topic": "Deaths in 2026",
+   "why": "The topic of notable deaths in 2026 is timely and relevant, especially during year-end reflections.",
    "sources": [
     {
      "source": "wikipedia",
@@ -344,7 +478,7 @@
      "metric": "147522 views"
     }
    ],
-   "researched": "2026-12-26T05:45:44.957Z",
+   "researched": "2026-12-26T12:55:11.094Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -352,17 +486,17 @@
     ],
     "items": 1
    },
-   "audience": "Gamers interested in the impact of real-world events on gaming",
-   "format": "story",
-   "hook": "How do real-world events shape the narratives in games?",
-   "difficulty": 4,
+   "audience": "general public, news followers",
+   "format": "list",
+   "hook": "Remembering the notable figures we lost in 2026.",
+   "difficulty": 3,
    "risks": [
     "tragedy"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20.4
+   "score": 22.4
   }
  ]
 }
