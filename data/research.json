@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T05:37:45.821Z",
+ "at": "2026-12-27T13:06:22.185Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
  "analyst": "AI analyst (gpt-4o-mini) wrote 4 opportunities with citations",
@@ -9,7 +9,7 @@
    "key": "gta",
    "kind": "faceless",
    "topic": "GTA 6",
-   "why": "The anticipation for GTA 6 is high, making it a trending topic.",
+   "why": "The anticipation for GTA 6 is high, and it is a trending topic among gamers.",
    "sources": [
     {
      "source": "wikipedia",
@@ -28,7 +28,7 @@
      "metric": "70358 views"
     }
    ],
-   "researched": "2026-12-27T05:37:45.821Z",
+   "researched": "2026-12-27T13:06:22.185Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -36,9 +36,9 @@
     ],
     "items": 2
    },
-   "audience": "GTA fans, gamers",
+   "audience": "gamers, GTA fans",
    "format": "explainer",
-   "hook": "What makes GTA 6 one of the most anticipated games?",
+   "hook": "Discover what makes GTA 6 one of the most anticipated games of the decade!",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.5,
@@ -50,7 +50,7 @@
    "key": "gta-online",
    "kind": "faceless",
    "topic": "GTA Online",
-   "why": "GTA Online continues to be popular among players.",
+   "why": "GTA Online continues to be popular, with ongoing updates and community engagement.",
    "sources": [
     {
      "source": "wikipedia",
@@ -61,7 +61,7 @@
      "metric": "539928 views"
     }
    ],
-   "researched": "2026-12-27T05:37:45.821Z",
+   "researched": "2026-12-27T13:06:22.185Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -71,7 +71,7 @@
    },
    "audience": "GTA Online players",
    "format": "facts",
-   "hook": "Discover the latest updates in GTA Online!",
+   "hook": "Learn about the latest updates and features in GTA Online that keep players coming back!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.45,
@@ -83,7 +83,7 @@
    "key": "features-gta",
    "kind": "faceless",
    "topic": "GTA 6 Features",
-   "why": "Fans are eager to learn about new features in GTA 6.",
+   "why": "Fans are eager to learn about potential features and gameplay mechanics of GTA 6.",
    "sources": [
     {
      "source": "wikipedia",
@@ -94,7 +94,7 @@
      "metric": "449336 views"
     }
    ],
-   "researched": "2026-12-27T05:37:45.821Z",
+   "researched": "2026-12-27T13:06:22.185Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -102,9 +102,9 @@
     ],
     "items": 1
    },
-   "audience": "GTA enthusiasts",
+   "audience": "gamers, GTA enthusiasts",
    "format": "list",
-   "hook": "Top features we hope to see in GTA 6!",
+   "hook": "Check out the most rumored features of GTA 6 that could change the game!",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.44,
@@ -116,7 +116,7 @@
    "key": "gta-streamers",
    "kind": "faceless",
    "topic": "GTA Streamers",
-   "why": "Streamers are a significant part of the gaming community, especially for GTA.",
+   "why": "Streamers are a significant part of the GTA community, influencing trends and gameplay styles.",
    "sources": [
     {
      "source": "wikipedia",
@@ -127,7 +127,7 @@
      "metric": "534810 views"
     }
    ],
-   "researched": "2026-12-27T05:37:45.821Z",
+   "researched": "2026-12-27T13:06:22.185Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -135,9 +135,9 @@
     ],
     "items": 1
    },
-   "audience": "GTA streamers and viewers",
+   "audience": "GTA fans, streaming enthusiasts",
    "format": "story",
-   "hook": "Meet the top streamers who are redefining GTA gameplay!",
+   "hook": "Explore how top streamers are shaping the GTA gaming experience!",
    "difficulty": 4,
    "risks": [],
    "confidence": 0.45,
