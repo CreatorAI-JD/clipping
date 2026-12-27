@@ -1,149 +1,53 @@
 {
- "at": "2026-12-27T13:06:22.185Z",
+ "at": "2026-12-27T22:11:15.019Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 4 opportunities with citations",
- "investigated": 69,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
+ "investigated": 68,
  "opportunities": [
   {
-   "key": "gta",
+   "key": "gta-trends",
    "kind": "faceless",
-   "topic": "GTA 6",
-   "why": "The anticipation for GTA 6 is high, and it is a trending topic among gamers.",
+   "topic": "GTA 6 Trends",
+   "why": "GTA 6 is generating significant interest as indicated by Google Trends data.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-26",
-     "metric": "438750 views"
+     "source": "googleTrends",
+     "title": "sheriff country",
+     "url": "https://collider.com/fire-country-season-5-finale-release-date-cbs/",
+     "publisher": "Collider",
+     "date": "Sun, 27 Dec 2026 13:50:00 -0800",
+     "metric": "200+"
     },
     {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-26",
-     "metric": "70358 views"
+     "source": "hackerNews",
+     "title": "He was one of the world’s most wanted men, so he bought a west African country",
+     "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+     "publisher": "Hacker News",
+     "date": "2026-12-27T10:48:46Z",
+     "metric": "257 points"
     }
    ],
-   "researched": "2026-12-27T13:06:22.185Z",
+   "researched": "2026-12-27T22:11:15.019Z",
    "evidence": {
-    "independentSources": 1,
+    "independentSources": 2,
     "sources": [
-     "wikipedia"
+     "googleTrends",
+     "hackerNews"
     ],
     "items": 2
    },
-   "audience": "gamers, GTA fans",
+   "audience": "GTA fans, gamers",
    "format": "explainer",
-   "hook": "Discover what makes GTA 6 one of the most anticipated games of the decade!",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 36
-  },
-  {
-   "key": "gta-online",
-   "kind": "faceless",
-   "topic": "GTA Online",
-   "why": "GTA Online continues to be popular, with ongoing updates and community engagement.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "King (2026 film)",
-     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-26",
-     "metric": "539928 views"
-    }
-   ],
-   "researched": "2026-12-27T13:06:22.185Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA Online players",
-   "format": "facts",
-   "hook": "Learn about the latest updates and features in GTA Online that keep players coming back!",
+   "hook": "Explore the latest trends surrounding GTA 6 and what they mean for fans.",
    "difficulty": 2,
-   "risks": [],
-   "confidence": 0.45,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 35
-  },
-  {
-   "key": "features-gta",
-   "kind": "faceless",
-   "topic": "GTA 6 Features",
-   "why": "Fans are eager to learn about potential features and gameplay mechanics of GTA 6.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-26",
-     "metric": "449336 views"
-    }
+   "risks": [
+    "speculation"
    ],
-   "researched": "2026-12-27T13:06:22.185Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, GTA enthusiasts",
-   "format": "list",
-   "hook": "Check out the most rumored features of GTA 6 that could change the game!",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.44,
+   "confidence": 0.65,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
-  },
-  {
-   "key": "gta-streamers",
-   "kind": "faceless",
-   "topic": "GTA Streamers",
-   "why": "Streamers are a significant part of the GTA community, influencing trends and gameplay styles.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Harry Potter (TV series)",
-     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-26",
-     "metric": "534810 views"
-    }
-   ],
-   "researched": "2026-12-27T13:06:22.185Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, streaming enthusiasts",
-   "format": "story",
-   "hook": "Explore how top streamers are shaping the GTA gaming experience!",
-   "difficulty": 4,
-   "risks": [],
-   "confidence": 0.45,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 31
+   "score": 37
   }
  ]
 }
