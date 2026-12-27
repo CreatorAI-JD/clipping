@@ -1,240 +1,67 @@
 {
- "at": "2026-12-26T21:44:23.161Z",
+ "at": "2026-12-27T05:37:45.821Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 9 opportunities with citations",
- "investigated": 67,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 4 opportunities with citations",
+ "investigated": 69,
  "opportunities": [
   {
-   "key": "christmas-movies",
+   "key": "gta",
    "kind": "faceless",
-   "topic": "Christmas Movies",
-   "why": "Christmas-themed content is highly searched during the holiday season.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "A Christmas Story",
-     "url": "https://en.wikipedia.org/wiki/A_Christmas_Story",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "108175 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Christmas",
-     "url": "https://en.wikipedia.org/wiki/Christmas",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "107493 views"
-    }
-   ],
-   "researched": "2026-12-26T21:44:23.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "holiday movie fans, GTA fans",
-   "format": "list",
-   "hook": "Check out the most beloved Christmas movies of all time!",
-   "difficulty": 1,
-   "risks": [],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 40
-  },
-  {
-   "key": "clint-eastwood",
-   "kind": "faceless",
-   "topic": "Clint Eastwood",
-   "why": "Clint Eastwood remains a popular figure, as evidenced by high view counts on Wikipedia.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Clint Eastwood",
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "386300 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Clint Eastwood filmography",
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "96354 views"
-    }
-   ],
-   "researched": "2026-12-26T21:44:23.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "film enthusiasts, GTA fans",
-   "format": "story",
-   "hook": "Discover the legacy of Clint Eastwood and his impact on cinema.",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 38
-  },
-  {
-   "key": "xxx",
-   "kind": "faceless",
-   "topic": ".xxx",
-   "why": "The topic has garnered significant attention, indicating curiosity.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "387504 views"
-    }
-   ],
-   "researched": "2026-12-26T21:44:23.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "curious viewers, GTA fans",
-   "format": "facts",
-   "hook": "Uncover the story behind the .xxx domain and its implications.",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "night-saturday-special",
-   "kind": "faceless",
-   "topic": "Saturday Night Special",
-   "why": "This topic has a notable view count, suggesting interest.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Saturday night special",
-     "url": "https://en.wikipedia.org/wiki/Saturday_night_special",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "345976 views"
-    }
-   ],
-   "researched": "2026-12-26T21:44:23.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "music fans, GTA fans",
-   "format": "story",
-   "hook": "What is the significance of the Saturday Night Special in music history?",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "film-king",
-   "kind": "faceless",
-   "topic": "King (2026 film)",
-   "why": "The film has garnered significant attention, indicating a growing interest.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "King (2026 film)",
-     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "617898 views"
-    }
-   ],
-   "researched": "2026-12-26T21:44:23.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "film buffs, GTA fans",
-   "format": "explainer",
-   "hook": "What makes 'King' a must-watch film of 2026?",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.45,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 33
-  },
-  {
-   "key": "harry-potter-series",
-   "kind": "faceless",
-   "topic": "Harry Potter (TV series)",
-   "why": "The Harry Potter franchise continues to captivate audiences, as shown by its view count.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Harry Potter (TV series)",
-     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "446017 views"
-    }
-   ],
-   "researched": "2026-12-26T21:44:23.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Harry Potter fans, GTA fans",
-   "format": "story",
-   "hook": "Explore the new Harry Potter TV series and its connection to the original films.",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
-  },
-  {
-   "key": "avengers-doomsday",
-   "kind": "faceless",
-   "topic": "Avengers: Doomsday",
-   "why": "Interest in superhero films remains high, as indicated by its popularity.",
+   "topic": "GTA 6",
+   "why": "The anticipation for GTA 6 is high, making it a trending topic.",
    "sources": [
     {
      "source": "wikipedia",
      "title": "Avengers: Doomsday",
      "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "432678 views"
+     "date": "2026-12-26",
+     "metric": "438750 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-26",
+     "metric": "70358 views"
     }
    ],
-   "researched": "2026-12-26T21:44:23.161Z",
+   "researched": "2026-12-27T05:37:45.821Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "GTA fans, gamers",
+   "format": "explainer",
+   "hook": "What makes GTA 6 one of the most anticipated games?",
+   "difficulty": 3,
+   "risks": [],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 36
+  },
+  {
+   "key": "gta-online",
+   "kind": "faceless",
+   "topic": "GTA Online",
+   "why": "GTA Online continues to be popular among players.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "King (2026 film)",
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-26",
+     "metric": "539928 views"
+    }
+   ],
+   "researched": "2026-12-27T05:37:45.821Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -242,9 +69,42 @@
     ],
     "items": 1
    },
-   "audience": "superhero movie fans, GTA fans",
-   "format": "explainer",
-   "hook": "What to expect from the upcoming Avengers: Doomsday?",
+   "audience": "GTA Online players",
+   "format": "facts",
+   "hook": "Discover the latest updates in GTA Online!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.45,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 35
+  },
+  {
+   "key": "features-gta",
+   "kind": "faceless",
+   "topic": "GTA 6 Features",
+   "why": "Fans are eager to learn about new features in GTA 6.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-26",
+     "metric": "449336 views"
+    }
+   ],
+   "researched": "2026-12-27T05:37:45.821Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA enthusiasts",
+   "format": "list",
+   "hook": "Top features we hope to see in GTA 6!",
    "difficulty": 3,
    "risks": [],
    "confidence": 0.44,
@@ -253,21 +113,21 @@
    "score": 32.4
   },
   {
-   "key": "werwulf",
+   "key": "gta-streamers",
    "kind": "faceless",
-   "topic": "Werwulf",
-   "why": "The topic has captured attention, indicating a potential interest area.",
+   "topic": "GTA Streamers",
+   "why": "Streamers are a significant part of the gaming community, especially for GTA.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "Werwulf",
-     "url": "https://en.wikipedia.org/wiki/Werwulf",
+     "title": "Harry Potter (TV series)",
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
      "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "333235 views"
+     "date": "2026-12-26",
+     "metric": "534810 views"
     }
    ],
-   "researched": "2026-12-26T21:44:23.161Z",
+   "researched": "2026-12-27T05:37:45.821Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -275,48 +135,15 @@
     ],
     "items": 1
    },
-   "audience": "horror fans, GTA fans",
-   "format": "explainer",
-   "hook": "Dive into the lore of Werwulf and its cultural significance.",
-   "difficulty": 3,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
-  },
-  {
-   "key": "doumb-dric",
-   "kind": "faceless",
-   "topic": "Cédric Doumbé",
-   "why": "Cédric Doumbé is a rising star in combat sports, attracting interest.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Cédric Doumbé",
-     "url": "https://en.wikipedia.org/wiki/Cédric_Doumbé",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-25",
-     "metric": "308034 views"
-    }
-   ],
-   "researched": "2026-12-26T21:44:23.161Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "sports fans, GTA fans",
+   "audience": "GTA streamers and viewers",
    "format": "story",
-   "hook": "Learn about Cédric Doumbé's journey to becoming a champion.",
-   "difficulty": 3,
+   "hook": "Meet the top streamers who are redefining GTA gameplay!",
+   "difficulty": 4,
    "risks": [],
-   "confidence": 0.44,
+   "confidence": 0.45,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 32.4
+   "score": 31
   }
  ]
 }

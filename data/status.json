@@ -1,13 +1,13 @@
 {
- "at": "2026-12-26T21:44:23.161Z",
+ "at": "2026-12-27T05:37:45.821Z",
  "ok": true,
- "next": "2026-12-27T03:44:23.161Z",
+ "next": "2026-12-27T11:37:45.821Z",
  "sources": [
   {
    "name": "googleTrends",
    "ok": true,
    "count": 10,
-   "ms": 248
+   "ms": 191
   },
   {
    "name": "googleNews",
@@ -19,13 +19,13 @@
    "name": "wikipedia",
    "ok": true,
    "count": 40,
-   "ms": 70
+   "ms": 174
   },
   {
    "name": "hackerNews",
    "ok": true,
    "count": 20,
-   "ms": 280
+   "ms": 254
   },
   {
    "name": "reddit",
@@ -43,16 +43,16 @@
    "name": "twitch",
    "ok": true,
    "count": 0,
-   "ms": 257
+   "ms": 239
   },
   {
    "name": "kick",
    "ok": true,
    "count": 0,
-   "ms": 149
+   "ms": 136
   }
  ],
  "errors": [],
- "usd": 0.00100725,
- "summary": "67 topics investigated, 9 opportunities, 0 planned"
+ "usd": 0.00101865,
+ "summary": "69 topics investigated, 4 opportunities, 0 planned"
 }
