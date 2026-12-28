@@ -1,53 +1,341 @@
 {
- "at": "2026-12-27T22:11:15.019Z",
+ "at": "2026-12-28T06:14:59.387Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
- "investigated": 68,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 9 opportunities with citations",
+ "investigated": 67,
  "opportunities": [
   {
-   "key": "gta-trends",
+   "key": "culture-gta-popular",
    "kind": "faceless",
-   "topic": "GTA 6 Trends",
-   "why": "GTA 6 is generating significant interest as indicated by Google Trends data.",
+   "topic": "GTA 6 and Popular Culture",
+   "why": "The interest in popular culture references, such as the 'Doomsday' scene, indicates a broader engagement with media that could tie into GTA 6's narrative.",
    "sources": [
     {
      "source": "googleTrends",
-     "title": "sheriff country",
-     "url": "https://collider.com/fire-country-season-5-finale-release-date-cbs/",
+     "title": "joe russo doomsday credits scene",
+     "url": "https://collider.com/avengers-secret-wars-filming-start-end-date-london-russo-brothers/",
      "publisher": "Collider",
-     "date": "Sun, 27 Dec 2026 13:50:00 -0800",
+     "date": "Sun, 27 Dec 2026 21:10:00 -0800",
      "metric": "200+"
     },
     {
-     "source": "hackerNews",
-     "title": "He was one of the world’s most wanted men, so he bought a west African country",
-     "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-     "publisher": "Hacker News",
-     "date": "2026-12-27T10:48:46Z",
-     "metric": "257 points"
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "438901 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "71077 views"
     }
    ],
-   "researched": "2026-12-27T22:11:15.019Z",
+   "researched": "2026-12-28T06:14:59.387Z",
    "evidence": {
     "independentSources": 2,
     "sources": [
      "googleTrends",
-     "hackerNews"
+     "wikipedia"
     ],
-    "items": 2
+    "items": 3
    },
-   "audience": "GTA fans, gamers",
+   "audience": "GTA fans, pop culture enthusiasts",
    "format": "explainer",
-   "hook": "Explore the latest trends surrounding GTA 6 and what they mean for fans.",
+   "hook": "Explore how GTA 6 might reflect or parody current pop culture trends.",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.75,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 41
+  },
+  {
+   "key": "culture-gaming-xxx",
+   "kind": "faceless",
+   "topic": ".xxx and Gaming Culture",
+   "why": ".xxx's high view count suggests a significant interest in adult-themed content, which can intersect with gaming culture discussions.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "525713 views"
+    }
+   ],
+   "researched": "2026-12-28T06:14:59.387Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "adult gamers, content creators",
+   "format": "facts",
+   "hook": "Discover the surprising connections between adult content and gaming culture.",
+   "difficulty": 2,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.45,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 25
+  },
+  {
+   "key": "cinematic-gaming-trends",
+   "kind": "faceless",
+   "topic": "Cinematic Trends in Gaming",
+   "why": "The popularity of 'Werwulf' suggests a growing interest in horror themes, which could influence future GTA titles.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Werwulf",
+     "url": "https://en.wikipedia.org/wiki/Werwulf",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "320848 views"
+    }
+   ],
+   "researched": "2026-12-28T06:14:59.387Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, horror fans",
+   "format": "list",
+   "hook": "Top horror themes that could make their way into GTA 6.",
    "difficulty": 2,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.65,
+   "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 37
+   "score": 24.4
+  },
+  {
+   "key": "cultural-gaming-references",
+   "kind": "faceless",
+   "topic": "Cultural References in Gaming",
+   "why": "The interest in 'The Further Mis-Adventures of Cliff Booth' shows how cultural references can enhance gaming experiences.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "185452 views"
+    }
+   ],
+   "researched": "2026-12-28T06:14:59.387Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, pop culture fans",
+   "format": "explainer",
+   "hook": "Exploring cultural references in GTA's storytelling.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "film-gta-influence",
+   "kind": "faceless",
+   "topic": "Film Influence on GTA",
+   "why": "The popularity of films like 'King' indicates a trend where cinematic narratives influence gaming, particularly in storytelling.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "King (2026 film)",
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "461954 views"
+    }
+   ],
+   "researched": "2026-12-28T06:14:59.387Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, film buffs",
+   "format": "story",
+   "hook": "How films are shaping the narratives in games like GTA 6.",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "gaming-series",
+   "kind": "faceless",
+   "topic": "TV Series and Gaming",
+   "why": "The interest in the Harry Potter TV series shows a trend of adapting beloved franchises, which could relate to GTA's potential expansions.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Harry Potter (TV series)",
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "382687 views"
+    }
+   ],
+   "researched": "2026-12-28T06:14:59.387Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, TV series fans",
+   "format": "explainer",
+   "hook": "What can GTA learn from successful TV adaptations?",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "figures-gaming-iconic",
+   "kind": "faceless",
+   "topic": "Iconic Figures in Gaming",
+   "why": "Clint Eastwood's popularity indicates a strong connection between iconic figures and gaming narratives.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Clint Eastwood",
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "200954 views"
+    }
+   ],
+   "researched": "2026-12-28T06:14:59.387Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, film enthusiasts",
+   "format": "story",
+   "hook": "How iconic figures like Clint Eastwood influence gaming characters.",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "adaptations-gaming",
+   "kind": "faceless",
+   "topic": "Adaptations in Gaming",
+   "why": "The buzz around 'Dune: Part Three' highlights the trend of adapting complex narratives, relevant for GTA's storytelling.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Three",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "177691 views"
+    }
+   ],
+   "researched": "2026-12-28T06:14:59.387Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, film fans",
+   "format": "facts",
+   "hook": "How adaptations influence the storytelling in games like GTA.",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "gaming-influence-international",
+   "kind": "faceless",
+   "topic": "International Influence on Gaming",
+   "why": "The interest in 'Aakasamlo Oka Tara' suggests a growing global influence on gaming narratives.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Aakasamlo Oka Tara",
+     "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-27",
+     "metric": "160797 views"
+    }
+   ],
+   "researched": "2026-12-28T06:14:59.387Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, international film fans",
+   "format": "story",
+   "hook": "How international films are shaping the narratives in GTA.",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
   }
  ]
 }
