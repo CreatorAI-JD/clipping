@@ -1,90 +1,50 @@
 {
- "at": "2026-12-29T14:56:23.407Z",
+ "at": "2026-12-29T23:30:36.114Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 5 opportunities with citations",
- "investigated": 67,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 2 opportunities with citations",
+ "investigated": 69,
  "opportunities": [
   {
-   "key": "clint-eastwood",
+   "key": "gaming-grand-hypothesis-riemann",
    "kind": "faceless",
-   "topic": "Clint Eastwood",
-   "why": "Clint Eastwood remains a popular figure, as evidenced by significant Wikipedia views.",
+   "topic": "Grand Riemann Hypothesis and Gaming",
+   "why": "The intersection of advanced mathematics and popular gaming topics like GTA can attract a niche audience interested in both fields.",
    "sources": [
     {
-     "source": "googleTrends",
-     "title": "francesca eastwood tribute clint eastwood",
-     "url": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769",
-     "publisher": "People.com",
-     "date": "Tue, 29 Dec 2026 06:10:00 -0800",
-     "metric": "200+"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Clint Eastwood",
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-28",
-     "metric": "158181 views"
+     "source": "hackerNews",
+     "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+     "url": "https://github.com/constantterm/gln",
+     "publisher": "Hacker News",
+     "date": "2026-12-29T11:58:22Z",
+     "metric": "277 points"
     }
    ],
-   "researched": "2026-12-29T14:56:23.407Z",
+   "researched": "2026-12-29T23:30:36.114Z",
    "evidence": {
-    "independentSources": 2,
+    "independentSources": 1,
     "sources": [
-     "googleTrends",
-     "wikipedia"
+     "hackerNews"
     ],
-    "items": 2
+    "items": 1
    },
-   "audience": "movie enthusiasts, fans of classic cinema",
-   "format": "facts",
-   "hook": "Discover why Clint Eastwood continues to capture public interest.",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.69,
-   "niche": false,
+   "audience": "Gamers and math enthusiasts",
+   "format": "explainer",
+   "hook": "Explore how the Grand Riemann Hypothesis relates to the gaming world!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.39,
+   "niche": true,
    "method": "cross-source evidence + AI analyst (cited)",
    "score": 49.4
   },
   {
-   "key": "avengers-doomsday",
+   "key": "culture-gaming-popular",
    "kind": "faceless",
-   "topic": "Avengers: Doomsday",
-   "why": "The Avengers franchise remains a hot topic in pop culture.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-28",
-     "metric": "378763 views"
-    }
-   ],
-   "researched": "2026-12-29T14:56:23.407Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "comic book fans, movie lovers",
-   "format": "list",
-   "hook": "What makes Avengers: Doomsday a must-watch? Let's break it down!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "xxx",
-   "kind": "faceless",
-   "topic": ".xxx",
-   "why": "Unique topics can generate curiosity and engagement.",
+   "topic": "Popular Culture and Gaming",
+   "why": "The popularity of various media can reflect trends in gaming, making it relevant to discuss how these influences manifest in games like GTA.",
    "sources": [
     {
      "source": "wikipedia",
@@ -95,7 +55,7 @@
      "metric": "422558 views"
     }
    ],
-   "researched": "2026-12-29T14:56:23.407Z",
+   "researched": "2026-12-29T23:30:36.114Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -103,94 +63,17 @@
     ],
     "items": 1
    },
-   "audience": "internet culture enthusiasts",
-   "format": "explainer",
-   "hook": "What does .xxx represent in the digital world? Let's explore!",
+   "audience": "Pop culture enthusiasts and gamers",
+   "format": "list",
+   "hook": "See how the most-read topics of the year influence gaming trends!",
    "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "castro-fidel",
-   "kind": "faceless",
-   "topic": "Fidel Castro",
-   "why": "Fidel Castro's historical significance keeps him relevant in discussions about politics and history.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Fidel Castro",
-     "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-28",
-     "metric": "121038 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Raúl Castro",
-     "url": "https://en.wikipedia.org/wiki/Raúl_Castro",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-28",
-     "metric": "96979 views"
-    }
-   ],
-   "researched": "2026-12-29T14:56:23.407Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "history buffs, political science students",
-   "format": "history",
-   "hook": "Explore the life and legacy of Fidel Castro, a pivotal figure in modern history.",
-   "difficulty": 3,
    "risks": [
-    "politics"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "attack-cuba-states-united",
-   "kind": "faceless",
-   "topic": "2026 United States attack on Cuba",
-   "why": "Recent events involving Cuba are likely to spark interest and discussion.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "2026 United States attack on Cuba",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-28",
-     "metric": "239004 views"
-    }
-   ],
-   "researched": "2026-12-29T14:56:23.407Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "news followers, political analysts",
-   "format": "story",
-   "hook": "What led to the 2026 United States attack on Cuba? Find out here.",
-   "difficulty": 4,
-   "risks": [
-    "politics",
-    "sensitive topic: check before covering"
+    "speculation"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20.4
+   "score": 24.4
   }
  ]
 }
