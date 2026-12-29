@@ -1,542 +1,273 @@
 {
- "at": "2026-12-28T16:39:26.333Z",
+ "at": "2026-12-29T01:49:17.960Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 16 opportunities with citations",
- "investigated": 68,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 7 opportunities with citations",
+ "investigated": 28,
  "opportunities": [
   {
-   "key": "gta",
+   "key": "hacking-security",
    "kind": "faceless",
-   "topic": "GTA 6",
-   "why": "GTA 6 is a highly anticipated game that continues to generate buzz and interest among fans.",
+   "topic": "Hacking and Security",
+   "why": "Recent discussions about hacking incidents and security breaches are trending, highlighting the importance of cybersecurity.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Avengers: Doomsday",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "438901 views"
+     "source": "hackerNews",
+     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T02:32:15Z",
+     "metric": "2920 points"
     },
     {
-     "source": "wikipedia",
-     "title": "Avengers: Secret Wars",
-     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "71077 views"
+     "source": "hackerNews",
+     "title": "Check if Claude's trojan ran on your device",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T20:36:56Z",
+     "metric": "677 points"
+    },
+    {
+     "source": "hackerNews",
+     "title": "The Mind of a DeepSeek Engineer",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T19:51:59Z",
+     "metric": "282 points"
     }
    ],
-   "researched": "2026-12-28T16:39:26.333Z",
+   "researched": "2026-12-29T01:49:17.960Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
-    "items": 2
+    "items": 3
    },
-   "audience": "gamers, GTA fans",
-   "format": "explainer",
-   "hook": "Discover why GTA 6 is one of the most talked-about games today!",
-   "difficulty": 2,
+   "audience": "gamers, tech enthusiasts",
+   "format": "educational",
+   "hook": "Explore the latest in hacking incidents and their implications for tech security.",
+   "difficulty": 3,
    "risks": [
-    "speculation"
+    "speculation",
+    "rights"
    ],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
+   "score": 26
   },
   {
-   "key": "gta-online",
+   "key": "events-gaming-global-impacting",
    "kind": "faceless",
-   "topic": "GTA Online",
-   "why": "GTA Online remains popular and relevant, attracting a large player base and community engagement.",
+   "topic": "Global Events Impacting Gaming",
+   "why": "Current global events, such as military actions, can influence gaming narratives and player sentiments.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "525713 views"
+     "source": "hackerNews",
+     "title": "US launches airstrikes on Cuba",
+     "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T07:39:31Z",
+     "metric": "889 points"
     }
    ],
-   "researched": "2026-12-28T16:39:26.333Z",
+   "researched": "2026-12-29T01:49:17.960Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
     "items": 1
    },
-   "audience": "gamers, GTA Online players",
-   "format": "facts",
-   "hook": "Learn about the latest trends in GTA Online that keep players coming back!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.45,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 25
-  },
-  {
-   "key": "gta-streamers",
-   "kind": "faceless",
-   "topic": "GTA streamers",
-   "why": "Streamers play a significant role in promoting games like GTA, creating a vibrant community.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Harry Potter (TV series)",
-     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "382687 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, streaming enthusiasts",
+   "audience": "gamers, news followers",
    "format": "reaction",
-   "hook": "See how streamers are shaping the future of GTA gameplay!",
+   "hook": "How do global events shape the gaming landscape?",
    "difficulty": 2,
    "risks": [
-    "rights"
+    "politics"
    ],
-   "confidence": 0.44,
+   "confidence": 0.4,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
+   "score": 22
   },
   {
-   "key": "gta-online-updates",
+   "key": "community-issues-reactions-tech",
    "kind": "faceless",
-   "topic": "GTA Online updates",
-   "why": "Regular updates to GTA Online keep the game fresh and engaging for players.",
+   "topic": "Community Reactions to Tech Issues",
+   "why": "Community responses to tech controversies can reveal insights into user sentiments and trends.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Clint Eastwood",
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "200954 views"
+     "source": "hackerNews",
+     "title": "Fraude – Anthropic Wall of Shame",
+     "url": "https://edison-land.github.io/fraude/?lang=en",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T20:39:57Z",
+     "metric": "402 points"
     }
    ],
-   "researched": "2026-12-28T16:39:26.333Z",
+   "researched": "2026-12-29T01:49:17.960Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
     "items": 1
    },
-   "audience": "gamers, GTA Online players",
-   "format": "facts",
-   "hook": "Find out what new updates are coming to GTA Online!",
+   "audience": "gamers, tech community",
+   "format": "reaction",
+   "hook": "How is the tech community reacting to recent controversies?",
    "difficulty": 2,
    "risks": [
-    "speculation"
+    "speculation",
+    "politics"
    ],
-   "confidence": 0.44,
+   "confidence": 0.39,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
+   "score": 21.4
   },
   {
-   "key": "community-events-gta-online",
+   "key": "challenges-development",
    "kind": "faceless",
-   "topic": "GTA Online community events",
-   "why": "Community events in GTA Online foster player interaction and engagement.",
+   "topic": "AI Development Challenges",
+   "why": "The conversation around AI development and its challenges is becoming increasingly relevant as technology evolves.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Aakasamlo Oka Tara",
-     "url": "https://en.wikipedia.org/wiki/Aakasamlo_Oka_Tara",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "160797 views"
+     "source": "hackerNews",
+     "title": "Time to DeClaude",
+     "url": "https://de-claude.net/",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T20:36:07Z",
+     "metric": "1205 points"
     }
    ],
-   "researched": "2026-12-28T16:39:26.333Z",
+   "researched": "2026-12-29T01:49:17.960Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
     "items": 1
    },
-   "audience": "gamers, GTA Online players",
-   "format": "list",
-   "hook": "Check out the most exciting community events happening in GTA Online!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "date-gta-release-speculation",
-   "kind": "faceless",
-   "topic": "GTA 6 release date speculation",
-   "why": "Fans are eager for any hints regarding the release date of GTA 6.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Deaths in 2026",
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "140611 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, GTA fans",
+   "audience": "tech enthusiasts, gamers",
    "format": "explainer",
-   "hook": "What do the latest rumors say about the release date of GTA 6?",
-   "difficulty": 2,
+   "hook": "Dive into the challenges faced in the development of AI technologies today.",
+   "difficulty": 3,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.44,
+   "confidence": 0.4,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
+   "score": 20
   },
   {
-   "key": "gta-online-player-strategies",
+   "key": "challenges-open-software-source",
    "kind": "faceless",
-   "topic": "GTA Online player strategies",
-   "why": "Players are always looking for tips and strategies to improve their gameplay in GTA Online.",
+   "topic": "Open Source Software Challenges",
+   "why": "The decline of support for open source projects is a pressing issue in the tech community.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "Bel Powley",
-     "url": "https://en.wikipedia.org/wiki/Bel_Powley",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "138593 views"
+     "source": "hackerNews",
+     "title": "Linux man-pages are no longer maintained due to lack of funding",
+     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T20:16:25Z",
+     "metric": "602 points"
     }
    ],
-   "researched": "2026-12-28T16:39:26.333Z",
+   "researched": "2026-12-29T01:49:17.960Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
     "items": 1
    },
-   "audience": "gamers, GTA Online players",
+   "audience": "developers, tech enthusiasts",
    "format": "educational",
-   "hook": "Discover the best strategies to dominate in GTA Online!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "economy-gta-online",
-   "kind": "faceless",
-   "topic": "GTA Online economy",
-   "why": "Understanding the in-game economy of GTA Online can help players maximize their experience.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dominic McLaughlin",
-     "url": "https://en.wikipedia.org/wiki/Dominic_McLaughlin",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "129529 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, GTA Online players",
-   "format": "educational",
-   "hook": "Learn how to navigate the economy of GTA Online for better gameplay!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "gta-soundtrack",
-   "kind": "faceless",
-   "topic": "GTA 6 soundtrack",
-   "why": "The soundtrack of GTA games is often a highlight, and fans are eager for news on GTA 6's music.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Beau Greaves",
-     "url": "https://en.wikipedia.org/wiki/Beau_Greaves",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "125964 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, music enthusiasts",
-   "format": "story",
-   "hook": "What can we expect from the soundtrack of GTA 6?",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 24.4
-  },
-  {
-   "key": "gta-online-playing-role",
-   "kind": "faceless",
-   "topic": "GTA Online role-playing",
-   "why": "Role-playing in GTA Online has become a popular trend, attracting new players.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: Return of Xander Cage",
-     "url": "https://en.wikipedia.org/wiki/XXX:_Return_of_Xander_Cage",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "125836 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, role-playing enthusiasts",
-   "format": "list",
-   "hook": "Discover the most popular role-playing servers in GTA Online!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 23.8
-  },
-  {
-   "key": "auto-grand-series-theft",
-   "kind": "faceless",
-   "topic": "Grand Theft Auto series",
-   "why": "The Grand Theft Auto series has a rich history and continues to influence gaming culture.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "King (2026 film)",
-     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "461954 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, gaming historians",
-   "format": "history",
-   "hook": "Explore the evolution of the Grand Theft Auto series and its impact on gaming!",
+   "hook": "Learn about the challenges facing open source software today.",
    "difficulty": 3,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.44,
+   "confidence": 0.4,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 20
   },
   {
-   "key": "fan-gta-theories",
+   "key": "gaming-innovations-tech",
    "kind": "faceless",
-   "topic": "GTA fan theories",
-   "why": "Fan theories about the GTA series can spark interesting discussions and engagement.",
+   "topic": "Tech Innovations in Gaming",
+   "why": "Innovations in technology, such as new programming tools, are crucial for game development.",
    "sources": [
     {
-     "source": "wikipedia",
-     "title": "The Further Mis-Adventures of Cliff Booth",
-     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "185452 views"
+     "source": "hackerNews",
+     "title": "Claymation with Three.js",
+     "url": "https://github.com/fournarin/claymation",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T16:52:49Z",
+     "metric": "592 points"
     }
    ],
-   "researched": "2026-12-28T16:39:26.333Z",
+   "researched": "2026-12-29T01:49:17.960Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "wikipedia"
+     "hackerNews"
     ],
     "items": 1
    },
-   "audience": "gamers, GTA fans",
-   "format": "story",
-   "hook": "Dive into the most intriguing fan theories surrounding the GTA universe!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "gameplay-gta-mechanics",
-   "kind": "faceless",
-   "topic": "GTA 6 gameplay mechanics",
-   "why": "Understanding the gameplay mechanics of GTA 6 can enhance player experience.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Dune: Part Three",
-     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "177691 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, GTA fans",
-   "format": "educational",
-   "hook": "Learn about the new gameplay mechanics that will redefine GTA 6!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "analysis-character-gta",
-   "kind": "faceless",
-   "topic": "GTA character analysis",
-   "why": "Analyzing characters from the GTA series can provide deeper insights into the game's narrative.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Irandu Vaanam",
-     "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "140748 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, narrative enthusiasts",
-   "format": "story",
-   "hook": "Uncover the complexities of your favorite GTA characters!",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "design-graphics-gta",
-   "kind": "faceless",
-   "topic": "GTA 6 graphics and design",
-   "why": "The graphics and design of GTA 6 are anticipated to be groundbreaking, attracting attention.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "XXX: State of the Union",
-     "url": "https://en.wikipedia.org/wiki/XXX:_State_of_the_Union",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-27",
-     "metric": "130230 views"
-    }
-   ],
-   "researched": "2026-12-28T16:39:26.333Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, tech enthusiasts",
+   "audience": "developers, gamers",
    "format": "technology",
-   "hook": "Explore the cutting-edge graphics and design features of GTA 6!",
+   "hook": "Discover the latest innovations that are transforming game development.",
    "difficulty": 3,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.44,
+   "confidence": 0.4,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
+   "score": 20
+  },
+  {
+   "key": "ethics-research",
+   "kind": "faceless",
+   "topic": "Research Ethics in AI",
+   "why": "Concerns about unethical practices in AI research are gaining attention, making it a relevant topic.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Anthropic is stealing researchers' work and banning their accounts?",
+     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+     "publisher": "Hacker News",
+     "date": "2026-12-28T12:36:17Z",
+     "metric": "1823 points"
+    }
+   ],
+   "researched": "2026-12-29T01:49:17.960Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "AI researchers, ethicists, gamers",
+   "format": "story",
+   "hook": "Uncover the controversies surrounding research ethics in AI development.",
+   "difficulty": 4,
+   "risks": [
+    "speculation",
+    "politics"
+   ],
+   "confidence": 0.4,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 18
   }
  ]
 }
