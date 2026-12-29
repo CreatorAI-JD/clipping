@@ -1,56 +1,155 @@
 {
- "at": "2026-12-29T01:49:17.960Z",
+ "at": "2026-12-29T14:56:23.407Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 7 opportunities with citations",
- "investigated": 28,
+ "analyst": "AI analyst (gpt-4o-mini) wrote 5 opportunities with citations",
+ "investigated": 67,
  "opportunities": [
   {
-   "key": "hacking-security",
+   "key": "clint-eastwood",
    "kind": "faceless",
-   "topic": "Hacking and Security",
-   "why": "Recent discussions about hacking incidents and security breaches are trending, highlighting the importance of cybersecurity.",
+   "topic": "Clint Eastwood",
+   "why": "Clint Eastwood remains a popular figure, as evidenced by significant Wikipedia views.",
    "sources": [
     {
-     "source": "hackerNews",
-     "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-     "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T02:32:15Z",
-     "metric": "2920 points"
+     "source": "googleTrends",
+     "title": "francesca eastwood tribute clint eastwood",
+     "url": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769",
+     "publisher": "People.com",
+     "date": "Tue, 29 Dec 2026 06:10:00 -0800",
+     "metric": "200+"
     },
     {
-     "source": "hackerNews",
-     "title": "Check if Claude's trojan ran on your device",
-     "url": "https://github.com/LayoutXML/Umber-Finch-check",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T20:36:56Z",
-     "metric": "677 points"
-    },
-    {
-     "source": "hackerNews",
-     "title": "The Mind of a DeepSeek Engineer",
-     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T19:51:59Z",
-     "metric": "282 points"
+     "source": "wikipedia",
+     "title": "Clint Eastwood",
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-28",
+     "metric": "158181 views"
     }
    ],
-   "researched": "2026-12-29T01:49:17.960Z",
+   "researched": "2026-12-29T14:56:23.407Z",
+   "evidence": {
+    "independentSources": 2,
+    "sources": [
+     "googleTrends",
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "movie enthusiasts, fans of classic cinema",
+   "format": "facts",
+   "hook": "Discover why Clint Eastwood continues to capture public interest.",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.69,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 49.4
+  },
+  {
+   "key": "avengers-doomsday",
+   "kind": "faceless",
+   "topic": "Avengers: Doomsday",
+   "why": "The Avengers franchise remains a hot topic in pop culture.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-28",
+     "metric": "378763 views"
+    }
+   ],
+   "researched": "2026-12-29T14:56:23.407Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
-    "items": 3
+    "items": 1
    },
-   "audience": "gamers, tech enthusiasts",
-   "format": "educational",
-   "hook": "Explore the latest in hacking incidents and their implications for tech security.",
+   "audience": "comic book fans, movie lovers",
+   "format": "list",
+   "hook": "What makes Avengers: Doomsday a must-watch? Let's break it down!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "xxx",
+   "kind": "faceless",
+   "topic": ".xxx",
+   "why": "Unique topics can generate curiosity and engagement.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-28",
+     "metric": "422558 views"
+    }
+   ],
+   "researched": "2026-12-29T14:56:23.407Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "internet culture enthusiasts",
+   "format": "explainer",
+   "hook": "What does .xxx represent in the digital world? Let's explore!",
+   "difficulty": 2,
+   "risks": [],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 34.4
+  },
+  {
+   "key": "castro-fidel",
+   "kind": "faceless",
+   "topic": "Fidel Castro",
+   "why": "Fidel Castro's historical significance keeps him relevant in discussions about politics and history.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Fidel Castro",
+     "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-28",
+     "metric": "121038 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Raúl Castro",
+     "url": "https://en.wikipedia.org/wiki/Raúl_Castro",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-28",
+     "metric": "96979 views"
+    }
+   ],
+   "researched": "2026-12-29T14:56:23.407Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "history buffs, political science students",
+   "format": "history",
+   "hook": "Explore the life and legacy of Fidel Castro, a pivotal figure in modern history.",
    "difficulty": 3,
    "risks": [
-    "speculation",
-    "rights"
+    "politics"
    ],
    "confidence": 0.5,
    "niche": false,
@@ -58,216 +157,40 @@
    "score": 26
   },
   {
-   "key": "events-gaming-global-impacting",
+   "key": "attack-cuba-states-united",
    "kind": "faceless",
-   "topic": "Global Events Impacting Gaming",
-   "why": "Current global events, such as military actions, can influence gaming narratives and player sentiments.",
+   "topic": "2026 United States attack on Cuba",
+   "why": "Recent events involving Cuba are likely to spark interest and discussion.",
    "sources": [
     {
-     "source": "hackerNews",
-     "title": "US launches airstrikes on Cuba",
-     "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T07:39:31Z",
-     "metric": "889 points"
+     "source": "wikipedia",
+     "title": "2026 United States attack on Cuba",
+     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-28",
+     "metric": "239004 views"
     }
    ],
-   "researched": "2026-12-29T01:49:17.960Z",
+   "researched": "2026-12-29T14:56:23.407Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
     "items": 1
    },
-   "audience": "gamers, news followers",
-   "format": "reaction",
-   "hook": "How do global events shape the gaming landscape?",
-   "difficulty": 2,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22
-  },
-  {
-   "key": "community-issues-reactions-tech",
-   "kind": "faceless",
-   "topic": "Community Reactions to Tech Issues",
-   "why": "Community responses to tech controversies can reveal insights into user sentiments and trends.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Fraude – Anthropic Wall of Shame",
-     "url": "https://edison-land.github.io/fraude/?lang=en",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T20:39:57Z",
-     "metric": "402 points"
-    }
-   ],
-   "researched": "2026-12-29T01:49:17.960Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "gamers, tech community",
-   "format": "reaction",
-   "hook": "How is the tech community reacting to recent controversies?",
-   "difficulty": 2,
-   "risks": [
-    "speculation",
-    "politics"
-   ],
-   "confidence": 0.39,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.4
-  },
-  {
-   "key": "challenges-development",
-   "kind": "faceless",
-   "topic": "AI Development Challenges",
-   "why": "The conversation around AI development and its challenges is becoming increasingly relevant as technology evolves.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Time to DeClaude",
-     "url": "https://de-claude.net/",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T20:36:07Z",
-     "metric": "1205 points"
-    }
-   ],
-   "researched": "2026-12-29T01:49:17.960Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "tech enthusiasts, gamers",
-   "format": "explainer",
-   "hook": "Dive into the challenges faced in the development of AI technologies today.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20
-  },
-  {
-   "key": "challenges-open-software-source",
-   "kind": "faceless",
-   "topic": "Open Source Software Challenges",
-   "why": "The decline of support for open source projects is a pressing issue in the tech community.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Linux man-pages are no longer maintained due to lack of funding",
-     "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T20:16:25Z",
-     "metric": "602 points"
-    }
-   ],
-   "researched": "2026-12-29T01:49:17.960Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "developers, tech enthusiasts",
-   "format": "educational",
-   "hook": "Learn about the challenges facing open source software today.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20
-  },
-  {
-   "key": "gaming-innovations-tech",
-   "kind": "faceless",
-   "topic": "Tech Innovations in Gaming",
-   "why": "Innovations in technology, such as new programming tools, are crucial for game development.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Claymation with Three.js",
-     "url": "https://github.com/fournarin/claymation",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T16:52:49Z",
-     "metric": "592 points"
-    }
-   ],
-   "researched": "2026-12-29T01:49:17.960Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "developers, gamers",
-   "format": "technology",
-   "hook": "Discover the latest innovations that are transforming game development.",
-   "difficulty": 3,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.4,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 20
-  },
-  {
-   "key": "ethics-research",
-   "kind": "faceless",
-   "topic": "Research Ethics in AI",
-   "why": "Concerns about unethical practices in AI research are gaining attention, making it a relevant topic.",
-   "sources": [
-    {
-     "source": "hackerNews",
-     "title": "Anthropic is stealing researchers' work and banning their accounts?",
-     "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-     "publisher": "Hacker News",
-     "date": "2026-12-28T12:36:17Z",
-     "metric": "1823 points"
-    }
-   ],
-   "researched": "2026-12-29T01:49:17.960Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "hackerNews"
-    ],
-    "items": 1
-   },
-   "audience": "AI researchers, ethicists, gamers",
+   "audience": "news followers, political analysts",
    "format": "story",
-   "hook": "Uncover the controversies surrounding research ethics in AI development.",
+   "hook": "What led to the 2026 United States attack on Cuba? Find out here.",
    "difficulty": 4,
    "risks": [
-    "speculation",
-    "politics"
+    "politics",
+    "sensitive topic: check before covering"
    ],
-   "confidence": 0.4,
+   "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 18
+   "score": 20.4
   }
  ]
 }
