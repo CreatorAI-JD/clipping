@@ -1,15 +1,15 @@
 {
- "at": "2026-12-30T06:11:24.112Z",
+ "at": "2026-12-30T14:12:29.169Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 11 opportunities with citations",
+ "analyst": "AI analyst (gpt-4o-mini) wrote 8 opportunities with citations",
  "investigated": 67,
  "opportunities": [
   {
-   "key": "culture-popular",
+   "key": "articles-read-wikipedia",
    "kind": "faceless",
-   "topic": "Popular Culture",
-   "why": "The Avengers franchise continues to capture significant public interest.",
+   "topic": "Most-Read Wikipedia Articles",
+   "why": "The most-read articles can indicate trending topics and interests among the public.",
    "sources": [
     {
      "source": "wikipedia",
@@ -28,7 +28,7 @@
      "metric": "55791 views"
     }
    ],
-   "researched": "2026-12-30T06:11:24.112Z",
+   "researched": "2026-12-30T14:12:29.169Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -36,9 +36,9 @@
     ],
     "items": 2
    },
-   "audience": "Fans of superhero movies and pop culture enthusiasts",
-   "format": "facts",
-   "hook": "Discover why Avengers: Doomsday is trending with over 332,000 views!",
+   "audience": "GTA fans, gamers, general public",
+   "format": "list",
+   "hook": "Discover the most-read Wikipedia articles of the year!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.5,
@@ -47,76 +47,10 @@
    "score": 38
   },
   {
-   "key": "culture-internet",
+   "key": "film-releases",
    "kind": "faceless",
-   "topic": "Internet Culture",
-   "why": ".xxx is a notable topic in internet history.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": ".xxx",
-     "url": "https://en.wikipedia.org/wiki/.xxx",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "433802 views"
-    }
-   ],
-   "researched": "2026-12-30T06:11:24.112Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Internet history enthusiasts",
-   "format": "history",
-   "hook": "Uncover the story behind .xxx, which has garnered 433,802 views!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "finance-technology",
-   "kind": "faceless",
-   "topic": "Finance and Technology",
-   "why": "The National Payments Corporation of India is a significant player in digital payments.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "National Payments Corporation of India",
-     "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "324263 views"
-    }
-   ],
-   "researched": "2026-12-30T06:11:24.112Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Finance professionals and tech enthusiasts",
-   "format": "facts",
-   "hook": "Learn about the National Payments Corporation of India, trending with over 324,000 views!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "film-industry",
-   "kind": "faceless",
-   "topic": "Film Industry",
-   "why": "The King (2026 film) is generating buzz in the film community.",
+   "topic": "Film Releases",
+   "why": "The anticipation for films like 'King' shows the ongoing interest in cinema.",
    "sources": [
     {
      "source": "wikipedia",
@@ -127,7 +61,7 @@
      "metric": "310490 views"
     }
    ],
-   "researched": "2026-12-30T06:11:24.112Z",
+   "researched": "2026-12-30T14:12:29.169Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -135,9 +69,9 @@
     ],
     "items": 1
    },
-   "audience": "Moviegoers and film critics",
+   "audience": "GTA fans, movie buffs",
    "format": "reaction",
-   "hook": "What makes the King (2026 film) a hot topic with 310,490 views?",
+   "hook": "Get ready for the most anticipated films of the year!",
    "difficulty": 2,
    "risks": [],
    "confidence": 0.44,
@@ -146,152 +80,10 @@
    "score": 34.4
   },
   {
-   "key": "entertainment",
+   "key": "notable-personalities",
    "kind": "faceless",
-   "topic": "Entertainment",
-   "why": "Werwulf is gaining attention in the entertainment sector.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Werwulf",
-     "url": "https://en.wikipedia.org/wiki/Werwulf",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "205728 views"
-    }
-   ],
-   "researched": "2026-12-30T06:11:24.112Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Fans of horror and fantasy genres",
-   "format": "story",
-   "hook": "Dive into the world of Werwulf, a trending topic with over 205,000 views!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "television",
-   "kind": "faceless",
-   "topic": "Television",
-   "why": "The Harry Potter TV series is a highly anticipated project.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Harry Potter (TV series)",
-     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "205443 views"
-    }
-   ],
-   "researched": "2026-12-30T06:11:24.112Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Harry Potter fans and TV series enthusiasts",
-   "format": "explainer",
-   "hook": "Find out why the Harry Potter TV series is trending with 205,443 views!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "film-legends",
-   "kind": "faceless",
-   "topic": "Film Legends",
-   "why": "Clint Eastwood continues to be a significant figure in cinema.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Clint Eastwood",
-     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "164781 views"
-    }
-   ],
-   "researched": "2026-12-30T06:11:24.112Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "Film enthusiasts and aspiring filmmakers",
-   "format": "story",
-   "hook": "Discover the legacy of Clint Eastwood, who has drawn 164,781 views!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "figures-historical",
-   "kind": "faceless",
-   "topic": "Historical Figures",
-   "why": "Fidel Castro remains a significant figure in history, drawing attention.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Fidel Castro",
-     "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "147983 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Raúl Castro",
-     "url": "https://en.wikipedia.org/wiki/Raúl_Castro",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "103489 views"
-    }
-   ],
-   "researched": "2026-12-30T06:11:24.112Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "History buffs and political science students",
-   "format": "story",
-   "hook": "Explore the life and legacy of Fidel Castro, a figure with nearly 148,000 views!",
-   "difficulty": 3,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "controversial-figures",
-   "kind": "faceless",
-   "topic": "Controversial Figures",
-   "why": "Elizabeth Holmes continues to be a topic of intrigue and discussion.",
+   "topic": "Notable Personalities",
+   "why": "The rise of figures like Elizabeth Holmes can spark discussions about ethics and business.",
    "sources": [
     {
      "source": "wikipedia",
@@ -310,7 +102,7 @@
      "metric": "66474 views"
     }
    ],
-   "researched": "2026-12-30T06:11:24.112Z",
+   "researched": "2026-12-30T14:12:29.169Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -318,12 +110,55 @@
     ],
     "items": 2
    },
-   "audience": "Business and tech enthusiasts",
+   "audience": "GTA fans, business students",
    "format": "explainer",
-   "hook": "What makes Elizabeth Holmes a figure of fascination with over 67,000 views?",
-   "difficulty": 3,
+   "hook": "Uncover the stories behind today's most controversial figures!",
+   "difficulty": 2,
    "risks": [
     "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "figures-historical",
+   "kind": "faceless",
+   "topic": "Historical Figures",
+   "why": "Interest in historical figures like Fidel and Raúl Castro can reflect current political discussions.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Fidel Castro",
+     "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-29",
+     "metric": "147983 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Raúl Castro",
+     "url": "https://en.wikipedia.org/wiki/Raúl_Castro",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-29",
+     "metric": "103489 views"
+    }
+   ],
+   "researched": "2026-12-30T14:12:29.169Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "GTA fans, history enthusiasts",
+   "format": "story",
+   "hook": "Explore the lives of influential leaders and their impact on society!",
+   "difficulty": 3,
+   "risks": [
+    "politics"
    ],
    "confidence": 0.5,
    "niche": false,
@@ -331,10 +166,45 @@
    "score": 26
   },
   {
-   "key": "geopolitics",
+   "key": "cultural-phenomena",
    "kind": "faceless",
-   "topic": "Geopolitics",
-   "why": "Cuba remains a relevant topic in global discussions.",
+   "topic": "Cultural Phenomena",
+   "why": ".xxx as a topic can highlight societal views on internet culture and adult content.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-29",
+     "metric": "433802 views"
+    }
+   ],
+   "researched": "2026-12-30T14:12:29.169Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA fans, internet culture enthusiasts",
+   "format": "facts",
+   "hook": "What does the .xxx domain reveal about our digital age?",
+   "difficulty": 3,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "cuban-history",
+   "kind": "faceless",
+   "topic": "Cuban History",
+   "why": "Cuba's historical significance continues to resonate in global discussions.",
    "sources": [
     {
      "source": "wikipedia",
@@ -345,7 +215,7 @@
      "metric": "177047 views"
     }
    ],
-   "researched": "2026-12-30T06:11:24.112Z",
+   "researched": "2026-12-30T14:12:29.169Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -353,9 +223,9 @@
     ],
     "items": 1
    },
-   "audience": "Political analysts and global citizens",
-   "format": "history",
-   "hook": "Explore the current relevance of Cuba, a topic with 177,047 views!",
+   "audience": "GTA fans, history enthusiasts",
+   "format": "educational",
+   "hook": "Explore the rich history of Cuba and its impact on the world!",
    "difficulty": 3,
    "risks": [
     "politics"
@@ -366,21 +236,21 @@
    "score": 22.4
   },
   {
-   "key": "events-recent",
+   "key": "deaths",
    "kind": "faceless",
-   "topic": "Recent Events",
-   "why": "The 2026 United States attack on Cuba is a significant current event.",
+   "topic": "Deaths in 2026",
+   "why": "Tracking notable deaths can provide insights into cultural shifts and impacts.",
    "sources": [
     {
      "source": "wikipedia",
-     "title": "2026 United States attack on Cuba",
-     "url": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+     "title": "Deaths in 2026",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
      "publisher": "Wikipedia most-read",
      "date": "2026-12-29",
-     "metric": "159204 views"
+     "metric": "145929 views"
     }
    ],
-   "researched": "2026-12-30T06:11:24.112Z",
+   "researched": "2026-12-30T14:12:29.169Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -388,18 +258,52 @@
     ],
     "items": 1
    },
-   "audience": "News followers and political enthusiasts",
-   "format": "facts",
-   "hook": "What led to the 2026 United States attack on Cuba, a topic with 159,204 views?",
+   "audience": "GTA fans, general public",
+   "format": "list",
+   "hook": "Remembering the influential figures we lost in 2026.",
    "difficulty": 3,
    "risks": [
-    "politics",
-    "sensitive topic: check before covering"
+    "tragedy"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
    "score": 22.4
+  },
+  {
+   "key": "figures-political",
+   "kind": "faceless",
+   "topic": "Political Figures",
+   "why": "Interest in figures like Miguel Díaz-Canel reflects current political climates.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Miguel Díaz-Canel",
+     "url": "https://en.wikipedia.org/wiki/Miguel_Díaz-Canel",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-29",
+     "metric": "89447 views"
+    }
+   ],
+   "researched": "2026-12-30T14:12:29.169Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "GTA fans, political enthusiasts",
+   "format": "explainer",
+   "hook": "Who is Miguel Díaz-Canel and what is his role in today's politics?",
+   "difficulty": 3,
+   "risks": [
+    "politics"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
   }
  ]
 }
