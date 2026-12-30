@@ -1,15 +1,50 @@
 {
- "at": "2026-12-30T14:12:29.169Z",
+ "at": "2026-12-30T23:34:36.084Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 8 opportunities with citations",
+ "analyst": "AI analyst (gpt-4o-mini) wrote 3 opportunities with citations",
  "investigated": 67,
  "opportunities": [
   {
-   "key": "articles-read-wikipedia",
+   "key": "culture-online",
    "kind": "faceless",
-   "topic": "Most-Read Wikipedia Articles",
-   "why": "The most-read articles can indicate trending topics and interests among the public.",
+   "topic": "Online Culture",
+   "why": "The discussion around online culture and its impact is gaining traction, especially with the rise of various online communities.",
+   "sources": [
+    {
+     "source": "hackerNews",
+     "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+     "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+     "publisher": "Hacker News",
+     "date": "2026-12-30T13:37:33Z",
+     "metric": "169 points"
+    }
+   ],
+   "researched": "2026-12-30T23:34:36.084Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "hackerNews"
+    ],
+    "items": 1
+   },
+   "audience": "Gamers, streamers, and online community members",
+   "format": "explainer",
+   "hook": "Explore the complexities of being terminally online.",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.39,
+   "niche": true,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 51.4
+  },
+  {
+   "key": "media-popular",
+   "kind": "faceless",
+   "topic": "Popular Media",
+   "why": "The popularity of media like the Avengers indicates a strong interest in blockbuster franchises.",
    "sources": [
     {
      "source": "wikipedia",
@@ -28,7 +63,7 @@
      "metric": "55791 views"
     }
    ],
-   "researched": "2026-12-30T14:12:29.169Z",
+   "researched": "2026-12-30T23:34:36.084Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -36,140 +71,21 @@
     ],
     "items": 2
    },
-   "audience": "GTA fans, gamers, general public",
-   "format": "list",
-   "hook": "Discover the most-read Wikipedia articles of the year!",
-   "difficulty": 2,
+   "audience": "Fans of popular culture and gaming",
+   "format": "facts",
+   "hook": "Discover what makes the Avengers a trending topic.",
+   "difficulty": 1,
    "risks": [],
    "confidence": 0.5,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 38
+   "score": 40
   },
   {
-   "key": "film-releases",
+   "key": "domain-xxx",
    "kind": "faceless",
-   "topic": "Film Releases",
-   "why": "The anticipation for films like 'King' shows the ongoing interest in cinema.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "King (2026 film)",
-     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "310490 views"
-    }
-   ],
-   "researched": "2026-12-30T14:12:29.169Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, movie buffs",
-   "format": "reaction",
-   "hook": "Get ready for the most anticipated films of the year!",
-   "difficulty": 2,
-   "risks": [],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 34.4
-  },
-  {
-   "key": "notable-personalities",
-   "kind": "faceless",
-   "topic": "Notable Personalities",
-   "why": "The rise of figures like Elizabeth Holmes can spark discussions about ethics and business.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Elizabeth Holmes",
-     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "67791 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Elizabeth Debicki",
-     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "66474 views"
-    }
-   ],
-   "researched": "2026-12-30T14:12:29.169Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "GTA fans, business students",
-   "format": "explainer",
-   "hook": "Uncover the stories behind today's most controversial figures!",
-   "difficulty": 2,
-   "risks": [
-    "speculation"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 28
-  },
-  {
-   "key": "figures-historical",
-   "kind": "faceless",
-   "topic": "Historical Figures",
-   "why": "Interest in historical figures like Fidel and Raúl Castro can reflect current political discussions.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Fidel Castro",
-     "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "147983 views"
-    },
-    {
-     "source": "wikipedia",
-     "title": "Raúl Castro",
-     "url": "https://en.wikipedia.org/wiki/Raúl_Castro",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "103489 views"
-    }
-   ],
-   "researched": "2026-12-30T14:12:29.169Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 2
-   },
-   "audience": "GTA fans, history enthusiasts",
-   "format": "story",
-   "hook": "Explore the lives of influential leaders and their impact on society!",
-   "difficulty": 3,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.5,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 26
-  },
-  {
-   "key": "cultural-phenomena",
-   "kind": "faceless",
-   "topic": "Cultural Phenomena",
-   "why": ".xxx as a topic can highlight societal views on internet culture and adult content.",
+   "topic": ".xxx Domain",
+   "why": "The .xxx domain's popularity suggests a growing interest in adult-themed content and its implications.",
    "sources": [
     {
      "source": "wikipedia",
@@ -180,7 +96,7 @@
      "metric": "433802 views"
     }
    ],
-   "researched": "2026-12-30T14:12:29.169Z",
+   "researched": "2026-12-30T23:34:36.084Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
@@ -188,122 +104,18 @@
     ],
     "items": 1
    },
-   "audience": "GTA fans, internet culture enthusiasts",
-   "format": "facts",
-   "hook": "What does the .xxx domain reveal about our digital age?",
+   "audience": "Adults interested in internet culture",
+   "format": "story",
+   "hook": "Uncover the story behind the controversial .xxx domain.",
    "difficulty": 3,
    "risks": [
+    "politics",
     "rights"
    ],
    "confidence": 0.44,
    "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
    "score": 22.4
-  },
-  {
-   "key": "cuban-history",
-   "kind": "faceless",
-   "topic": "Cuban History",
-   "why": "Cuba's historical significance continues to resonate in global discussions.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Cuba",
-     "url": "https://en.wikipedia.org/wiki/Cuba",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "177047 views"
-    }
-   ],
-   "researched": "2026-12-30T14:12:29.169Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, history enthusiasts",
-   "format": "educational",
-   "hook": "Explore the rich history of Cuba and its impact on the world!",
-   "difficulty": 3,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "deaths",
-   "kind": "faceless",
-   "topic": "Deaths in 2026",
-   "why": "Tracking notable deaths can provide insights into cultural shifts and impacts.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Deaths in 2026",
-     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "145929 views"
-    }
-   ],
-   "researched": "2026-12-30T14:12:29.169Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, general public",
-   "format": "list",
-   "hook": "Remembering the influential figures we lost in 2026.",
-   "difficulty": 3,
-   "risks": [
-    "tragedy"
-   ],
-   "confidence": 0.44,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 22.4
-  },
-  {
-   "key": "figures-political",
-   "kind": "faceless",
-   "topic": "Political Figures",
-   "why": "Interest in figures like Miguel Díaz-Canel reflects current political climates.",
-   "sources": [
-    {
-     "source": "wikipedia",
-     "title": "Miguel Díaz-Canel",
-     "url": "https://en.wikipedia.org/wiki/Miguel_Díaz-Canel",
-     "publisher": "Wikipedia most-read",
-     "date": "2026-12-29",
-     "metric": "89447 views"
-    }
-   ],
-   "researched": "2026-12-30T14:12:29.169Z",
-   "evidence": {
-    "independentSources": 1,
-    "sources": [
-     "wikipedia"
-    ],
-    "items": 1
-   },
-   "audience": "GTA fans, political enthusiasts",
-   "format": "explainer",
-   "hook": "Who is Miguel Díaz-Canel and what is his role in today's politics?",
-   "difficulty": 3,
-   "risks": [
-    "politics"
-   ],
-   "confidence": 0.43,
-   "niche": false,
-   "method": "cross-source evidence + AI analyst (cited)",
-   "score": 21.8
   }
  ]
 }
