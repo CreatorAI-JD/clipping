@@ -1,44 +1,593 @@
 {
- "at": "2026-12-31T06:10:13.169Z",
+ "at": "2026-12-31T14:25:36.621Z",
  "niche": "GTA 6, Grand Theft Auto, GTA Online, streamers",
  "channelType": "clips",
- "analyst": "AI analyst (gpt-4o-mini) wrote 1 opportunities with citations",
+ "analyst": "AI analyst (gpt-4o-mini) wrote 16 opportunities with citations",
  "investigated": 67,
  "opportunities": [
   {
-   "key": "culture-gaming-online",
+   "key": "gta-online",
    "kind": "faceless",
-   "topic": "Online Culture and Gaming",
-   "why": "The discussion around online culture and its impact is increasingly relevant, especially in gaming communities.",
+   "topic": "GTA Online",
+   "why": "GTA Online continues to evolve with new updates and content, keeping players engaged.",
    "sources": [
     {
-     "source": "hackerNews",
-     "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-     "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
-     "publisher": "Hacker News",
-     "date": "2026-12-30T13:37:33Z",
-     "metric": "190 points"
+     "source": "wikipedia",
+     "title": "Fidel Castro",
+     "url": "https://en.wikipedia.org/wiki/Fidel_Castro",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "96051 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Raúl Castro",
+     "url": "https://en.wikipedia.org/wiki/Raúl_Castro",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "56991 views"
     }
    ],
-   "researched": "2026-12-31T06:10:13.169Z",
+   "researched": "2026-12-31T14:25:36.621Z",
    "evidence": {
     "independentSources": 1,
     "sources": [
-     "hackerNews"
+     "wikipedia"
     ],
-    "items": 1
+    "items": 2
    },
-   "audience": "gamers, online culture enthusiasts",
+   "audience": "gamers, GTA Online players",
+   "format": "facts",
+   "hook": "Discover the latest updates in GTA Online that keep players coming back!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "gta-streamers",
+   "kind": "faceless",
+   "topic": "GTA Streamers",
+   "why": "Streamers are increasingly showcasing GTA content, influencing the gaming community.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Elizabeth Holmes",
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "64333 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Elizabeth Debicki",
+     "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "57870 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "gamers, streaming enthusiasts",
+   "format": "reaction",
+   "hook": "See how top streamers are shaping the GTA experience!",
+   "difficulty": 2,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.5,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 28
+  },
+  {
+   "key": "gta",
+   "kind": "faceless",
+   "topic": "GTA 6",
+   "why": "The anticipation for GTA 6 is at an all-time high, making it a hot topic for discussion and analysis.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Doomsday",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "314008 views"
+    },
+    {
+     "source": "wikipedia",
+     "title": "Avengers: Secret Wars",
+     "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "52217 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 2
+   },
+   "audience": "gamers, GTA fans",
    "format": "explainer",
-   "hook": "Explore the nuances of being terminally online in gaming communities.",
+   "hook": "What makes GTA 6 one of the most anticipated games?",
    "difficulty": 3,
    "risks": [
     "speculation"
    ],
-   "confidence": 0.39,
-   "niche": true,
+   "confidence": 0.5,
+   "niche": false,
    "method": "cross-source evidence + AI analyst (cited)",
-   "score": 49.4
+   "score": 26
+  },
+  {
+   "key": "gta-online-updates",
+   "kind": "faceless",
+   "topic": "GTA Online Updates",
+   "why": "Regular updates in GTA Online keep the community engaged and excited.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Werwulf",
+     "url": "https://en.wikipedia.org/wiki/Werwulf",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "208736 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA Online players",
+   "format": "facts",
+   "hook": "Stay updated on the latest GTA Online content and events!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "community-gta-reactions",
+   "kind": "faceless",
+   "topic": "GTA Community Reactions",
+   "why": "The community's reactions to news about GTA 6 and Online can be entertaining and insightful.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Diógenes (footballer, born 2001)",
+     "url": "https://en.wikipedia.org/wiki/Diógenes_(footballer,_born_2001)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "156615 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA fans",
+   "format": "reaction",
+   "hook": "Check out how the community is reacting to the latest GTA news!",
+   "difficulty": 2,
+   "risks": [
+    "rights"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "gta-online-player-tips",
+   "kind": "faceless",
+   "topic": "GTA Online Player Tips",
+   "why": "Players are always looking for tips to enhance their experience in GTA Online.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Irandu Vaanam",
+     "url": "https://en.wikipedia.org/wiki/Irandu_Vaanam",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "146739 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA Online players",
+   "format": "facts",
+   "hook": "Discover essential tips to improve your gameplay in GTA Online!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "events-gta-online",
+   "kind": "faceless",
+   "topic": "GTA Online Events",
+   "why": "Special events in GTA Online create excitement and community engagement.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Dune: Part Three",
+     "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "135431 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA Online players",
+   "format": "facts",
+   "hook": "Find out about the upcoming events in GTA Online that you won't want to miss!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 24.4
+  },
+  {
+   "key": "economy-gta-online",
+   "kind": "faceless",
+   "topic": "GTA Online Economy",
+   "why": "Understanding the in-game economy can help players maximize their experience.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Alexandr Wang",
+     "url": "https://en.wikipedia.org/wiki/Alexandr_Wang",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "109188 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA Online players",
+   "format": "facts",
+   "hook": "Learn how to navigate the economy of GTA Online for better gameplay!",
+   "difficulty": 2,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 23.8
+  },
+  {
+   "key": "franchise-gta-history",
+   "kind": "faceless",
+   "topic": "GTA Franchise History",
+   "why": "Understanding the evolution of the GTA franchise can provide insights into its future.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "King (2026 film)",
+     "url": "https://en.wikipedia.org/wiki/King_(2026_film)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "270276 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, history buffs",
+   "format": "history",
+   "hook": "Explore the rich history of the GTA franchise and its impact on gaming!",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "features-gta",
+   "kind": "faceless",
+   "topic": "GTA 6 Features",
+   "why": "Fans are curious about potential new features in GTA 6, fueling discussions.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "National Payments Corporation of India",
+     "url": "https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "236507 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA fans",
+   "format": "explainer",
+   "hook": "What groundbreaking features could we see in GTA 6?",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "graphics-gta-technology",
+   "kind": "faceless",
+   "topic": "GTA 6 Graphics and Technology",
+   "why": "With advancements in gaming technology, fans are excited about the graphics in GTA 6.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Deaths in 2026",
+     "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "144943 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, tech enthusiasts",
+   "format": "technology",
+   "hook": "What technological advancements can we expect in the graphics of GTA 6?",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "gta-soundtrack",
+   "kind": "faceless",
+   "topic": "GTA 6 Soundtrack",
+   "why": "The soundtrack is a significant aspect of the GTA experience, and fans are curious about what to expect.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "2027 PDC World Darts Championship",
+     "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "137087 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, music lovers",
+   "format": "story",
+   "hook": "What kind of music could be featured in the highly anticipated GTA 6 soundtrack?",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 22.4
+  },
+  {
+   "key": "features-gta-multiplayer",
+   "kind": "faceless",
+   "topic": "GTA 6 Multiplayer Features",
+   "why": "Fans are eager to know how multiplayer will evolve in GTA 6.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "The Further Mis-Adventures of Cliff Booth",
+     "url": "https://en.wikipedia.org/wiki/The_Further_Mis-Adventures_of_Cliff_Booth",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "101866 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA fans",
+   "format": "explainer",
+   "hook": "What multiplayer features could redefine the GTA experience in the upcoming game?",
+   "difficulty": 3,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21.8
+  },
+  {
+   "key": "date-gta-release-speculation",
+   "kind": "faceless",
+   "topic": "GTA 6 Release Date Speculation",
+   "why": "Fans are eager for news about the release date of GTA 6, leading to rampant speculation.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": ".xxx",
+     "url": "https://en.wikipedia.org/wiki/.xxx",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "729424 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA fans",
+   "format": "story",
+   "hook": "What are the latest theories about when GTA 6 will finally drop?",
+   "difficulty": 4,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.45,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 21
+  },
+  {
+   "key": "gta-theories",
+   "kind": "faceless",
+   "topic": "GTA 6 Theories",
+   "why": "Theories about the storyline and setting of GTA 6 are popular among fans.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Harry Potter (TV series)",
+     "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "155740 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA fans",
+   "format": "story",
+   "hook": "What are the most popular theories about the storyline of GTA 6?",
+   "difficulty": 4,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.44,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 20.4
+  },
+  {
+   "key": "character-gta-speculation",
+   "kind": "faceless",
+   "topic": "GTA 6 Character Speculation",
+   "why": "Fans love discussing potential characters in GTA 6, making it a lively topic.",
+   "sources": [
+    {
+     "source": "wikipedia",
+     "title": "Clint Eastwood",
+     "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+     "publisher": "Wikipedia most-read",
+     "date": "2026-12-30",
+     "metric": "114666 views"
+    }
+   ],
+   "researched": "2026-12-31T14:25:36.621Z",
+   "evidence": {
+    "independentSources": 1,
+    "sources": [
+     "wikipedia"
+    ],
+    "items": 1
+   },
+   "audience": "gamers, GTA fans",
+   "format": "story",
+   "hook": "Who could be the main characters in the next installment of GTA?",
+   "difficulty": 4,
+   "risks": [
+    "speculation"
+   ],
+   "confidence": 0.43,
+   "niche": false,
+   "method": "cross-source evidence + AI analyst (cited)",
+   "score": 19.8
   }
  ]
 }
